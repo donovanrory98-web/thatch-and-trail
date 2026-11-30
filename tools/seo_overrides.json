@@ -27,10 +27,14 @@
     "why": "'vineyards near london by train' and 'kent vineyard tour without driving from london' at positions 9-11"
   },
   "guide/vineyards-with-accommodation.html": {
-    "description": "Shepherd's huts, Jacobean farmhouses, vineyard lodges and a converted hop barn: the 14 Sussex vineyards where you can stay the night on the estate."
+    "description": "Shepherd's huts, Jacobean farmhouses, vineyard lodges and a converted hop barn: the 14 Sussex vineyards where you can stay the night on the estate.",
+    "title": "Sussex Vineyards with Accommodation: 14 Vineyard Stays",
+    "why": "'sussex vineyards with accommodation' pos 8.3, 'vineyard stays near me' 11, 'sussex vineyard stays' 17; title never said accommodation (Otis 29 Nov)"
   },
   "guide/vineyards-with-restaurants.html": {
-    "description": "Make a day of it at the Sussex vineyards that serve food on site, from Michelin-recommended dining rooms to a barn café."
+    "description": "The 16 Sussex vineyards that serve food on site, 6 in East Sussex and 10 in West: Michelin-recommended dining rooms, tapas among the vines and cafés.",
+    "title": "Sussex Vineyards with Restaurants: 16 in East & West",
+    "why": "'best sussex vineyards with restaurants' pos 11, 'east sussex vineyards with restaurants' 7.5, 'east sussex vineyards' 13 impr at 94 (Otis 29 Nov)"
   },
   "trail/chichester-petworth.html": {
     "description": "West Sussex at its most polished: luxury lodges, tasting terraces and boutique sparkling specialists between the Downs and the coast."
@@ -70,5 +74,10 @@
   "trail/horsham-arun-valley.html": {
     "title": "Horsham Vineyards: 8 to Visit in the Arun Valley",
     "why": "'horsham vineyard' position 10.8 and 'arun valley vineyard' position 6.1 in Search Console"
+  },
+  "east/index.html": {
+    "title": "Essex, Suffolk & Norfolk Vineyards: 15 to Visit",
+    "description": "15 East of England vineyards open to visitors in Essex, Suffolk, Norfolk, Herts, Cambs and Beds: opening days, tours, food, dogs and the nearest station.",
+    "why": "'vineyard essex', 'vineyards in essex', 'vineyard tour essex' and Suffolk queries (~28 impressions/wk) at positions 42-90; title only said East of England (Otis 29 Nov)"
   }
 }
