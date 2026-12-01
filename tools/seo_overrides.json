@@ -43,19 +43,10 @@
     "title": "Robertsbridge in a Day: Three Sussex Vineyards",
     "description": "Three vineyards, all open, all within fifteen minutes of Robertsbridge station, and unusually all three have accommodation on site."
   },
-  "index.html": {
-    "title": "English Vineyards to Visit: 150 Estates | Thatch & Trail",
-    "why": "'english vineyards' 1,300/mo, difficulty 5; 'vineyard tours' 720/mo"
-  },
   "kent/index.html": {
     "title": "Kent Vineyards to Visit: All 22, Tours & Tastings",
     "h1": "Kent vineyards to visit",
     "why": "'kent vineyards' 3,600/mo, difficulty 17: the biggest county search"
-  },
-  "sussex/index.html": {
-    "title": "Sussex Vineyards to Visit: All 46, Tours & Tastings",
-    "description": "All 46 Sussex vineyards that welcome visitors, East and West: tours, tastings, restaurants, stays, dog policies and the nearest station for each.",
-    "why": "'sussex vineyards' + 'vineyards in sussex' 3,200/mo, difficulty 11-14"
   },
   "surrey/index.html": {
     "title": "Surrey Vineyards to Visit: Tours & Tastings Near London",
@@ -73,11 +64,43 @@
   },
   "trail/horsham-arun-valley.html": {
     "title": "Horsham Vineyards: 8 to Visit in the Arun Valley",
-    "why": "'horsham vineyard' position 10.8 and 'arun valley vineyard' position 6.1 in Search Console"
+    "why": "'horsham vineyard' 42 impr pos 10.7, 'wine tasting horsham' pos 12: H1 now says it",
+    "h1": "Horsham vineyards & the Arun Valley"
   },
   "east/index.html": {
     "title": "Essex, Suffolk & Norfolk Vineyards: 15 to Visit",
     "description": "15 East of England vineyards open to visitors in Essex, Suffolk, Norfolk, Herts, Cambs and Beds: opening days, tours, food, dogs and the nearest station.",
     "why": "'vineyard essex', 'vineyards in essex', 'vineyard tour essex' and Suffolk queries (~28 impressions/wk) at positions 42-90; title only said East of England (Otis 29 Nov)"
+  },
+  "v/brecks-vineyard.html": {
+    "title": "Brecks Vineyard, Norfolk: Cellar Door, Tours & Tastings",
+    "description": "Visiting Brecks Vineyard in the Norfolk Brecks: a weekday cellar door, Slow Sundays, last-Friday evenings in the barn and in-depth tastings.",
+    "why": "'brecks vineyard' 72 impr pos 9.2, 'brecks vineyard norfolk' pos 8 (GSC 18 Nov-1 Dec)"
+  },
+  "v/brabourne-vineyard.html": {
+    "title": "Brabourne Vineyard, Kent: Visiting, Private Tours & Stays",
+    "description": "Planning a visit to Brabourne Vineyard near Ashford? It runs private tours for your group only, with Fig Cottage to stay in and animals to meet.",
+    "why": "'brabourne vineyard open day' 33 impr pos 8.3; page answers how visits work"
+  },
+  "v/beacon-down-vineyard.html": {
+    "title": "Beacon Down Vineyard, Heathfield: Tours, Café & Shop",
+    "why": "'beacon down vineyard' pos 9.8"
+  },
+  "v/bluestone-vineyard.html": {
+    "title": "Bluestone Vineyard, Salisbury: Opening Hours & Tours",
+    "why": "'bluestone vineyard' pos 10.1; page has confirmed opening hours"
+  },
+  "v/black-chalk.html": {
+    "title": "Black Chalk Vineyard: Tours, Prices & Lunch, Test Valley",
+    "description": "Black Chalk in Hampshire's Test Valley is open seven days a week: a £35 winter tour and tasting with lunch, summer public tours and Friday Night Lates.",
+    "why": "'black chalk vineyard prices' 13 impr pos 11.2; page lists tour prices"
+  },
+  "v/chapel-down-winery.html": {
+    "title": "Chapel Down Winery, Tenterden: Tours, Tasting & Shop",
+    "why": "'chapel down winery' and 'chapel down wine tasting' pos 28-29"
+  },
+  "v/court-garden-vineyard.html": {
+    "title": "Court Garden Vineyard, Ditchling: Tours & Wine Tasting",
+    "why": "'court garden sparkling wine' pos 17.7; tour questions pos 5-7"
   }
 }

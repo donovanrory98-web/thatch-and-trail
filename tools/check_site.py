@@ -22,6 +22,21 @@ def attr(tag, name):
     m = re.search(name + r'="([^"]*)"', tag)
     return m.group(1) if m else None
 errs, warns = [], []
+# Self-healing: every page gets a 301 from its ".html" address to the clean one,
+# so Google never indexes two copies of a page (it splits the ranking).
+red_path = os.path.join(root, "_redirects")
+red_txt = open(red_path, encoding="utf-8").read() if os.path.exists(red_path) else ""
+have = {l.split()[0] for l in red_txt.splitlines() if l.strip() and not l.startswith("#")}
+add = []
+for rel in sorted(pages):
+    if rel.startswith("404") or re.match(r"google[0-9a-f]+\.html$", rel): continue
+    src = "/" + rel
+    if src in have: continue
+    dst = "/" + (rel[:-len("index.html")] if rel.endswith("index.html") else rel[:-5])
+    add.append(f"{src}  {dst}  301!")
+if add:
+    open(red_path, "a", encoding="utf-8").write(("" if red_txt.endswith("\n") or not red_txt else "\n") + "\n".join(add) + "\n")
+    print(f"added {len(add)} .html redirects to _redirects")
 for rel, html in pages.items():
     if rel.startswith("404") or re.match(r"google[0-9a-f]+\.html$", rel): continue
     if re.search(r'<meta[^>]*name="robots"[^>]*noindex', html): continue
