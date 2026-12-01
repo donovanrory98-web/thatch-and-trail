@@ -28,8 +28,8 @@
   },
   "guide/vineyards-with-accommodation.html": {
     "description": "Shepherd's huts, Jacobean farmhouses, vineyard lodges and a converted hop barn: the 14 Sussex vineyards where you can stay the night on the estate.",
-    "title": "Sussex Vineyards with Accommodation: 14 Vineyard Stays",
-    "why": "'sussex vineyards with accommodation' pos 8.3, 'vineyard stays near me' 11, 'sussex vineyard stays' 17; title never said accommodation (Otis 29 Nov)"
+    "title": "Sussex Vineyard Stays: 14 Vineyards with Accommodation",
+    "why": "'sussex vineyard stays' 32 impr pos 14.3, 'vineyard stays sussex' 21 impr: lead with the searched phrase"
   },
   "guide/vineyards-with-restaurants.html": {
     "description": "The 16 Sussex vineyards that serve food on site, 6 in East Sussex and 10 in West: Michelin-recommended dining rooms, tapas among the vines and cafés.",
@@ -37,7 +37,9 @@
     "why": "'best sussex vineyards with restaurants' pos 11, 'east sussex vineyards with restaurants' 7.5, 'east sussex vineyards' 13 impr at 94 (Otis 29 Nov)"
   },
   "trail/chichester-petworth.html": {
-    "description": "West Sussex at its most polished: luxury lodges, tasting terraces and boutique sparkling specialists between the Downs and the coast."
+    "description": "West Sussex at its most polished: luxury lodges, tasting terraces and boutique sparkling specialists between the Downs and the coast.",
+    "title": "Vineyards Near Chichester & Petworth: 6 to Visit",
+    "why": "old title said 5, page lists 6"
   },
   "days/robertsbridge-day.html": {
     "title": "Robertsbridge in a Day: Three Sussex Vineyards",
@@ -102,5 +104,14 @@
   "v/court-garden-vineyard.html": {
     "title": "Court Garden Vineyard, Ditchling: Tours & Wine Tasting",
     "why": "'court garden sparkling wine' pos 17.7; tour questions pos 5-7"
+  },
+  "trail/haywards-heath-ditchling.html": {
+    "title": "Vineyards Near Haywards Heath & Ditchling: 7 to Visit",
+    "h1": "Vineyards near Haywards Heath & Ditchling",
+    "why": "'vineyards near haywards heath' 28 impr pos 11.3 (GSC Nov); old title said 5, page lists 7"
+  },
+  "trail/east-grinstead-high-weald.html": {
+    "title": "Vineyards Near East Grinstead & Tunbridge Wells: 4 to Visit",
+    "why": "old title said 3, page lists 4; Busi Jacobsohn and Wildwood are near Tunbridge Wells"
   }
 }
