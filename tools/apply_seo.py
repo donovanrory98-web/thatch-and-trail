@@ -6,12 +6,25 @@ root = os.path.join(here, "..", "site")
 rules = json.load(open(os.path.join(here, "seo_overrides.json"), encoding="utf-8"))
 def esc(s): return html.escape(s, quote=True)
 changed = 0
+# "{n}" in a title/description/h1 = live count of vineyards on that page, so counts never go stale
+try:
+    _reg = open(os.path.join(root, "regions", "index.html"), encoding="utf-8").read()
+    _EST = json.loads(re.search(r'id="hub-map-data">(.*?)</script>', _reg, re.S).group(1))
+except Exception:
+    _EST = []
+def live_count(page, h):
+    n = len(set(re.findall(r'<a class="card"[^>]*href="/v/([a-z0-9-]+)"', h)))
+    if n: return n
+    region = page.split("/")[0]
+    return sum(1 for e in _EST if e.get("r") == region)
 for page, r in rules.items():
     if page.startswith("_"): continue
     p = os.path.join(root, page)
     if not os.path.exists(p):
         print("missing", page); continue
     h = open(p, encoding="utf-8").read(); o = h
+    if any("{n}" in str(v) for v in r.values()):
+        n = str(live_count(page, h)); r = {k: (v.replace("{n}", n) if isinstance(v, str) else v) for k, v in r.items()}
     if "title" in r:
         t = esc(r["title"]).replace("&#x27;", "'")
         h = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", h, count=1, flags=re.S)
@@ -24,7 +37,7 @@ for page, r in rules.items():
             h = re.sub(r'(<meta[^>]*content=")[^"]*("[^>]*' + re.escape(prop) + ')', lambda m: m.group(1) + d + m.group(2), h)
             h = re.sub(r'(<meta[^>]*' + re.escape(prop) + r'[^>]*content=")[^"]*(")', lambda m: m.group(1) + d + m.group(2), h)
     if "h1" in r:
-        h = re.sub(r"(<h1[^>]*>)[^<]*", lambda m: m.group(1) + esc(r["h1"]).replace("&#x27;", "'"), h, count=1)
+        h = re.sub(r"(<h1[^>]*>).*?(</h1>)", lambda m: m.group(1) + esc(r["h1"]).replace("&#x27;", "'") + m.group(2), h, count=1, flags=re.S)
     if h != o:
         open(p, "w", encoding="utf-8").write(h); changed += 1; print("updated", page)
 # Vineyard pages: the estate's own site always wins the click for its name, so our

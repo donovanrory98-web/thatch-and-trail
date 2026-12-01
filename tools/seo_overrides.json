@@ -13,9 +13,9 @@
     "why": "'sussex vineyards', 'wine tasting in sussex', 'sussex vineyard tours'; title said 32, page lists 33"
   },
   "days/rother-weekend.html": {
-    "title": "Rother Wine Triangle: A Vineyard Weekend Near Rye",
-    "description": "Three Rother Wine Triangle vineyards you can visit, all within twenty minutes of Rye, and every one of them has somewhere to sleep.",
-    "why": "44 impressions for 'rother wine triangle' at positions 35-51, but the title didn't say it"
+    "title": "A Vineyard Weekend Near Rye: 3 Estates with Rooms",
+    "description": "Two days, three vineyards within twenty minutes of Rye, and every one has somewhere to sleep: Charles Palmer, Tillingham and Oxney Organic.",
+    "why": "Was competing with the trail page for 'rother wine triangle' (127 impr, pos 42, split across 3 pages). One page per search: the trail page owns it now; this one is the weekend plan."
   },
   "days/pulborough-three-vineyards.html": {
     "title": "Vineyards Near Pulborough: A Day Out by Train",
@@ -46,7 +46,7 @@
     "description": "Three vineyards, all open, all within fifteen minutes of Robertsbridge station, and unusually all three have accommodation on site."
   },
   "kent/index.html": {
-    "title": "Kent Vineyards to Visit: All 22, Tours & Tastings",
+    "title": "Kent Vineyards to Visit: All {n}, Tours & Wine Tasting",
     "h1": "Kent vineyards to visit",
     "why": "'kent vineyards' 3,600/mo, difficulty 17: the biggest county search"
   },
@@ -70,7 +70,7 @@
     "h1": "Horsham vineyards & the Arun Valley"
   },
   "east/index.html": {
-    "title": "Essex, Suffolk & Norfolk Vineyards: 15 to Visit",
+    "title": "Essex, Suffolk & Norfolk Vineyards: {n} to Visit",
     "description": "15 East of England vineyards open to visitors in Essex, Suffolk, Norfolk, Herts, Cambs and Beds: opening days, tours, food, dogs and the nearest station.",
     "why": "'vineyard essex', 'vineyards in essex', 'vineyard tour essex' and Suffolk queries (~28 impressions/wk) at positions 42-90; title only said East of England (Otis 29 Nov)"
   },
@@ -113,5 +113,22 @@
   "trail/east-grinstead-high-weald.html": {
     "title": "Vineyards Near East Grinstead & Tunbridge Wells: 4 to Visit",
     "why": "old title said 3, page lists 4; Busi Jacobsohn and Wildwood are near Tunbridge Wells"
+  },
+  "sussex/index.html": {
+    "title": "Sussex Vineyards to Visit: All {n}, Tours & Tastings",
+    "h1": "Sussex vineyards to visit",
+    "why": "'sussex vineyards', 'vineyard sussex', 'sussex vineyard' ~100 impr at 68-72 (GSC Nov); H1 said 'Discover Sussex's vineyards'"
+  },
+  "west-sussex/index.html": {
+    "title": "West Sussex Vineyards to Visit: All {n}, Tours & Tastings",
+    "why": "count was stale (18 vs 19)"
+  },
+  "east-sussex/index.html": {
+    "title": "East Sussex Vineyards to Visit: All {n}, Tours & Tastings",
+    "why": "'vineyard east sussex' 63 + 'east sussex vineyards' 51 impr at 60-68; live count"
+  },
+  "trail/rother-wine-triangle.html": {
+    "title": "The Rother Wine Triangle: {n} Vineyards Near Rye",
+    "why": "'rother wine triangle' 127 impr in Nov at pos 42, split across /trail/, the weekend page and Charles Palmer; this is the page that should own it"
   }
 }
