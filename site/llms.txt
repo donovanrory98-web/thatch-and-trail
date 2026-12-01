@@ -1,6 +1,6 @@
 # Thatch & Trail
 
-> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 150 vineyards and wineries open to visitors, 127 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
+> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 153 vineyards and wineries open to visitors, 130 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
 
 "Estate-verified" means the estate itself confirmed the details to Thatch & Trail by email; the month of confirmation is shown on each page. Details not confirmed by the estate are labelled "From their website". Thatch & Trail does not accept payment for listings or reviews. Last updated November 2026.
 
@@ -71,3 +71,9 @@
 - [Loddington Farm](https://thatchandtrail.com/farms/loddington-farm): A regenerative farm at Linton with a farm shop, the Loddington Tap, a weekend farm trail, rotating food trucks and pick-your-own pumpkins before Halloween.
 - [Felderland PYO Farm](https://thatchandtrail.com/farms/felderland-farm): A pick-your-own farm near Sandwich, from tulips in April through strawberries, cherries and summer fruit to a pumpkin patch in October. New fruit is coming in 2027.
 - [Quex Barn](https://thatchandtrail.com/farms/quex-barn): A farm shop, butchery and restaurant on the Quex Park Estate, selling the farm’s own grass-reared beef and lamb and the estate’s veg, with a fishmonger four days a week.
+- [Crockford Bridge Farm](https://thatchandtrail.com/farms/crockford-bridge-farm): A family pick-your-own farm at Addlestone with the Wilding Barn for gelato, pumpkin picking and a Pumpkin Festival in October, a monthly vintage market and Christmas trees.
+
+## Newly verified (December 2026)
+- [Abingworth Vineyard](https://thatchandtrail.com/v/abingworth-vineyard): A young family-run estate at Thakeham, planted in 2022, making English still and sparkling wine, with pop-up tours and tastings in summer and seasonal events in the winery.
+- [Gorsley Vineyard](https://thatchandtrail.com/v/gorsley-vineyard): A boutique family-owned vineyard in the East Kent countryside at Pett Bottom, specialising in English sparkling wine, with bring-a-picnic Open Days and tours from spring.
+- [Rowton Vineyard](https://thatchandtrail.com/v/rowton-vineyard): A Shropshire vineyard run by twins near Shrewsbury, growing Solaris and Pinot Noir Précoce, with a cellar door at Rowton Barns by appointment and tour and tasting days.
