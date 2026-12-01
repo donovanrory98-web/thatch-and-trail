@@ -27,4 +27,28 @@ for page, r in rules.items():
         h = re.sub(r"(<h1[^>]*>)[^<]*", lambda m: m.group(1) + esc(r["h1"]).replace("&#x27;", "'"), h, count=1)
     if h != o:
         open(p, "w", encoding="utf-8").write(h); changed += 1; print("updated", page)
-print(changed, "pages updated")
+# Vineyard pages: the estate's own site always wins the click for its name, so our
+# title has to offer what theirs doesn't: an independent visitor guide (1 Dec 2026).
+# Only rewrites the old generated pattern; hand-picked titles above are left alone.
+def set_title(h, t):
+    t = esc(t).replace("&#x27;", "'")
+    h = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", h, count=1, flags=re.S)
+    for prop in ('property="og:title"', 'name="twitter:title"'):
+        h = re.sub(r'(<meta[^>]*content=")[^"]*("[^>]*' + re.escape(prop) + ')', lambda m: m.group(1) + t + m.group(2), h)
+        h = re.sub(r'(<meta[^>]*' + re.escape(prop) + r'[^>]*content=")[^"]*(")', lambda m: m.group(1) + t + m.group(2), h)
+    return h
+vdir = os.path.join(root, "v"); vchanged = 0
+for f in sorted(os.listdir(vdir)) if os.path.isdir(vdir) else []:
+    if not f.endswith(".html") or ("v/" + f) in rules: continue
+    p = os.path.join(vdir, f); h = open(p, encoding="utf-8").read()
+    m = re.search(r"<title>(.*?)</title>", h, re.S)
+    if not m: continue
+    old = html.unescape(m.group(1)).strip()
+    mm = re.match(r"^(.*?): tours & tastings(?: in (.*))?$", old)
+    if not mm: continue
+    name, county = mm.group(1), mm.group(2)
+    for cand in ([f"{name}, {county}: Tours, Tastings & Visitor Guide"] if county else []) + \
+                [f"{name}: Tours, Tastings & Visitor Guide", f"{name}: Visitor Guide"]:
+        if len(cand) <= 60: break
+    open(p, "w", encoding="utf-8").write(set_title(h, cand)); vchanged += 1
+print(changed, "pages updated;", vchanged, "vineyard titles set to the visitor-guide pattern")

@@ -22,6 +22,11 @@ def attr(tag, name):
     m = re.search(name + r'="([^"]*)"', tag)
     return m.group(1) if m else None
 errs, warns = [], []
+# Keep search titles right on every run (new pages from any build script included)
+import subprocess
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "apply_seo.py")], stdout=subprocess.DEVNULL)
+for rel in list(pages):
+    pages[rel] = open(os.path.join(root, rel), encoding="utf-8", errors="ignore").read()
 # Self-healing: every page gets a 301 from its ".html" address to the clean one,
 # so Google never indexes two copies of a page (it splits the ranking).
 red_path = os.path.join(root, "_redirects")
