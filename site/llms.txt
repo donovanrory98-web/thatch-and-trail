@@ -1,6 +1,6 @@
 # Thatch & Trail
 
-> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 153 vineyards and wineries open to visitors, 130 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
+> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 154 vineyards and wineries open to visitors, 131 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
 
 "Estate-verified" means the estate itself confirmed the details to Thatch & Trail by email; the month of confirmation is shown on each page. Details not confirmed by the estate are labelled "From their website". Thatch & Trail does not accept payment for listings or reviews. Last updated November 2026.
 
@@ -72,8 +72,12 @@
 - [Felderland PYO Farm](https://thatchandtrail.com/farms/felderland-farm): A pick-your-own farm near Sandwich, from tulips in April through strawberries, cherries and summer fruit to a pumpkin patch in October. New fruit is coming in 2027.
 - [Quex Barn](https://thatchandtrail.com/farms/quex-barn): A farm shop, butchery and restaurant on the Quex Park Estate, selling the farm’s own grass-reared beef and lamb and the estate’s veg, with a fishmonger four days a week.
 - [Crockford Bridge Farm](https://thatchandtrail.com/farms/crockford-bridge-farm): A family pick-your-own farm at Addlestone with the Wilding Barn for gelato, pumpkin picking and a Pumpkin Festival in October, a monthly vintage market and Christmas trees.
+- [Groom’s Farm Shop](https://thatchandtrail.com/farms/grooms-farm-shop): A butcher’s and farm shop at Willowdene Farm, Ivinghoe, with homemade sausages, pasties, sausage rolls, scotch eggs, quiches and pies, open Thursday to Saturday.
+- [Castle Farm](https://thatchandtrail.com/farms/castle-farm): A family farm in the Darent Valley at Shoreham, with lavender fields in summer, sunflowers in August, and a farm shop and coffee cart open all year.
+- [Brogdale Collections](https://thatchandtrail.com/farms/brogdale-collections): The orchards at Brogdale Farm near Faversham, run by a charity, with self-guided orchard walks all year, pick-your-own fruit from June to October and fruit festivals through the year.
 
 ## Newly verified (December 2026)
+- [Birchden Vineyards](https://thatchandtrail.com/v/birchden-vineyards): A vineyard at Birchden Farm near Groombridge, with Saturday vineyard tours, a café open Tuesday to Sunday, and a tour timed to meet the Spa Valley Railway steam train.
 - [Abingworth Vineyard](https://thatchandtrail.com/v/abingworth-vineyard): A young family-run estate at Thakeham, planted in 2022, making English still and sparkling wine, with pop-up tours and tastings in summer and seasonal events in the winery.
 - [Gorsley Vineyard](https://thatchandtrail.com/v/gorsley-vineyard): A boutique family-owned vineyard in the East Kent countryside at Pett Bottom, specialising in English sparkling wine, with bring-a-picnic Open Days and tours from spring.
 - [Rowton Vineyard](https://thatchandtrail.com/v/rowton-vineyard): A Shropshire vineyard run by twins near Shrewsbury, growing Solaris and Pinot Noir Précoce, with a cellar door at Rowton Barns by appointment and tour and tasting days.
