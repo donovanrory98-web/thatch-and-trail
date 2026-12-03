@@ -1,6 +1,6 @@
 # Thatch & Trail
 
-> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 154 vineyards and wineries open to visitors, 131 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
+> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 155 vineyards and wineries open to visitors, 132 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
 
 "Estate-verified" means the estate itself confirmed the details to Thatch & Trail by email; the month of confirmation is shown on each page. Details not confirmed by the estate are labelled "From their website". Thatch & Trail does not accept payment for listings or reviews. Last updated November 2026.
 
@@ -77,6 +77,7 @@
 - [Brogdale Collections](https://thatchandtrail.com/farms/brogdale-collections): The orchards at Brogdale Farm near Faversham, run by a charity, with self-guided orchard walks all year, pick-your-own fruit from June to October and fruit festivals through the year.
 
 ## Newly verified (December 2026)
+- [Loversall Vineyard](https://thatchandtrail.com/v/loversall-vineyard): A vineyard on Loversall Farm near Doncaster, with adventure tours from May to September that include a wine tasting, a charcuterie board, a boat ride and a tram ride around the farm and vineyard.
 - [Birchden Vineyards](https://thatchandtrail.com/v/birchden-vineyards): A vineyard at Birchden Farm near Groombridge, with Saturday vineyard tours, a café open Tuesday to Sunday, and a tour timed to meet the Spa Valley Railway steam train.
 - [Abingworth Vineyard](https://thatchandtrail.com/v/abingworth-vineyard): A young family-run estate at Thakeham, planted in 2022, making English still and sparkling wine, with pop-up tours and tastings in summer and seasonal events in the winery.
 - [Gorsley Vineyard](https://thatchandtrail.com/v/gorsley-vineyard): A boutique family-owned vineyard in the East Kent countryside at Pett Bottom, specialising in English sparkling wine, with bring-a-picnic Open Days and tours from spring.
