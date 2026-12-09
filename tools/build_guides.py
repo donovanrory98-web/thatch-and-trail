@@ -316,7 +316,7 @@ def whats_on(vs):
                 '<a href="/guide/vineyards-in-winter">vineyards open in winter</a> and <a href="/guide/dog-friendly-vineyards">dog-friendly vineyards</a>.</p>'
                 '<p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>\n</section>\n</div>\n')
     wr("guide/whats-on.html", head + "\n".join(body) + foot)
-    return "guide/whats-on", len(items), soon[:3], pages
+    return "guide/whats-on", len(items), soon[:3], pages, ([i for i in items if i.get("eslug")] or items)[:5]
 
 
 MONTHS = {m: n for n, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
@@ -338,7 +338,7 @@ def event_start(i):
 
 
 def short_title(i):
-    t = re.split(r"(?<=[.!?])\s|:\s", i["text"].replace(" (from their website)", ""))[0].strip().rstrip(".")
+    t = re.split(r"(?<=[.!?;])\s|:\s", i["text"].replace(" (from their website)", ""))[0].strip().rstrip(".;")
     return t if len(t) <= 70 else t[:67].rsplit(" ", 1)[0] + "…"
 
 
@@ -403,22 +403,23 @@ def event_pages(items, meta):
 
 
 def home_strip(top):
-    """A 'What's on this week' line on the homepage, refreshed every build."""
+    """'What's on this week' near the top of the homepage, and a What's on button in the hero, refreshed every build."""
     h = rd("index.html")
-    if not top:
-        block = ""
-    else:
-        lis = "".join(f'<li><b>{html.escape(i["when"])}</b> <a href="/{i["kind"]}/{i["slug"]}">{html.escape(i["name"])}</a></li>' for i in top)
-        block = (f'<section class="wrap won" aria-label="What’s on this week"><p><b>What’s on this week</b> · updated {TODAY:%-d %b}</p>'
-                 f'<ul>{lis}</ul><p><a href="/guide/whats-on">Everything on at vineyards →</a></p></section>')
-    block = "<!--won:start-->" + block + "<!--won:end-->"
-    if "<!--won:start-->" in h:
-        h = re.sub(r"<!--won:start-->.*?<!--won:end-->", lambda m: block, h, flags=re.S)
-    else:
-        i = h.find("</main>")
-        if i < 0:
-            return False
-        h = h[:i] + block + h[i:]
+    h = re.sub(r"<!--won:start-->.*?<!--won:end-->", "", h, flags=re.S)
+    if top:
+        def href(i):
+            return f'/events/{i["eslug"]}' if i.get("eslug") else f'/{i["kind"]}/{i["slug"]}'
+        lis = "".join(f'<li><b>{html.escape(i["when"])}</b> <a href="{href(i)}">{html.escape(short_title(i))}</a>, {html.escape(i["name"])}</li>' for i in top)
+        block = (f'<!--won:start--><section class="wrap won" aria-label="What’s on at vineyards"><p><b>What’s on at vineyards</b> · updated {TODAY:%-d %b}</p>'
+                 f'<ul>{lis}</ul><p><a href="/guide/whats-on">Everything on at vineyards →</a></p></section><!--won:end-->')
+        anchor = '<section aria-label="What Thatch and Trail helps you find"'
+        if anchor in h:
+            h = h.replace(anchor, block + "\n" + anchor, 1)
+        else:
+            i = h.find("</main>")
+            h = h[:i] + block + h[i:]
+    h = re.sub(r'<a class="btn btn-ghost" href="[^"]*">[^<]*</a>', '<a class="btn btn-ghost" href="/guide/whats-on">What’s on this week</a>', h, count=1)
+    h = re.sub(r"(estate-checked · updated )[A-Z][a-z]+ \d{4}", lambda m: m.group(1) + f"{TODAY:%-d %B %Y}", h, count=1)
     if ".won{" not in h:
         h = h.replace("</head>", "<style>.won{margin:28px auto;padding:18px 20px;border:1px solid rgba(0,0,0,.12);border-radius:14px}"
                       ".won ul{margin:8px 0;padding-left:18px}.won li{margin:4px 0}</style></head>", 1)
@@ -438,7 +439,7 @@ def main():
     if w:
         done.append(w[0]); print(f"what's on: {w[1]} events")
         print("menu links added:", link_everywhere(w[0], "What's on"))
-        print("homepage strip:", home_strip(w[2]))
+        print("homepage strip:", home_strip(w[4]))
         done += w[3]
     if done:
         sitemap(done + ["", "guide/christmas-at-the-vineyard"])
