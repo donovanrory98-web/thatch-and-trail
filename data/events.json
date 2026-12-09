@@ -45,6 +45,267 @@
    "text": "Winter tastings: a self-guided Sparkling Tasting Flight of three Rathfinny wines, or a guided tasting, from 6 January to 30 April 2027.",
    "src": "website",
    "url": "https://rathfinnyestate.com/rathfinny-events/autumn-and-winter-experiences-at-rathfinny-wine-estate/"
+  },
+  {
+   "slug": "abingworth-vineyard",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "when": "Sat 12 Dec",
+   "text": "Christmas in the Winery: an evening at the winery from 6.30pm to 9.30pm, with booking on their website.",
+   "src": "website",
+   "url": "https://www.abingworthvineyard.com/whats-on/"
+  },
+  {
+   "slug": "alder-vineyard",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "when": "Sun 31 Jan",
+   "text": "Haydon Biddle live in the vines: an afternoon session at Alder starting at 2.30pm on Sunday 31 January.",
+   "src": "website",
+   "url": "https://www.aldervineyard.uk/kitchen/"
+  },
+  {
+   "slug": "ark-wines-mount-farm",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "when": "Sun 20 Dec",
+   "text": "Swedish Christmas Julbord: a traditional Swedish Christmas buffet served at the winery, booked through their ticket page.",
+   "src": "website",
+   "url": "https://arkwines.co.uk/events/"
+  },
+  {
+   "slug": "ark-wines-mount-farm",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "when": "Wed 23 Dec",
+   "text": "Stitch and Wine Club: a drop-in evening from 7pm for knitting and crafts with a glass of wine. No booking needed.",
+   "src": "website",
+   "url": "https://arkwines.co.uk/events/"
+  },
+  {
+   "slug": "ark-wines-mount-farm",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "when": "Fri 1 Jan",
+   "text": "New Year’s Day at Mount Farm Vineyards: open for walk-ins from noon to 5pm, with an à la carte menu, snacks, mulled wine and self-guided walking routes.",
+   "src": "website",
+   "url": "https://arkwines.co.uk/events/"
+  },
+  {
+   "slug": "artelium-wine-estate",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "when": "Thu 10 Dec",
+   "text": "Sip and Sketch with Tom Middleton: a relaxed sketching evening, 7pm to 9pm, guided by a wildlife artist and served with Artelium wines.",
+   "src": "website",
+   "url": "https://www.artelium.com/visit-us/artelium-events-what-on/sip-and-sketch-with-tom-middleton"
+  },
+  {
+   "slug": "artelium-wine-estate",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "when": "Fri 11 Dec to Sat 12 Dec",
+   "text": "Tasting Menu Weekend: a six-course tasting menu in the tasting room, each course paired with Sussex wines, with lunch or dinner sittings.",
+   "src": "website",
+   "url": "https://www.artelium.com/visit-us/artelium-events-what-on/tasting-menu-weekend-december"
+  },
+  {
+   "slug": "ashling-park-estate",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "when": "Sun 24 Jan",
+   "text": "Burns Night Supper: Sunday 24 January at 6.30pm, with tickets booked through their events page.",
+   "src": "website",
+   "url": "https://ashlingpark.co.uk/events/"
+  },
+  {
+   "slug": "bailey-hills",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "when": "Sat 12 Dec",
+   "text": "Festive Fizz: a Saturday evening of live festive music and drinks, 7.30pm to 10.30pm.",
+   "src": "website",
+   "url": "https://baileyhills.co.uk/pages/special-events"
+  },
+  {
+   "slug": "bailey-hills",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "when": "Sat 19 Dec",
+   "text": "Festive Fizz: a Saturday evening of live festive music and drinks, 7.30pm to 10.30pm.",
+   "src": "website",
+   "url": "https://baileyhills.co.uk/pages/special-events"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "when": "Thu 10 Dec",
+   "text": "Collective Christmas Party: a three-course dinner followed by live entertainment and dancing, 7pm to 11pm.",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "when": "Fri 11 Dec",
+   "text": "Collective Christmas Party: a three-course dinner followed by live entertainment and dancing, 7pm to 11pm.",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "when": "Sun 13 Dec",
+   "text": "Chocolate Making Workshop with Atelier: chocolate tempering and decorating with a welcome glass of fizz, in two sessions (11am and 2pm).",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "when": "Thu 17 Dec",
+   "text": "Game Dinner: a four-course game dinner with wine pairings available, 7pm to 10pm.",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "when": "Fri 18 Dec",
+   "text": "Collective Christmas Party: a three-course dinner followed by live entertainment and dancing, 7pm to 11pm.",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "when": "Fri 25 Dec",
+   "text": "Christmas Day lunch: a vineyard walk followed by a five-course lunch in the Winemakers’ Kitchen.",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "when": "Sat 26 Dec",
+   "text": "Boxing Day Tour, Tasting and Festive Platter: a winery tour, a tutored tasting and a sharing platter, with morning and afternoon sessions.",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "balfour-winery",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "when": "Fri 12 Feb to Sun 14 Feb",
+   "text": "Valentine’s Day Sharing Menu: a sharing menu for two in the Winemakers’ Kitchen, over the Valentine’s weekend.",
+   "src": "website",
+   "url": "https://balfourwinery.com/visit/whats-on/"
+  },
+  {
+   "slug": "beacon-down-vineyard",
+   "start": "2026-12-11",
+   "end": "2026-12-20",
+   "when": "Fri 11 Dec to Sun 20 Dec",
+   "text": "Christmas Afternoon Teas: festive afternoon tea at the vineyard from 2pm on 11, 12, 13, 18, 19 and 20 December, with savoury and sweet treats and a hot drink included.",
+   "src": "website",
+   "url": "https://www.beacondown.co.uk/events/2026/12/11/christmas-afternoon-teas"
+  },
+  {
+   "slug": "birchden-vineyards",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "when": "Fri 11 Dec",
+   "text": "Festive Cheese and Wine: a relaxed pairing evening in the Tasting Den, 7pm to 9pm, hosted by a local cheese expert and the owner.",
+   "src": "website",
+   "url": "https://birchdenvineyards.co.uk/products/festive-cheese-wine"
+  },
+  {
+   "slug": "birchden-vineyards",
+   "start": "2026-12-12",
+   "end": "2026-12-20",
+   "when": "Sat 12 Dec to Sun 20 Dec",
+   "text": "Winter Magic Christmas Markets: open on Saturdays and Sundays, with live jazz every Sunday. Saturdays 9am to 5pm, Sundays 9am to 4pm.",
+   "src": "website",
+   "url": "https://birchdenvineyards.co.uk/products/winter-magic"
+  },
+  {
+   "slug": "black-chalk",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "when": "Fri 11 Dec",
+   "text": "Loaded Flatbreads in the Tasting Room: a Friday food evening with Earth to Oven, 5pm to 9pm, booked as a table.",
+   "src": "website",
+   "url": "https://blackchalkwine.co.uk/pages/whats-on"
+  },
+  {
+   "slug": "black-chalk",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "when": "Fri 18 Dec",
+   "text": "Indian Street Food in the Tasting Room: a Friday food evening with Chaat Food Truck, 5pm to 9pm, booked as a table.",
+   "src": "website",
+   "url": "https://blackchalkwine.co.uk/pages/whats-on"
+  },
+  {
+   "slug": "black-chalk",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "when": "Thu 31 Dec to Fri 1 Jan",
+   "text": "Festive Walking Tour and Tasting: a walk through the Hampshire countryside with a tasting, at 11am on 31 December and 1 January.",
+   "src": "website",
+   "url": "https://blackchalkwine.co.uk/pages/whats-on"
+  },
+  {
+   "slug": "bolney-wine-estate",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "when": "Fri 11 Dec",
+   "text": "Festive Fridays: an early-evening get-together with live music, festive food and Bolney wine in the restaurant, 6.30pm to 10pm.",
+   "src": "website",
+   "url": "https://bolneywineestate.com/estate-events/"
+  },
+  {
+   "slug": "bolney-wine-estate",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "when": "Sat 12 Dec",
+   "text": "12 Wines of Christmas Tasting: a guided tasting of 12 Bolney wines chosen for Christmas, from sparkling to Pinot Noir, at 11am. Bookable online.",
+   "src": "website",
+   "url": "https://bolneywineestate.com/estate-events/"
+  },
+  {
+   "slug": "bolney-wine-estate",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "when": "Fri 18 Dec",
+   "text": "Festive Fridays: an early-evening get-together with live music, festive food and Bolney wine in the restaurant, 6.30pm to 10pm.",
+   "src": "website",
+   "url": "https://bolneywineestate.com/estate-events/"
+  },
+  {
+   "slug": "bolney-wine-estate",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "when": "Sat 19 Dec",
+   "text": "12 Wines of Christmas Tasting: a guided tasting of 12 Bolney wines chosen for Christmas, from sparkling to Pinot Noir, at 11am. Bookable online.",
+   "src": "website",
+   "url": "https://bolneywineestate.com/estate-events/"
+  },
+  {
+   "slug": "bolney-wine-estate",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "when": "Thu 31 Dec",
+   "text": "New Year’s Eve Celebration at Bolney: from 7.30pm, a fizz welcome, canapés, a three-course set menu, live music and a midnight toast. Over-18s only.",
+   "src": "website",
+   "url": "https://bolneywineestate.com/estate-events/"
   }
  ]
 }
