@@ -64,20 +64,10 @@
   "h1": "South West vineyards you can visit",
   "why": "'devon vineyards' 590/mo (difficulty 0), 'cornwall vineyards' 390/mo; fixes 'The South West vineyards' wording"
  },
- "trail/horsham-arun-valley.html": {
-  "title": "Horsham Vineyards: 8 to Visit in the Arun Valley",
-  "why": "'horsham vineyard' 42 impr pos 10.7, 'wine tasting horsham' pos 12: H1 now says it",
-  "h1": "Horsham vineyards & the Arun Valley"
- },
  "east/index.html": {
   "title": "Essex, Suffolk & Norfolk Vineyards: {n} to Visit",
   "description": "15 East of England vineyards open to visitors in Essex, Suffolk, Norfolk, Herts, Cambs and Beds: opening days, tours, food, dogs and the nearest station.",
   "why": "'vineyard essex', 'vineyards in essex', 'vineyard tour essex' and Suffolk queries (~28 impressions/wk) at positions 42-90; title only said East of England (Otis 29 Nov)"
- },
- "v/brecks-vineyard.html": {
-  "title": "Brecks Vineyard, Norfolk: Cellar Door, Tours & Tastings",
-  "description": "Visiting Brecks Vineyard in the Norfolk Brecks: a weekday cellar door, Slow Sundays, last-Friday evenings in the barn and in-depth tastings.",
-  "why": "'brecks vineyard' 72 impr pos 9.2, 'brecks vineyard norfolk' pos 8 (GSC 18 Nov-1 Dec)"
  },
  "v/brabourne-vineyard.html": {
   "title": "Brabourne Vineyard, Kent: Visiting, Private Tours & Stays",
