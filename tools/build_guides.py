@@ -236,6 +236,45 @@ def prune_diaries():
     return n
 
 
+def weekend_page(items):
+    """/guide/vineyard-events-this-weekend: Friday to Sunday, rebuilt every publish."""
+    wd = TODAY.weekday()
+    fri = TODAY + datetime.timedelta(days=(4 - wd) % 7) if wd < 4 else TODAY - datetime.timedelta(days=wd - 4)
+    sun = fri + datetime.timedelta(days=2)
+    on = [i for i in items if (i["start"] or TODAY) <= sun and i["until"] >= max(fri, TODAY)]
+    nxt = [i for i in items if (i["start"] or i["until"]) > sun][:8]
+    span = f"{fri:%-d}–{sun:%-d %B %Y}" if fri.month == sun.month else f"{fri:%-d %b}–{sun:%-d %b %Y}"
+    url = f"{BASE}/guide/vineyard-events-this-weekend"
+    title = f"Vineyard Events This Weekend ({fri:%-d}–{sun:%-d %b})" if fri.month == sun.month else f"Vineyard Events This Weekend ({fri:%-d %b}–{sun:%-d %b})"
+    desc = (f"{len(on)} things on at vineyards this weekend, {span}: tastings, markets, tours and dinners, "
+            f"with booking links. Updated {TODAY:%-d %b}.")[:158]
+    def li(i):
+        href = f'/events/{i["eslug"]}' if i.get("eslug") else f'/{i["kind"]}/{i["slug"]}'
+        town = f' <i>{html.escape(i["town"])}</i>' if i["town"] else ""
+        return (f'<li><span class="au-when">{html.escape(i["when"])}</span><div><a href="{href}">{html.escape(short_title(i))}</a>, '
+                f'{html.escape(i["name"])}{town}<p>{html.escape(i["text"])}</p></div></li>')
+    ans = ("This weekend: " + "; ".join(f'{short_title(i)} at {i["name"]} ({i["when"]})' for i in on[:6]) + ".") if on else \
+          "Nothing dated this weekend yet. Many cellar doors are still open; see the full What's on list."
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "description": desc, "dateModified": TODAY.isoformat()},
+          {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
+              {"@type": "ListItem", "position": n + 1, "url": f'{BASE}/events/{i["eslug"]}'} for n, i in enumerate([x for x in on if x.get("eslug")])]},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": "What's on at vineyards this weekend?", "acceptedAnswer": {"@type": "Answer", "text": ans}}]}]
+    head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, "This weekend", ld)
+    body = ['<main id="main">\n<div class="wrap">',
+            '<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">This weekend</span></nav>',
+            f'<div class="hubhead">\n<p class="eyebrow">{html.escape(span)}</p>',
+            '<h1>Vineyard events this weekend</h1>',
+            f'<p class="lede">{len(on)} things on at vineyards from Friday to Sunday, {html.escape(span)}. Most need booking, so use the estate’s own link. '
+            f'Updated {TODAY:%-d %B %Y}.</p>\n</div>', '<section class="prose won">',
+            (f'<ul class="au-list">{"".join(li(i) for i in on)}</ul>' if on else '<p>Nothing dated this weekend yet.</p>'),
+            (f'<h2>Coming up after this weekend</h2><ul class="au-list">{"".join(li(i) for i in nxt)}</ul>' if nxt else ""),
+            '<p><a href="/guide/whats-on">Everything on at vineyards →</a></p>\n</section>\n</div>\n']
+    wr("guide/vineyard-events-this-weekend.html", head + "\n".join(body) + foot)
+    print("weekend page:", len(on), "events", span)
+    return "guide/vineyard-events-this-weekend"
+
+
 def whats_on(vs):
     meta = {v["slug"]: v for v in vs}
     items, seen = [], set()
@@ -281,6 +320,7 @@ def whats_on(vs):
         return (it["start"] or it["until"], it["name"])
     items.sort(key=sortkey)
     pages = event_pages(items, meta)
+    pages.append(weekend_page(items))
     week_end = TODAY + datetime.timedelta(days=7)
     soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
     later = [i for i in items if i not in soon]
@@ -311,7 +351,7 @@ def whats_on(vs):
             f'<h1>What’s on at vineyards: {month}</h1>',
             f'<p class="lede">Tastings, markets, parties and tours coming up at vineyards across England and Wales, soonest first. '
             f'Everything was confirmed by the estate itself unless it says it’s from their website, and dates drop off once they’ve passed. '
-            f'Updated {TODAY:%-d %B %Y}.</p>\n</div>']
+            f'Updated {TODAY:%-d %B %Y}.</p>\n<p><a href="/guide/vineyard-events-this-weekend">Just this weekend →</a></p>\n</div>']
     if soon:
         body.append('<section class="au-page-sec" id="this-week"><h2>This week</h2><ol class="au-diary au-diary--page">' + "".join(li(i) for i in soon) + "</ol></section>")
     if later:
@@ -427,7 +467,7 @@ def home_strip(top):
             return f'/events/{i["eslug"]}' if i.get("eslug") else f'/{i["kind"]}/{i["slug"]}'
         lis = "".join(f'<li><b>{html.escape(i["when"])}</b> <a href="{href(i)}">{html.escape(short_title(i))}</a>, {html.escape(i["name"])}</li>' for i in top)
         block = (f'<!--won:start--><section class="wrap won" aria-label="What’s on at vineyards"><p><b>What’s on at vineyards</b> · updated {TODAY:%-d %b}</p>'
-                 f'<ul>{lis}</ul><p><a href="/guide/whats-on">Everything on at vineyards →</a></p></section><!--won:end-->')
+                 f'<ul>{lis}</ul><p><a href="/guide/vineyard-events-this-weekend">This weekend</a> · <a href="/guide/whats-on">Everything on at vineyards →</a></p></section><!--won:end-->')
         anchor = '<section aria-label="What Thatch and Trail helps you find"'
         if anchor in h:
             h = h.replace(anchor, block + "\n" + anchor, 1)
