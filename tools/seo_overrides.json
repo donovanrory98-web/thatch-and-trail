@@ -1,134 +1,139 @@
 {
-  "_note": "Titles, descriptions and H1s chosen from Search Console queries (25 Nov) and OpenSEO UK search volumes (26 Nov). tools/apply_seo.py applies them after every build.",
-  "guide/vineyard-wedding-venues.html": {
-    "title": "Vineyard Wedding Venues in Sussex: 12 Wine Estates",
-    "description": "The 12 Sussex vineyards that host weddings and private events: tithe barns, garden bars, Grade I gardens and tasting rooms with a view.",
-    "h1": "Vineyard wedding venues in Sussex",
-    "why": "~400 impressions for 'vineyard wedding venues', 'winery wedding venues', 'wedding vineyard' at positions 30-65"
-  },
-  "guide/vineyards-open-to-visit.html": {
-    "title": "Sussex Vineyard Tours & Tastings: 33 Open to Visit",
-    "description": "The 33 Sussex vineyards running regular public tours and wine tastings, with opening days, food, dogs and the nearest station. No waiting for an open day.",
-    "h1": "Sussex vineyard tours and tastings: 33 open to visit",
-    "why": "'sussex vineyards', 'wine tasting in sussex', 'sussex vineyard tours'; title said 32, page lists 33"
-  },
-  "days/rother-weekend.html": {
-    "title": "A Vineyard Weekend Near Rye: 3 Estates with Rooms",
-    "description": "Two days, three vineyards within twenty minutes of Rye, and every one has somewhere to sleep: Charles Palmer, Tillingham and Oxney Organic.",
-    "why": "Was competing with the trail page for 'rother wine triangle' (127 impr, pos 42, split across 3 pages). One page per search: the trail page owns it now; this one is the weekend plan."
-  },
-  "days/pulborough-three-vineyards.html": {
-    "title": "Vineyards Near Pulborough: A Day Out by Train",
-    "description": "Seven Sussex vineyards sit within twenty minutes of Pulborough station. Three make an unhurried day on foot and by taxi, and one of them does lunch.",
-    "why": "'vineyard pulborough' at position 10.5; old description cut off mid-word"
-  },
-  "guide/vineyards-by-train.html": {
-    "title": "Vineyards Near London by Train: Sussex & Kent",
-    "why": "'vineyards near london by train' and 'kent vineyard tour without driving from london' at positions 9-11"
-  },
-  "guide/vineyards-with-accommodation.html": {
-    "description": "Shepherd's huts, Jacobean farmhouses, vineyard lodges and a converted hop barn: the 14 Sussex vineyards where you can stay the night on the estate.",
-    "title": "Sussex Vineyard Stays: 14 Vineyards with Accommodation",
-    "why": "'sussex vineyard stays' 32 impr pos 14.3, 'vineyard stays sussex' 21 impr: lead with the searched phrase"
-  },
-  "guide/vineyards-with-restaurants.html": {
-    "description": "The 16 Sussex vineyards that serve food on site, 6 in East Sussex and 10 in West: Michelin-recommended dining rooms, tapas among the vines and cafés.",
-    "title": "Sussex Vineyards with Restaurants: 16 in East & West",
-    "why": "'best sussex vineyards with restaurants' pos 11, 'east sussex vineyards with restaurants' 7.5, 'east sussex vineyards' 13 impr at 94 (Otis 29 Nov)"
-  },
-  "trail/chichester-petworth.html": {
-    "description": "West Sussex at its most polished: luxury lodges, tasting terraces and boutique sparkling specialists between the Downs and the coast.",
-    "title": "Vineyards Near Chichester & Petworth: 6 to Visit",
-    "why": "old title said 5, page lists 6"
-  },
-  "days/robertsbridge-day.html": {
-    "title": "Robertsbridge in a Day: Three Sussex Vineyards",
-    "description": "Three vineyards, all open, all within fifteen minutes of Robertsbridge station, and unusually all three have accommodation on site."
-  },
-  "kent/index.html": {
-    "title": "Kent Vineyards to Visit: All {n}, Tours & Wine Tasting",
-    "h1": "Kent vineyards to visit",
-    "why": "'kent vineyards' 3,600/mo, difficulty 17: the biggest county search"
-  },
-  "surrey/index.html": {
-    "title": "Surrey Vineyards to Visit: Tours & Tastings Near London",
-    "why": "'surrey vineyards' 880/mo; page already ranks for 'vineyards near london' (590/mo)"
-  },
-  "hampshire/index.html": {
-    "title": "Hampshire Vineyards to Visit: Tours & Tastings",
-    "why": "'hampshire vineyards' 590/mo"
-  },
-  "southwest/index.html": {
-    "title": "South West Vineyards: Devon, Cornwall, Dorset & More",
-    "description": "21 South West vineyards open to visitors, from Devon and Cornwall to Dorset and Somerset: opening days, tours, food, dogs and the nearest station.",
-    "h1": "South West vineyards you can visit",
-    "why": "'devon vineyards' 590/mo (difficulty 0), 'cornwall vineyards' 390/mo; fixes 'The South West vineyards' wording"
-  },
-  "trail/horsham-arun-valley.html": {
-    "title": "Horsham Vineyards: 8 to Visit in the Arun Valley",
-    "why": "'horsham vineyard' 42 impr pos 10.7, 'wine tasting horsham' pos 12: H1 now says it",
-    "h1": "Horsham vineyards & the Arun Valley"
-  },
-  "east/index.html": {
-    "title": "Essex, Suffolk & Norfolk Vineyards: {n} to Visit",
-    "description": "15 East of England vineyards open to visitors in Essex, Suffolk, Norfolk, Herts, Cambs and Beds: opening days, tours, food, dogs and the nearest station.",
-    "why": "'vineyard essex', 'vineyards in essex', 'vineyard tour essex' and Suffolk queries (~28 impressions/wk) at positions 42-90; title only said East of England (Otis 29 Nov)"
-  },
-  "v/brecks-vineyard.html": {
-    "title": "Brecks Vineyard, Norfolk: Cellar Door, Tours & Tastings",
-    "description": "Visiting Brecks Vineyard in the Norfolk Brecks: a weekday cellar door, Slow Sundays, last-Friday evenings in the barn and in-depth tastings.",
-    "why": "'brecks vineyard' 72 impr pos 9.2, 'brecks vineyard norfolk' pos 8 (GSC 18 Nov-1 Dec)"
-  },
-  "v/brabourne-vineyard.html": {
-    "title": "Brabourne Vineyard, Kent: Visiting, Private Tours & Stays",
-    "description": "Planning a visit to Brabourne Vineyard near Ashford? It runs private tours for your group only, with Fig Cottage to stay in and animals to meet.",
-    "why": "'brabourne vineyard open day' 33 impr pos 8.3; page answers how visits work"
-  },
-  "v/beacon-down-vineyard.html": {
-    "title": "Beacon Down Vineyard, Heathfield: Tours, Café & Shop",
-    "why": "'beacon down vineyard' pos 9.8"
-  },
-  "v/bluestone-vineyard.html": {
-    "title": "Bluestone Vineyard, Salisbury: Opening Hours & Tours",
-    "why": "'bluestone vineyard' pos 10.1; page has confirmed opening hours"
-  },
-  "v/black-chalk.html": {
-    "title": "Black Chalk Vineyard: Tours, Prices & Lunch, Test Valley",
-    "description": "Black Chalk in Hampshire's Test Valley is open seven days a week: a £35 winter tour and tasting with lunch, summer public tours and Friday Night Lates.",
-    "why": "'black chalk vineyard prices' 13 impr pos 11.2; page lists tour prices"
-  },
-  "v/chapel-down-winery.html": {
-    "title": "Chapel Down Winery, Tenterden: Tours, Tasting & Shop",
-    "why": "'chapel down winery' and 'chapel down wine tasting' pos 28-29"
-  },
-  "v/court-garden-vineyard.html": {
-    "title": "Court Garden Vineyard, Ditchling: Tours & Wine Tasting",
-    "why": "'court garden sparkling wine' pos 17.7; tour questions pos 5-7"
-  },
-  "trail/haywards-heath-ditchling.html": {
-    "title": "Vineyards Near Haywards Heath & Ditchling: 7 to Visit",
-    "h1": "Vineyards near Haywards Heath & Ditchling",
-    "why": "'vineyards near haywards heath' 28 impr pos 11.3 (GSC Nov); old title said 5, page lists 7"
-  },
-  "trail/east-grinstead-high-weald.html": {
-    "title": "Vineyards Near East Grinstead & Tunbridge Wells: 5 to Visit",
-    "why": "old title said 3, page lists 4; Busi Jacobsohn and Wildwood are near Tunbridge Wells"
-  },
-  "sussex/index.html": {
-    "title": "Sussex Vineyards to Visit: All {n}, Tours & Tastings",
-    "h1": "Sussex vineyards to visit",
-    "why": "'sussex vineyards', 'vineyard sussex', 'sussex vineyard' ~100 impr at 68-72 (GSC Nov); H1 said 'Discover Sussex's vineyards'"
-  },
-  "west-sussex/index.html": {
-    "title": "West Sussex Vineyards to Visit: All {n}, Tours & Tastings",
-    "why": "count was stale (18 vs 19)"
-  },
-  "east-sussex/index.html": {
-    "title": "East Sussex Vineyards to Visit: All {n}, Tours & Tastings",
-    "why": "'vineyard east sussex' 63 + 'east sussex vineyards' 51 impr at 60-68; live count"
-  },
-  "trail/rother-wine-triangle.html": {
-    "title": "The Rother Wine Triangle: {n} Vineyards Near Rye",
-    "why": "'rother wine triangle' 127 impr in Nov at pos 42, split across /trail/, the weekend page and Charles Palmer; this is the page that should own it"
-  }
+ "_note": "Titles, descriptions and H1s chosen from Search Console queries (25 Nov) and OpenSEO UK search volumes (26 Nov). tools/apply_seo.py applies them after every build.",
+ "guide/vineyard-wedding-venues.html": {
+  "title": "Vineyard Wedding Venues in Sussex: 12 Wine Estates",
+  "description": "The 12 Sussex vineyards that host weddings and private events: tithe barns, garden bars, Grade I gardens and tasting rooms with a view.",
+  "h1": "Vineyard wedding venues in Sussex",
+  "why": "~400 impressions for 'vineyard wedding venues', 'winery wedding venues', 'wedding vineyard' at positions 30-65"
+ },
+ "guide/vineyards-open-to-visit.html": {
+  "title": "Sussex Vineyard Tours & Tastings: 33 Open to Visit",
+  "description": "The 33 Sussex vineyards running regular public tours and wine tastings, with opening days, food, dogs and the nearest station. No waiting for an open day.",
+  "h1": "Sussex vineyard tours and tastings: 33 open to visit",
+  "why": "'sussex vineyards', 'wine tasting in sussex', 'sussex vineyard tours'; title said 32, page lists 33"
+ },
+ "days/rother-weekend.html": {
+  "title": "A Vineyard Weekend Near Rye: 3 Estates with Rooms",
+  "description": "Two days, three vineyards within twenty minutes of Rye, and every one has somewhere to sleep: Charles Palmer, Tillingham and Oxney Organic.",
+  "why": "Was competing with the trail page for 'rother wine triangle' (127 impr, pos 42, split across 3 pages). One page per search: the trail page owns it now; this one is the weekend plan."
+ },
+ "days/pulborough-three-vineyards.html": {
+  "title": "Vineyards Near Pulborough: A Day Out by Train",
+  "description": "Seven Sussex vineyards sit within twenty minutes of Pulborough station. Three make an unhurried day on foot and by taxi, and one of them does lunch.",
+  "why": "'vineyard pulborough' at position 10.5; old description cut off mid-word"
+ },
+ "guide/vineyards-by-train.html": {
+  "title": "Vineyards Near London by Train: Sussex & Kent",
+  "why": "'vineyards near london by train' and 'kent vineyard tour without driving from london' at positions 9-11"
+ },
+ "guide/vineyards-with-accommodation.html": {
+  "description": "Shepherd's huts, Jacobean farmhouses, vineyard lodges and a converted hop barn: the 14 Sussex vineyards where you can stay the night on the estate.",
+  "title": "Sussex Vineyard Stays: 14 Vineyards with Accommodation",
+  "why": "'sussex vineyard stays' 32 impr pos 14.3, 'vineyard stays sussex' 21 impr: lead with the searched phrase"
+ },
+ "guide/vineyards-with-restaurants.html": {
+  "description": "The 16 Sussex vineyards that serve food on site, 6 in East Sussex and 10 in West: Michelin-recommended dining rooms, tapas among the vines and cafés.",
+  "title": "Sussex Vineyards with Restaurants: 16 in East & West",
+  "why": "'best sussex vineyards with restaurants' pos 11, 'east sussex vineyards with restaurants' 7.5, 'east sussex vineyards' 13 impr at 94 (Otis 29 Nov)"
+ },
+ "trail/chichester-petworth.html": {
+  "description": "West Sussex at its most polished: luxury lodges, tasting terraces and boutique sparkling specialists between the Downs and the coast.",
+  "title": "Vineyards Near Chichester & Petworth: 6 to Visit",
+  "why": "old title said 5, page lists 6"
+ },
+ "days/robertsbridge-day.html": {
+  "title": "Robertsbridge in a Day: Three Sussex Vineyards",
+  "description": "Three vineyards, all open, all within fifteen minutes of Robertsbridge station, and unusually all three have accommodation on site."
+ },
+ "kent/index.html": {
+  "title": "Kent Vineyards to Visit: All {n}, Tours & Wine Tasting",
+  "h1": "Kent vineyards to visit",
+  "why": "'kent vineyards' 3,600/mo, difficulty 17: the biggest county search"
+ },
+ "surrey/index.html": {
+  "title": "Surrey Vineyards to Visit: Tours & Tastings Near London",
+  "why": "'surrey vineyards' 880/mo; page already ranks for 'vineyards near london' (590/mo)"
+ },
+ "hampshire/index.html": {
+  "title": "Hampshire Vineyards to Visit: Tours & Tastings",
+  "why": "'hampshire vineyards' 590/mo"
+ },
+ "southwest/index.html": {
+  "title": "South West Vineyards: Devon, Cornwall, Dorset & More",
+  "description": "21 South West vineyards open to visitors, from Devon and Cornwall to Dorset and Somerset: opening days, tours, food, dogs and the nearest station.",
+  "h1": "South West vineyards you can visit",
+  "why": "'devon vineyards' 590/mo (difficulty 0), 'cornwall vineyards' 390/mo; fixes 'The South West vineyards' wording"
+ },
+ "trail/horsham-arun-valley.html": {
+  "title": "Horsham Vineyards: 8 to Visit in the Arun Valley",
+  "why": "'horsham vineyard' 42 impr pos 10.7, 'wine tasting horsham' pos 12: H1 now says it",
+  "h1": "Horsham vineyards & the Arun Valley"
+ },
+ "east/index.html": {
+  "title": "Essex, Suffolk & Norfolk Vineyards: {n} to Visit",
+  "description": "15 East of England vineyards open to visitors in Essex, Suffolk, Norfolk, Herts, Cambs and Beds: opening days, tours, food, dogs and the nearest station.",
+  "why": "'vineyard essex', 'vineyards in essex', 'vineyard tour essex' and Suffolk queries (~28 impressions/wk) at positions 42-90; title only said East of England (Otis 29 Nov)"
+ },
+ "v/brecks-vineyard.html": {
+  "title": "Brecks Vineyard, Norfolk: Cellar Door, Tours & Tastings",
+  "description": "Visiting Brecks Vineyard in the Norfolk Brecks: a weekday cellar door, Slow Sundays, last-Friday evenings in the barn and in-depth tastings.",
+  "why": "'brecks vineyard' 72 impr pos 9.2, 'brecks vineyard norfolk' pos 8 (GSC 18 Nov-1 Dec)"
+ },
+ "v/brabourne-vineyard.html": {
+  "title": "Brabourne Vineyard, Kent: Visiting, Private Tours & Stays",
+  "description": "Planning a visit to Brabourne Vineyard near Ashford? It runs private tours for your group only, with Fig Cottage to stay in and animals to meet.",
+  "why": "'brabourne vineyard open day' 33 impr pos 8.3; page answers how visits work"
+ },
+ "v/beacon-down-vineyard.html": {
+  "title": "Beacon Down Vineyard, Heathfield: Tours, Café & Shop",
+  "why": "'beacon down vineyard' pos 9.8"
+ },
+ "v/bluestone-vineyard.html": {
+  "title": "Bluestone Vineyard, Salisbury: Opening Hours & Tours",
+  "why": "'bluestone vineyard' pos 10.1; page has confirmed opening hours"
+ },
+ "v/black-chalk.html": {
+  "title": "Black Chalk Vineyard: Tours, Prices & Lunch, Test Valley",
+  "description": "Black Chalk in Hampshire's Test Valley is open seven days a week: a £35 winter tour and tasting with lunch, summer public tours and Friday Night Lates.",
+  "why": "'black chalk vineyard prices' 13 impr pos 11.2; page lists tour prices"
+ },
+ "v/chapel-down-winery.html": {
+  "title": "Chapel Down Winery, Tenterden: Tours, Tasting & Shop",
+  "why": "'chapel down winery' and 'chapel down wine tasting' pos 28-29"
+ },
+ "v/court-garden-vineyard.html": {
+  "title": "Court Garden Vineyard, Ditchling: Tours & Wine Tasting",
+  "why": "'court garden sparkling wine' pos 17.7; tour questions pos 5-7"
+ },
+ "trail/haywards-heath-ditchling.html": {
+  "title": "Vineyards Near Haywards Heath & Ditchling: 7 to Visit",
+  "h1": "Vineyards near Haywards Heath & Ditchling",
+  "why": "'vineyards near haywards heath' 28 impr pos 11.3 (GSC Nov); old title said 5, page lists 7"
+ },
+ "trail/east-grinstead-high-weald.html": {
+  "title": "Vineyards Near East Grinstead & Tunbridge Wells: 5 to Visit",
+  "why": "old title said 3, page lists 4; Busi Jacobsohn and Wildwood are near Tunbridge Wells"
+ },
+ "sussex/index.html": {
+  "title": "Sussex Vineyards to Visit: All {n}, Tours & Tastings",
+  "h1": "Sussex vineyards to visit",
+  "why": "'sussex vineyards', 'vineyard sussex', 'sussex vineyard' ~100 impr at 68-72 (GSC Nov); H1 said 'Discover Sussex's vineyards'"
+ },
+ "west-sussex/index.html": {
+  "title": "West Sussex Vineyards to Visit: All {n}, Tours & Tastings",
+  "why": "count was stale (18 vs 19)"
+ },
+ "east-sussex/index.html": {
+  "title": "East Sussex Vineyards to Visit: All {n}, Tours & Tastings",
+  "why": "'vineyard east sussex' 63 + 'east sussex vineyards' 51 impr at 60-68; live count"
+ },
+ "trail/rother-wine-triangle.html": {
+  "title": "The Rother Wine Triangle: {n} Vineyards Near Rye",
+  "why": "'rother wine triangle' 127 impr in Nov at pos 42, split across /trail/, the weekend page and Charles Palmer; this is the page that should own it"
+ },
+ "guide/christmas-at-the-vineyard.html": {
+  "title": "Vineyard Christmas Markets & Tastings 2026",
+  "description": "Vineyard Christmas markets, festive tastings and cellar-door hours over Christmas 2026, with every date confirmed by the estate itself.",
+  "why": "9 Dec: queries 'vineyard christmas market', 'kinsbrook vineyard christmas market' at positions 9-16 with 0 clicks; title now leads with the words people search"
+ }
 }
