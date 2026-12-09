@@ -205,6 +205,143 @@ def sitemap(paths):
     wr("sitemap.xml", s)
 
 
+# ---------------------------------------------------------------- what's on (added 9 Dec 2026)
+DIARY_PAGES = ["guide/christmas-at-the-vineyard.html", "guide/vineyards-in-winter.html", "sussex/index.html"]
+LI = re.compile(r'<li data-until="(\d{4}-\d{2}-\d{2})"><span class="au-when">(.*?)</span><div><a href="/(v|farms)/([^"]+)">(.*?)</a>\s*<i>(.*?)</i><p>(.*?)</p></div></li>', re.S)
+
+
+def prune_diaries():
+    """Drop diary lines whose date has passed, so Google never sees stale dates (the repo keeps them)."""
+    n = 0
+    for p in DIARY_PAGES:
+        if not os.path.exists(os.path.join(SITE, p)):
+            continue
+        h = rd(p)
+        def keep(m):
+            nonlocal n
+            if datetime.date.fromisoformat(m.group(1)) < TODAY:
+                n += 1
+                return ""
+            return m.group(0)
+        h2 = re.sub(r'<li data-until="(\d{4}-\d{2}-\d{2})">.*?</li>\n?', keep, h, flags=re.S)
+        if h2 != h:
+            wr(p, h2)
+    return n
+
+
+def whats_on(vs):
+    meta = {v["slug"]: v for v in vs}
+    items, seen = [], set()
+    for p in DIARY_PAGES:
+        if not os.path.exists(os.path.join(SITE, p)):
+            continue
+        for m in LI.finditer(rd(p)):
+            until = datetime.date.fromisoformat(m.group(1))
+            key = (m.group(4).split("-vineyard")[0], text(m.group(2)))
+            if until < TODAY or key in seen:
+                continue
+            seen.add(key)
+            items.append({"until": until, "start": None, "when": text(m.group(2)), "kind": m.group(3), "slug": m.group(4),
+                          "name": text(m.group(5)), "town": text(m.group(6)), "text": text(m.group(7)), "src": "", "url": ""})
+    try:
+        ev = json.load(open(os.path.join(HERE, "..", "data", "events.json"), encoding="utf-8"))["events"]
+    except Exception:
+        ev = []
+    for e in ev:
+        until = datetime.date.fromisoformat(e["end"])
+        if until < TODAY:
+            continue
+        v = meta.get(e["slug"], {})
+        key = (e["slug"].split("-vineyard")[0], e["when"])
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({"until": until, "start": datetime.date.fromisoformat(e["start"]), "when": e["when"], "kind": "v",
+                      "slug": e["slug"], "name": v.get("name", e["slug"].replace("-", " ").title()), "town": v.get("town", ""),
+                      "text": e["text"] + (" (from their website)" if e.get("src") == "website" else ""), "src": e.get("src"), "url": e.get("url", "")})
+    if len(items) < 4:
+        print("whats-on: too few events", len(items)); return None
+    for i in items:  # a run of dates that began before today: say how long it's on instead
+        m = re.match(r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (\w{3})", i["when"])
+        if i["start"] is None and m:
+            try:
+                d0 = datetime.datetime.strptime(f"{m.group(1)} {m.group(2)} {TODAY.year}", "%d %b %Y").date()
+            except ValueError:
+                continue
+            if d0 < TODAY:
+                i["when"] = f"Until {i['until']:%a %-d %b}"
+    def sortkey(it):
+        return (it["start"] or it["until"], it["name"])
+    items.sort(key=sortkey)
+    week_end = TODAY + datetime.timedelta(days=7)
+    soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
+    later = [i for i in items if i not in soon]
+    month = f"{TODAY:%B %Y}"
+    url = f"{BASE}/guide/whats-on"
+    title = f"Vineyard Events & What's On: {month}"
+    desc = (f"{len(items)} things on at vineyards in England and Wales: tastings, markets, New Year parties and winter tours. "
+            f"Updated {TODAY:%-d %b %Y}.")
+    def li(i):
+        href = f'/{i["kind"]}/{i["slug"]}'
+        town = f' <i>{html.escape(i["town"])}</i>' if i["town"] else ""
+        return (f'<li data-until="{i["until"].isoformat()}"><span class="au-when">{html.escape(i["when"])}</span><div>'
+                f'<a href="{href}">{html.escape(i["name"])}</a>{town}<p>{html.escape(i["text"])}</p></div></li>')
+    faqs = [("What's on at vineyards this weekend?",
+             (f"Coming up in the next seven days: " + "; ".join(f'{i["name"]} ({i["when"]})' for i in soon[:5]) + ".") if soon
+             else "Nothing dated in the next seven days yet, but many cellar doors are open; see the full list below."),
+            ("Which vineyards have New Year's Eve parties?",
+             ", ".join(sorted({i["name"] for i in items if "new year" in i["text"].lower()})) + " list New Year's Eve events this year."
+             if any("new year" in i["text"].lower() for i in items) else "None listed yet."),
+            ("How up to date is this list?", f"It's rebuilt every day from what estates tell us and what's on their own websites. Past dates drop off automatically. Last updated {TODAY:%-d %B %Y}.")]
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "description": desc, "dateModified": TODAY.isoformat()},
+          {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+              {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}]
+    head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, "What's on", ld)
+    body = ['<main id="main">\n<div class="wrap">',
+            '<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <span aria-current="page">What’s on</span></nav>',
+            '<div class="hubhead">\n<p class="eyebrow">Live · updated every day</p>',
+            f'<h1>What’s on at vineyards: {month}</h1>',
+            f'<p class="lede">Tastings, markets, parties and tours coming up at vineyards across England and Wales, soonest first. '
+            f'Everything was confirmed by the estate itself unless it says it’s from their website, and dates drop off once they’ve passed. '
+            f'Updated {TODAY:%-d %B %Y}.</p>\n</div>']
+    if soon:
+        body.append('<section class="au-page-sec" id="this-week"><h2>This week</h2><ol class="au-diary au-diary--page">' + "".join(li(i) for i in soon) + "</ol></section>")
+    if later:
+        body.append('<section class="au-page-sec" id="coming-up"><h2>Coming up</h2><ol class="au-diary au-diary--page">' + "".join(li(i) for i in later) + "</ol></section>")
+    body.append('<section class="prose"><h2>Before you go</h2><p>Most events need booking, and winter opening is shorter than in summer, '
+                'so check the estate’s page before you travel. Estates: if you have an event coming up, reply to any of our emails and we’ll add it free.</p>'
+                "<h2>Common questions</h2>" + "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in faqs) +
+                '<p>More ideas: <a href="/guide/christmas-at-the-vineyard">Christmas at the vineyard</a>, '
+                '<a href="/guide/vineyards-in-winter">vineyards open in winter</a> and <a href="/guide/dog-friendly-vineyards">dog-friendly vineyards</a>.</p>'
+                '<p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>\n</section>\n</div>\n')
+    wr("guide/whats-on.html", head + "\n".join(body) + foot)
+    return "guide/whats-on", len(items), soon[:3]
+
+
+def home_strip(top):
+    """A 'What's on this week' line on the homepage, refreshed every build."""
+    h = rd("index.html")
+    if not top:
+        block = ""
+    else:
+        lis = "".join(f'<li><b>{html.escape(i["when"])}</b> <a href="/{i["kind"]}/{i["slug"]}">{html.escape(i["name"])}</a></li>' for i in top)
+        block = (f'<section class="wrap won" aria-label="What’s on this week"><p><b>What’s on this week</b> · updated {TODAY:%-d %b}</p>'
+                 f'<ul>{lis}</ul><p><a href="/guide/whats-on">Everything on at vineyards →</a></p></section>')
+    block = "<!--won:start-->" + block + "<!--won:end-->"
+    if "<!--won:start-->" in h:
+        h = re.sub(r"<!--won:start-->.*?<!--won:end-->", lambda m: block, h, flags=re.S)
+    else:
+        i = h.find("</main>")
+        if i < 0:
+            return False
+        h = h[:i] + block + h[i:]
+    if ".won{" not in h:
+        h = h.replace("</head>", "<style>.won{margin:28px auto;padding:18px 20px;border:1px solid rgba(0,0,0,.12);border-radius:14px}"
+                      ".won ul{margin:8px 0;padding-left:18px}.won li{margin:4px 0}</style></head>", 1)
+    wr("index.html", h)
+    return True
+
+
 def main():
     vs = vineyards()
     done = []
@@ -212,8 +349,14 @@ def main():
     if r:
         done.append(r[0]); print(f"dog-friendly guide: {r[1]} vineyards")
         print("menu links added:", link_everywhere(r[0] , "Dogs"))
+    print("past diary lines removed:", prune_diaries())
+    w = whats_on(vs)
+    if w:
+        done.append(w[0]); print(f"what's on: {w[1]} events")
+        print("menu links added:", link_everywhere(w[0], "What's on"))
+        print("homepage strip:", home_strip(w[2]))
     if done:
-        sitemap(done)
+        sitemap(done + ["", "guide/christmas-at-the-vineyard"])
 
 
 if __name__ == "__main__":

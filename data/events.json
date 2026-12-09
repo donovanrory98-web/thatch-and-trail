@@ -1,0 +1,20 @@
+{
+  "_note": "Upcoming vineyard and farm events for /guide/whats-on. Facts ONLY from the estate's own website, booking page or email. Fields: slug (site/v/<slug>.html or farms/<slug>), start/end ISO dates (end = last day it's on), when (short label), text (one or two plain sentences, no prices), src ('estate' if they told us, 'website' if from their own site or booking page), url (their page). Past events drop off automatically at build.",
+  "events": [
+    {"slug": "kinsbrook-vineyard", "start": "2026-12-31", "end": "2026-12-31", "when": "Thu 31 Dec",
+     "text": "New Year’s Eve at Kinsbrook: a glass of their sparkling on arrival, a casino and a dance floor, 8pm to 1am, with an earlier dinner option. Over-21s only; book ahead.",
+     "src": "website", "url": "https://www.tickettailor.com/events/kinsbrookvineyard/2423535"},
+    {"slug": "hambledon-vineyard", "start": "2026-12-31", "end": "2026-12-31", "when": "Thu 31 Dec",
+     "text": "The New Year’s Party at Hambledon Wine Estate, 8pm to 1am. Book ahead.",
+     "src": "website", "url": "https://www.exploretock.com/hambledon-vineyard-hambledon/event/621689"},
+    {"slug": "leonardslee-wine-estate", "start": "2026-12-31", "end": "2026-12-31", "when": "Thu 31 Dec",
+     "text": "New Year’s Eve at Leonardslee from 7pm: English sparkling on arrival, canapés, a four-course dinner and a DJ, with a glass at midnight. Pre-booking essential; rooms at The Vineyard Hotel too.",
+     "src": "website", "url": "https://www.manningsheath.com/all-events/new-years-eve-at-leonardslee-wine-estate-2026"},
+    {"slug": "hambledon-vineyard", "start": "2026-12-12", "end": "2026-12-12", "when": "Sat 12 Dec",
+     "text": "Sip & Shop: The Festive Edition at the Cellar Door Shop, a free tasting while you shop for Christmas, 2pm to 2.45pm.",
+     "src": "website", "url": "https://www.exploretock.com/hambledon-vineyard-hambledon/event/453441/faq"},
+    {"slug": "rathfinny-wine-estate", "start": "2027-01-06", "end": "2027-04-30", "when": "From 6 Jan",
+     "text": "Winter tastings: a self-guided Sparkling Tasting Flight of three Rathfinny wines, or a guided tasting, from 6 January to 30 April 2027.",
+     "src": "website", "url": "https://rathfinnyestate.com/rathfinny-events/autumn-and-winter-experiences-at-rathfinny-wine-estate/"}
+  ]
+}
