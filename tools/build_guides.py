@@ -202,6 +202,13 @@ def sitemap(paths):
             s = re.sub(rf"<url><loc>{re.escape(loc)}</loc>.*?</url>", entry, s, flags=re.S)
         else:
             s = s.replace("</urlset>", entry + "</urlset>")
+    # drop entries whose page no longer exists (past events), so Google never meets a 404 from the sitemap
+    def alive(m):
+        path = m.group(1).strip("/")
+        return any(os.path.exists(os.path.join(SITE, c)) for c in
+                   (path or "index.html", path + ".html", os.path.join(path, "index.html")))
+    s = re.sub(r"<url><loc>" + re.escape(BASE) + r"(/[^<]*)</loc>.*?</url>",
+               lambda m: m.group(0) if alive(m) else "", s, flags=re.S)
     wr("sitemap.xml", s)
 
 
@@ -360,6 +367,11 @@ def event_pages(items, meta):
         es = "-".join(words + [est, f"{st:%Y-%m-%d}"])
         i["eslug"] = es
         v = meta.get(i["slug"], {})
+        ep = os.path.join(SITE, i["kind"], i["slug"] + ".html")
+        eh = open(ep, encoding="utf-8").read() if os.path.exists(ep) else ""
+        region = re.search(r'"addressRegion": "([^"]+)"', eh)
+        same = re.search(r'"sameAs": \["(https?://[^"]+)"', eh)
+        pic = re.search(r'<img src="(?:\.\./)?(img/[^"]+)"', eh)
         full = name if i["name"].split()[0].lower() in name.lower() else f"{name} at {i['name']}"
         url = f"{BASE}/events/{es}"
         end = i["until"] if i["until"] >= st else st
@@ -374,8 +386,12 @@ def event_pages(items, meta):
                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
                "description": i["text"],
                "location": {"@type": "Place", "name": i["name"],
-                            "address": {"@type": "PostalAddress", "addressLocality": i["town"] or i["name"], "addressCountry": "GB"}},
-               "organizer": {"@type": "Organization", "name": i["name"], **({"url": i["url"]} if i.get("url") else {})},
+                            "address": {"@type": "PostalAddress", "addressLocality": i["town"] or i["name"],
+                                        **({"addressRegion": region.group(1)} if region else {}), "addressCountry": "GB"}},
+               "organizer": {"@type": "Organization", "name": i["name"],
+                             **({"url": same.group(1)} if same else ({"url": i["url"]} if i.get("url") else {}))},
+               **({"offers": {"@type": "Offer", "url": i["url"]}} if i.get("url") else {}),
+               **({"image": [f"{BASE}/{pic.group(1)}"]} if pic else {}),
                "url": url}]
         head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, name, ld)
         others = [o for o in items if o is not i and o.get("eslug")][:4]
