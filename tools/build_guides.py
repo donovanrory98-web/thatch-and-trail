@@ -273,6 +273,7 @@ def whats_on(vs):
     def sortkey(it):
         return (it["start"] or it["until"], it["name"])
     items.sort(key=sortkey)
+    pages = event_pages(items, meta)
     week_end = TODAY + datetime.timedelta(days=7)
     soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
     later = [i for i in items if i not in soon]
@@ -282,7 +283,7 @@ def whats_on(vs):
     desc = (f"{len(items)} things on at vineyards in England and Wales: tastings, markets, New Year parties and winter tours. "
             f"Updated {TODAY:%-d %b %Y}.")
     def li(i):
-        href = f'/{i["kind"]}/{i["slug"]}'
+        href = f'/events/{i["eslug"]}' if i.get("eslug") else f'/{i["kind"]}/{i["slug"]}'
         town = f' <i>{html.escape(i["town"])}</i>' if i["town"] else ""
         return (f'<li data-until="{i["until"].isoformat()}"><span class="au-when">{html.escape(i["when"])}</span><div>'
                 f'<a href="{href}">{html.escape(i["name"])}</a>{town}<p>{html.escape(i["text"])}</p></div></li>')
@@ -315,7 +316,90 @@ def whats_on(vs):
                 '<a href="/guide/vineyards-in-winter">vineyards open in winter</a> and <a href="/guide/dog-friendly-vineyards">dog-friendly vineyards</a>.</p>'
                 '<p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>\n</section>\n</div>\n')
     wr("guide/whats-on.html", head + "\n".join(body) + foot)
-    return "guide/whats-on", len(items), soon[:3]
+    return "guide/whats-on", len(items), soon[:3], pages
+
+
+MONTHS = {m: n for n, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
+
+
+def event_start(i):
+    """A real start date for Google, or None when the diary only says 'Before Christmas'."""
+    if i["start"]:
+        return i["start"]
+    m = re.match(r"(?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) )?(\d{1,2})(?:[–-]\d{1,2})? (\w{3})", i["when"])
+    if m and m.group(2).lower() in MONTHS:
+        y = TODAY.year + (1 if MONTHS[m.group(2).lower()] < TODAY.month - 1 else 0)
+        try:
+            d = datetime.date(y, MONTHS[m.group(2).lower()], int(m.group(1)))
+            return d if d >= TODAY else None
+        except ValueError:
+            return None
+    return None
+
+
+def short_title(i):
+    t = re.split(r"(?<=[.!?])\s|:\s", i["text"].replace(" (from their website)", ""))[0].strip().rstrip(".")
+    return t if len(t) <= 70 else t[:67].rsplit(" ", 1)[0] + "…"
+
+
+def event_pages(items, meta):
+    """One page per dated upcoming event, with schema.org Event markup (how To Do in Sussex ranks)."""
+    os.makedirs(os.path.join(SITE, "events"), exist_ok=True)
+    for f in os.listdir(os.path.join(SITE, "events")):
+        if f.endswith(".html"):
+            os.remove(os.path.join(SITE, "events", f))
+    made = []
+    for i in items:
+        st = event_start(i)
+        if not st or "to be confirmed" in i["text"].lower():
+            continue
+        name = short_title(i)
+        words = re.sub(r"[^a-z0-9 ]+", "", name.lower().replace("’", "")).split()
+        est = i["slug"].replace("-vineyards", "").replace("-vineyard", "").replace("-wine-estate", "").replace("-estate", "")
+        words = [w for w in words if w not in est.split("-") and w not in ("at", "the", "a", "an", "and")][:5]
+        es = "-".join(words + [est, f"{st:%Y-%m-%d}"])
+        i["eslug"] = es
+        v = meta.get(i["slug"], {})
+        full = name if i["name"].split()[0].lower() in name.lower() else f"{name} at {i['name']}"
+        url = f"{BASE}/events/{es}"
+        end = i["until"] if i["until"] >= st else st
+        when_txt = f"{st:%A %-d %B %Y}" + (f" to {end:%A %-d %B %Y}" if end != st else "")
+        title = f"{full} ({st:%-d %b %Y})"
+        if len(title) > 65:
+            title = f"{name[:40].rsplit(' ', 1)[0]}…, {st:%-d %b %Y}"
+        desc = f"{name} at {i['name']}{', ' + i['town'] if i['town'] else ''} on {when_txt}. Details, booking and how to get there."[:158]
+        ld = [{"@context": "https://schema.org", "@type": "Event", "name": full,
+               "startDate": st.isoformat(), "endDate": end.isoformat(),
+               "eventStatus": "https://schema.org/EventScheduled",
+               "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+               "description": i["text"],
+               "location": {"@type": "Place", "name": i["name"],
+                            "address": {"@type": "PostalAddress", "addressLocality": i["town"] or i["name"], "addressCountry": "GB"}},
+               "organizer": {"@type": "Organization", "name": i["name"], **({"url": i["url"]} if i.get("url") else {})},
+               "url": url}]
+        head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, name, ld)
+        others = [o for o in items if o is not i and o.get("eslug")][:4]
+        rel = "".join(f'<li><a href="/events/{o["eslug"]}">{html.escape(short_title(o))}</a>, {html.escape(o["name"])} ({html.escape(o["when"])})</li>' for o in others)
+        book = (f'<p><a href="{html.escape(i["url"], quote=True)}" rel="noopener">Details and booking on their website</a></p>' if i.get("url") else "")
+        body = ['<main id="main">\n<div class="wrap">',
+                f'<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">{html.escape(name)}</span></nav>',
+                f'<div class="hubhead">\n<p class="eyebrow">Event · {html.escape(when_txt)}</p>',
+                f'<h1>{html.escape(full)}</h1>',
+                f'<p class="lede">{html.escape(i["text"])}</p>\n</div>',
+                '<section class="prose">',
+                f'<h2>When and where</h2><ul><li><b>When:</b> {html.escape(when_txt)}</li>'
+                f'<li><b>Where:</b> <a href="/{i["kind"]}/{i["slug"]}">{html.escape(i["name"])}</a>{", " + html.escape(i["town"]) if i["town"] else ""}'
+                f'{" (" + html.escape(v["region"]) + ")" if v.get("region") else ""}</li></ul>',
+                book,
+                f'<p>Opening days, food, dogs and how to get there without a car are on <a href="/{i["kind"]}/{i["slug"]}">{html.escape(i["name"])}’s page</a>. '
+                'Most events need booking, so check with the estate before you travel.</p>',
+                f'<p class="pfoot">{"Confirmed by the estate" if i.get("src") == "estate" else "From the estate"} · listed {TODAY:%-d %B %Y}</p>',
+                (f'<h2>Also coming up</h2><ul>{rel}</ul>' if rel else ""),
+                '<p><a href="/guide/whats-on">← Everything on at vineyards</a></p>\n</section>\n</div>\n']
+        wr(f"events/{es}.html", head + "\n".join(body) + foot)
+        made.append(f"events/{es}")
+    print("event pages:", len(made))
+    return made
 
 
 def home_strip(top):
@@ -355,6 +439,7 @@ def main():
         done.append(w[0]); print(f"what's on: {w[1]} events")
         print("menu links added:", link_everywhere(w[0], "What's on"))
         print("homepage strip:", home_strip(w[2]))
+        done += w[3]
     if done:
         sitemap(done + ["", "guide/christmas-at-the-vineyard"])
 
