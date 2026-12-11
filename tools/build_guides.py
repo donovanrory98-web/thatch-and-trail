@@ -663,6 +663,30 @@ def season_and_county_pages(items, meta):
     return made
 
 
+def newsletter_draft(items):
+    """data/newsletter-draft.md: this week's 'What's on at vineyards' email, ready to paste into the newsletter tool.
+    Not published on the site. Sending waits until Rory has paid the ICO fee and set up the newsletter account."""
+    dated = [i for i in items if i.get("eslug")]
+    wd = TODAY.weekday()
+    fri = TODAY + datetime.timedelta(days=(4 - wd) % 7) if wd < 4 else TODAY - datetime.timedelta(days=wd - 4)
+    sun = fri + datetime.timedelta(days=2)
+    weekend = [i for i in dated if (i["start"] or TODAY) <= sun and i["until"] >= max(fri, TODAY)]
+    later = [i for i in dated if (i["start"] or i["until"]) > sun][:6]
+    feat_ = [i for i in dated if i.get("featured")]
+    line = lambda i: f'- **{i["when"]}**: [{short_title(i)}]({BASE}/events/{i["eslug"]}), {i["name"]}{" (" + i["town"] + ")" if i["town"] else ""}'
+    out = [f"Subject: What's on at vineyards this weekend ({fri:%-d}–{sun:%-d %b})", "",
+           "Hello! Here's what's on at vineyards and farms this weekend, and a few things worth booking now.", ""]
+    if feat_:
+        out += ["## Featured", *[line(i) + " *(Featured)*" for i in feat_[:2]], ""]
+    out += ["## This weekend", *([line(i) for i in weekend[:8]] or ["- Quiet weekend: most cellar doors are still open, see the full list."]), ""]
+    if later:
+        out += ["## Worth booking now", *[line(i) for i in later], ""]
+    out += [f"Everything on at vineyards: {BASE}/guide/whats-on", "",
+            "Thatch & Trail is an independent guide; every estate's details are checked with the estate itself.",
+            "You're getting this because you signed up at thatchandtrail.com. Unsubscribe any time with the link below."]
+    open(os.path.join(HERE, "..", "data", "newsletter-draft.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
+
+
 def whats_on(vs):
     meta = {v["slug"]: v for v in vs}
     items, seen = [], set()
@@ -716,6 +740,7 @@ def whats_on(vs):
     events_everywhere(items)
     embed_feed(items, meta)
     pages += season_and_county_pages(items, meta)
+    newsletter_draft(items)
     week_end = TODAY + datetime.timedelta(days=7)
     soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
     later = [i for i in items if i not in soon]
