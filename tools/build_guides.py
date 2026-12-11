@@ -687,6 +687,31 @@ def newsletter_draft(items):
     open(os.path.join(HERE, "..", "data", "newsletter-draft.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
 
 
+def home_guides():
+    """Homepage block linking every guide family with plain, searchable anchor text, so Google finds and weighs the new pages."""
+    g = sorted(f[:-5] for f in os.listdir(os.path.join(SITE, "guide")) if f.endswith(".html"))
+    def nice(slug):
+        return slug.replace("-", " ").replace("whats on", "what's on").replace("vineyards near ", "").replace(" station", " station").capitalize()
+    groups = [
+        ("Live", [("guide/whats-on", "What's on at vineyards"), ("guide/vineyard-events-this-weekend", "Vineyard events this weekend")]
+         + [(f"guide/{x}", "What's on at vineyards in " + x[len("whats-on-at-vineyards-"):].replace("-", " ").title()) for x in g if x.startswith("whats-on-at-vineyards-")]
+         + [(f"guide/{x}", nice(x)) for x in g if x.endswith("-at-vineyards") or x.endswith("-at-farms")]),
+        ("Dogs", [("guide/dog-friendly-vineyards", "Dog-friendly vineyards")]
+         + [(f"guide/{x}", "Dog-friendly vineyards in " + x.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for x in g if x.startswith("dog-friendly-vineyards-")]),
+        ("By train", [("guide/vineyards-by-train", "Vineyards by train")]
+         + [(f"guide/{x}", "Vineyards near " + x[len("vineyards-near-"):-len("-station")].replace("-", " ").title() + " station") for x in g if x.startswith("vineyards-near-") and x.endswith("-station")]),
+        ("Plan a visit", [("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyards-with-restaurants", "Vineyards with restaurants"),
+                          ("guide/vineyards-with-accommodation", "Vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"),
+                          ("trail/haywards-heath-ditchling", "Vineyards near Haywards Heath"), ("farms/", "Farm shops and pick-your-own")]),
+    ]
+    rows = "".join(f'<p style="margin:6px 0"><b>{t}:</b> ' + " · ".join(f'<a href="/{u}">{html.escape(a)}</a>' for u, a in links) + "</p>" for t, links in groups if links)
+    block = f'<!--hg:start--><section class="wrap" aria-label="Popular guides" style="margin:28px auto"><h2>Popular guides</h2>{rows}</section><!--hg:end-->'
+    h = rd("index.html")
+    h = re.sub(r"<!--hg:start-->.*?<!--hg:end-->", "", h, flags=re.S)
+    h = h.replace("</main>", block + "\n</main>", 1)
+    wr("index.html", h)
+
+
 def whats_on(vs):
     meta = {v["slug"]: v for v in vs}
     items, seen = [], set()
@@ -927,6 +952,7 @@ def main():
     if done:
         sitemap(done + ["", "guide/christmas-at-the-vineyard"])
     stamp_pages()
+    home_guides()
     refresh_llms([(p, p.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for p in dogc])
 
 
