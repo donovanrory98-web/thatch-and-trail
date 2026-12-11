@@ -251,7 +251,7 @@ def weekend_page(items):
     def li(i):
         href = f'/events/{i["eslug"]}' if i.get("eslug") else f'/{i["kind"]}/{i["slug"]}'
         town = f' <i>{html.escape(i["town"])}</i>' if i["town"] else ""
-        return (f'<li><span class="au-when">{html.escape(i["when"])}</span><div><a href="{href}">{html.escape(short_title(i))}</a>, '
+        return (f'<li><span class="au-when">{html.escape(i["when"])}</span><div><a href="{href}">{html.escape(short_title(i))}</a>{feat(i)}, '
                 f'{html.escape(i["name"])}{town}<p>{html.escape(i["text"])}</p></div></li>')
     ans = ("This weekend: " + "; ".join(f'{short_title(i)} at {i["name"]} ({i["when"]})' for i in on[:6]) + ".") if on else \
           "Nothing dated this weekend yet. Many cellar doors are still open; see the full What's on list."
@@ -275,17 +275,22 @@ def weekend_page(items):
     return "guide/vineyard-events-this-weekend"
 
 
+PARTNERS_LIVE = set()
+
+
 def events_everywhere(items):
     """Put upcoming events on the pages they belong to: each estate page shows its own, and every
     region, trail, near-town and guide page shows events at the estates it links to. Fresh content
     on 200+ pages every publish, and internal links that help Google find each event page."""
+    global PARTNERS_LIVE
+    PARTNERS_LIVE = load_partners()[0]
     dated = [i for i in items if i.get("eslug")]
     by_slug = {}
     for i in dated:
         by_slug.setdefault(i["slug"], []).append(i)
     def block(evs, heading):
         lis = "".join(
-            f'<li style="margin:6px 0"><b>{html.escape(i["when"])}</b> <a href="/events/{i["eslug"]}">{html.escape(short_title(i))}</a>'
+            f'<li style="margin:6px 0"><b>{html.escape(i["when"])}</b> <a href="/events/{i["eslug"]}">{html.escape(short_title(i))}</a>{feat(i)}'
             f'{", " + html.escape(i["name"]) if heading != "own" else ""}</li>' for i in evs[:6])
         title = "Coming up here" if heading == "own" else "Coming up at vineyards on this page"
         return (f'<!--ev:start--><section class="wrap" aria-label="{title}" style="margin:28px auto"><h2>{title}</h2>'
@@ -306,6 +311,9 @@ def events_everywhere(items):
                 continue
             if rel.startswith(("v/", "farms/")) and f != "index.html":
                 evs, kind = by_slug.get(f[:-5], []), "own"
+                h2 = re.sub(r"<!--fp:start-->.*?<!--fp:end-->", "", h2, flags=re.S)
+                if f[:-5] in PARTNERS_LIVE:
+                    h2 = re.sub(r"(</h1>)", r'\1<!--fp:start--><p style="margin:6px 0 0"><b style="padding:2px 8px;border-radius:4px;background:#efe3c4;color:#5a4410">Featured partner</b></p><!--fp:end-->', h2, count=1)
             else:
                 linked = set(re.findall(r'href="/(?:v|farms)/([a-z0-9-]+)', h2))
                 evs, kind = [i for i in dated if i["slug"] in linked], "page"
@@ -314,6 +322,21 @@ def events_everywhere(items):
             if h2 != h:
                 open(os.path.join(d, f), "w", encoding="utf-8").write(h2); n += 1
     print("pages with upcoming events:", n)
+
+
+def load_partners():
+    """data/partners.json: paying estates (founding places) and one-off event boosts. Empty until the first sale."""
+    try:
+        d = json.load(open(os.path.join(HERE, "..", "data", "partners.json"), encoding="utf-8"))
+    except Exception:
+        return set(), set()
+    live = {x["slug"] for x in d.get("partners", []) if x.get("until", "") >= TODAY.isoformat()}
+    boosts = {(x["slug"], x["start"]) for x in d.get("boosts", []) if x.get("until", "") >= TODAY.isoformat()}
+    return live, boosts
+
+
+def feat(i):
+    return ' <b style="font-size:.8em;padding:1px 6px;border-radius:4px;background:#efe3c4;color:#5a4410">Featured</b>' if i.get("featured") else ""
 
 
 def embed_feed(items, meta):
@@ -395,8 +418,12 @@ def whats_on(vs):
                 continue
             if d0 < TODAY:
                 i["when"] = f"Until {i['until']:%a %-d %b}"
+    live, boosts = load_partners()
+    for i in items:
+        st = i["start"].isoformat() if i["start"] else ""
+        i["featured"] = i["slug"] in live or (i["slug"], st) in boosts
     def sortkey(it):
-        return (it["start"] or it["until"], it["name"])
+        return (not it.get("featured"), it["start"] or it["until"], it["name"])
     items.sort(key=sortkey)
     pages = event_pages(items, meta)
     pages.append(weekend_page(items))
@@ -414,7 +441,7 @@ def whats_on(vs):
         href = f'/events/{i["eslug"]}' if i.get("eslug") else f'/{i["kind"]}/{i["slug"]}'
         town = f' <i>{html.escape(i["town"])}</i>' if i["town"] else ""
         return (f'<li data-until="{i["until"].isoformat()}"><span class="au-when">{html.escape(i["when"])}</span><div>'
-                f'<a href="{href}">{html.escape(i["name"])}</a>{town}<p>{html.escape(i["text"])}</p></div></li>')
+                f'<a href="{href}">{html.escape(i["name"])}</a>{feat(i)}{town}<p>{html.escape(i["text"])}</p></div></li>')
     faqs = [("What's on at vineyards this weekend?",
              (f"Coming up in the next seven days: " + "; ".join(f'{i["name"]} ({i["when"]})' for i in soon[:5]) + ".") if soon
              else "Nothing dated in the next seven days yet, but many cellar doors are open; see the full list below."),
@@ -433,6 +460,9 @@ def whats_on(vs):
             f'<p class="lede">Tastings, markets, parties and tours coming up at vineyards across England and Wales, soonest first. '
             f'Everything was confirmed by the estate itself unless it says it’s from their website, and dates drop off once they’ve passed. '
             f'Updated {TODAY:%-d %B %Y}.</p>\n<p><a href="/guide/vineyard-events-this-weekend">Just this weekend →</a></p>\n</div>']
+    featured = [i for i in items if i.get("featured")]
+    if featured:
+        body.append('<section class="au-page-sec" id="featured"><h2>Featured</h2><ol class="au-diary au-diary--page">' + "".join(li(i) for i in featured) + "</ol></section>")
     if soon:
         body.append('<section class="au-page-sec" id="this-week"><h2>This week</h2><ol class="au-diary au-diary--page">' + "".join(li(i) for i in soon) + "</ol></section>")
     if later:
@@ -546,7 +576,7 @@ def home_strip(top):
     if top:
         def href(i):
             return f'/events/{i["eslug"]}' if i.get("eslug") else f'/{i["kind"]}/{i["slug"]}'
-        lis = "".join(f'<li><b>{html.escape(i["when"])}</b> <a href="{href(i)}">{html.escape(short_title(i))}</a>, {html.escape(i["name"])}</li>' for i in top)
+        lis = "".join(f'<li><b>{html.escape(i["when"])}</b> <a href="{href(i)}">{html.escape(short_title(i))}</a>{feat(i)}, {html.escape(i["name"])}</li>' for i in top)
         block = (f'<!--won:start--><section class="wrap won" aria-label="What’s on at vineyards"><p><b>What’s on at vineyards</b> · updated {TODAY:%-d %b}</p>'
                  f'<ul>{lis}</ul><p><a href="/guide/vineyard-events-this-weekend">This weekend</a> · <a href="/guide/whats-on">Everything on at vineyards →</a></p></section><!--won:end-->')
         anchor = '<section aria-label="What Thatch and Trail helps you find"'
