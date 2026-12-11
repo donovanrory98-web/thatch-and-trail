@@ -275,6 +275,47 @@ def weekend_page(items):
     return "guide/vineyard-events-this-weekend"
 
 
+def events_everywhere(items):
+    """Put upcoming events on the pages they belong to: each estate page shows its own, and every
+    region, trail, near-town and guide page shows events at the estates it links to. Fresh content
+    on 200+ pages every publish, and internal links that help Google find each event page."""
+    dated = [i for i in items if i.get("eslug")]
+    by_slug = {}
+    for i in dated:
+        by_slug.setdefault(i["slug"], []).append(i)
+    def block(evs, heading):
+        lis = "".join(
+            f'<li style="margin:6px 0"><b>{html.escape(i["when"])}</b> <a href="/events/{i["eslug"]}">{html.escape(short_title(i))}</a>'
+            f'{", " + html.escape(i["name"]) if heading != "own" else ""}</li>' for i in evs[:6])
+        title = "Coming up here" if heading == "own" else "Coming up at vineyards on this page"
+        return (f'<!--ev:start--><section class="wrap" aria-label="{title}" style="margin:28px auto"><h2>{title}</h2>'
+                f'<ul style="padding-left:18px">{lis}</ul><p><a href="/guide/whats-on">Everything on at vineyards</a> · '
+                f'<a href="/guide/vineyard-events-this-weekend">This weekend</a></p></section><!--ev:end-->')
+    skip = ("events/", "guide/whats-on", "guide/vineyard-events-this-weekend", "badge/")
+    n = 0
+    for d, _, fs in os.walk(SITE):
+        for f in fs:
+            if not f.endswith(".html"):
+                continue
+            rel = os.path.relpath(os.path.join(d, f), SITE)
+            if rel.startswith(skip) or rel in ("index.html", "404.html", "thanks.html"):
+                continue
+            h = open(os.path.join(d, f), encoding="utf-8").read()
+            h2 = re.sub(r"<!--ev:start-->.*?<!--ev:end-->", "", h, flags=re.S)
+            if "</main>" not in h2:
+                continue
+            if rel.startswith(("v/", "farms/")) and f != "index.html":
+                evs, kind = by_slug.get(f[:-5], []), "own"
+            else:
+                linked = set(re.findall(r'href="/(?:v|farms)/([a-z0-9-]+)', h2))
+                evs, kind = [i for i in dated if i["slug"] in linked], "page"
+            if evs:
+                h2 = h2.replace("</main>", block(evs, kind) + "\n</main>", 1)
+            if h2 != h:
+                open(os.path.join(d, f), "w", encoding="utf-8").write(h2); n += 1
+    print("pages with upcoming events:", n)
+
+
 def whats_on(vs):
     meta = {v["slug"]: v for v in vs}
     items, seen = [], set()
@@ -321,6 +362,7 @@ def whats_on(vs):
     items.sort(key=sortkey)
     pages = event_pages(items, meta)
     pages.append(weekend_page(items))
+    events_everywhere(items)
     week_end = TODAY + datetime.timedelta(days=7)
     soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
     later = [i for i in items if i not in soon]
