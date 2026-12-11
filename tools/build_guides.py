@@ -617,7 +617,7 @@ def season_and_county_pages(items, meta):
     made = []
     def page(slug, h1, evs, intro):
         url = f"{BASE}/guide/{slug}"
-        title = f"{h1} {TODAY.year if TODAY.month < 12 else TODAY.year + 1}: {len(evs)} Events" if "at " in h1 else f"{h1}: {len(evs)} Events"
+        title = f"{h1}: {len(evs)} Events"
         desc = f"{intro} Dates, what's included and booking links, updated {TODAY:%-d %b %Y}."[:158]
         ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": url, "description": desc,
                "dateModified": TODAY.isoformat(), "publisher": {"@id": f"{BASE}/#org"},
