@@ -267,7 +267,11 @@ def weekend_page(items):
             '<h1>Vineyard events this weekend</h1>',
             f'<p class="lede">{len(on)} things on at vineyards from Friday to Sunday, {html.escape(span)}. Most need booking, so use the estate’s own link. '
             f'Updated {TODAY:%-d %B %Y}.</p>\n</div>', '<section class="prose won">',
-            (f'<ul class="au-list">{"".join(li(i) for i in on)}</ul>' if on else '<p>Nothing dated this weekend yet.</p>'),
+            (('<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;margin:8px 0 18px"><thead><tr>'
+              '<th style="text-align:left">When</th><th style="text-align:left">Event</th><th style="text-align:left">Vineyard</th><th style="text-align:left">Town</th></tr></thead><tbody>'
+              + "".join(f'<tr><td>{html.escape(i["when"])}</td><td><a href="{("/events/" + i["eslug"]) if i.get("eslug") else "/" + i["kind"] + "/" + i["slug"]}">{html.escape(short_title(i))}</a>{feat(i)}</td>'
+                        f'<td>{html.escape(i["name"])}</td><td>{html.escape(i["town"])}</td></tr>' for i in on)
+              + '</tbody></table></div>') if on else '<p>Nothing dated this weekend yet.</p>'),
             (f'<h2>Coming up after this weekend</h2><ul class="au-list">{"".join(li(i) for i in nxt)}</ul>' if nxt else ""),
             '<p><a href="/guide/whats-on">Everything on at vineyards →</a></p>\n</section>\n</div>\n']
     wr("guide/vineyard-events-this-weekend.html", head + "\n".join(body) + foot)
@@ -356,6 +360,7 @@ def embed_feed(items, meta):
                '<script src="https://thatchandtrail.com/embed/whats-on.js" async></script>')
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url, "description": desc}]
     head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, "What's on box", ld)
+    head = head.replace("</head>", '<meta name="robots" content="noindex, follow"/></head>', 1)
     body = ['<main id="main">\n<div class="wrap">',
             '<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">What’s on box</span></nav>',
             '<div class="hubhead">\n<h1>A free what’s-on box for your guests</h1>',
@@ -374,7 +379,185 @@ def embed_feed(items, meta):
             '</section>\n</div>\n']
     wr("guide/whats-on-box.html", head + "\n".join(body) + foot)
     print("embed feed:", len(feed["events"]), "events")
-    return "guide/whats-on-box"
+    sm = rd("sitemap.xml")
+    wr("sitemap.xml", re.sub(r"<url><loc>" + re.escape(url) + r"</loc>.*?</url>", "", sm, flags=re.S))
+    return None
+
+
+MONTH_NAMES = "January February March April May June July August September October November December".split()
+VERIFIED_RE = re.compile(r'(?:Estate-verified|Checked with the (?:farm|estate)|From their website|[Cc]hecked)[^<]{0,25}?((?:' + "|".join(MONTH_NAMES) + r') 20\d\d)')
+
+
+def page_date(h):
+    ds = [datetime.date(int(x.split()[1]), MONTH_NAMES.index(x.split()[0]) + 1, 1) for x in VERIFIED_RE.findall(h)]
+    return max(ds) if ds else None
+
+
+def stamp_pages():
+    """Every estate and farm page gets: a WebPage block with dateModified (the month the details were checked),
+    the estate's own website as url (not sameAs), and a link to the one Thatch & Trail Organization.
+    Sitemap lastmod for these pages follows the same real date instead of the bulk-rebuild date."""
+    sm = rd("sitemap.xml")
+    n = 0
+    for folder in ("v", "farms"):
+        for f in os.listdir(os.path.join(SITE, folder)):
+            if not f.endswith(".html") or f == "index.html":
+                continue
+            rel = f"{folder}/{f}"
+            h = rd(rel)
+            d = page_date(h)
+            url = f"{BASE}/{folder}/{f[:-5]}"
+            h2 = re.sub(r'<script type="application/ld\+json" data-tt="page">.*?</script>', "", h, flags=re.S)
+            h2 = re.sub(r'"sameAs": \["(https?://[^"]+)"\]', r'"url": "\1"', h2)
+            if d:
+                blk = {"@context": "https://schema.org", "@type": "WebPage", "url": url, "dateModified": d.isoformat(),
+                       "isPartOf": {"@id": f"{BASE}/#website"}, "publisher": {"@id": f"{BASE}/#org"}}
+                h2 = h2.replace("</head>", '<script type="application/ld+json" data-tt="page">' + json.dumps(blk) + "</script></head>", 1)
+                cur = re.search(r"<url><loc>" + re.escape(url) + r"</loc><lastmod>([^<]+)</lastmod>", sm)
+                if cur and (cur.group(1) == "2026-12-01" or cur.group(1) < d.isoformat()):
+                    sm = sm.replace(cur.group(0), cur.group(0).replace(cur.group(1), d.isoformat()))
+            if h2 != h:
+                wr(rel, h2); n += 1
+    wr("sitemap.xml", sm)
+    # the homepage's Organization becomes the one entity every page points at
+    h = rd("index.html")
+    def org(m):
+        try:
+            data = json.loads(m.group(1))
+        except Exception:
+            return m.group(0)
+        items = data if isinstance(data, list) else [data]
+        for it in items:
+            if it.get("@type") == "Organization":
+                it["@id"] = f"{BASE}/#org"
+                it.setdefault("foundingDate", "2026")
+                it["founder"] = {"@type": "Person", "name": "Rory", "jobTitle": "Editor"}
+                it["description"] = "Independent UK guide to visiting vineyards, farm shops and pick-your-own farms, with details checked with each estate."
+            if it.get("@type") == "WebSite":
+                it["@id"] = f"{BASE}/#website"
+                it["publisher"] = {"@id": f"{BASE}/#org"}
+        return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+    h2 = re.sub(r'<script type="application/ld\+json">(.*?)</script>', org, h, flags=re.S)
+    if h2 != h:
+        wr("index.html", h2)
+    print("pages stamped:", n)
+
+
+def dog_county_pages(vs):
+    """One dog-friendly page per county with 4 or more, plus Sussex as a whole."""
+    yes = []
+    for v in vs:
+        f = v["facts"].get("dogs")
+        if f and dog_status(f[0]) == "yes":
+            yes.append((v, f))
+    groups = {}
+    for v, f in yes:
+        groups.setdefault(v["region"], []).append((v, f))
+        if v["region"] in ("East Sussex", "West Sussex"):
+            groups.setdefault("Sussex", []).append((v, f))
+    made = []
+    for county, items in sorted(groups.items()):
+        if len(items) < 4:
+            continue
+        slug = "dog-friendly-vineyards-" + re.sub(r"[^a-z0-9]+", "-", county.lower()).strip("-")
+        url = f"{BASE}/guide/{slug}"
+        confirmed = sum(1 for v, f in items if "estate" in f[1].lower())
+        title = f"Dog-Friendly Vineyards in {county}: {len(items)} to Visit"
+        desc = f"{len(items)} vineyards in {county} that welcome dogs, with each estate's own words on leads, tours and tasting rooms. Updated {TODAY:%-d %b %Y}."[:158]
+        ans = f"{len(items)} vineyards in {county} say dogs are welcome: " + ", ".join(v["name"] for v, f in items[:8]) + ("." if len(items) <= 8 else ", and more below.")
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "description": desc,
+               "dateModified": TODAY.isoformat(), "publisher": {"@id": f"{BASE}/#org"},
+               "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+                   {"@type": "ListItem", "position": i + 1, "name": v["name"], "url": f"{BASE}/v/{v['slug']}"} for i, (v, f) in enumerate(items)]}},
+              {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                  {"@type": "Question", "name": f"Which vineyards in {county} allow dogs?", "acceptedAnswer": {"@type": "Answer", "text": ans}}]}]
+        head, foot = shell("guide/vineyards-by-train.html", title, desc, url, f"Dog-friendly vineyards in {county}", ld)
+        rows = "".join(f'<tr><td><a href="/v/{v["slug"]}">{html.escape(v["name"])}</a></td><td>{html.escape(v["town"])}</td>'
+                       f'<td>{html.escape(f[0])}</td><td>{"Confirmed by the estate" if "estate" in f[1].lower() else "From their website"}</td></tr>'
+                       for v, f in items)
+        body = ['<main id="main">\n<div class="wrap">',
+                '<nav aria-label="Breadcrumb" class="crumb"><a href="/regions/">Vineyards</a> <i>/</i> <a href="/guide/dog-friendly-vineyards">Dog-friendly vineyards</a> '
+                f'<i>/</i> <span aria-current="page">{html.escape(county)}</span></nav>',
+                f'<div class="hubhead">\n<h1>Dog-friendly vineyards in {html.escape(county)}</h1>',
+                f'<p class="lede">{html.escape(ans)} {confirmed} of the {len(items)} told us directly; the rest is from their own websites. '
+                f'Updated {TODAY:%-d %B %Y}.</p>\n</div>',
+                '<section class="prose"><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%">'
+                '<thead><tr><th style="text-align:left">Vineyard</th><th style="text-align:left">Town</th><th style="text-align:left">What they say about dogs</th><th style="text-align:left">Source</th></tr></thead>'
+                f'<tbody>{rows}</tbody></table></div>',
+                '<p>Most estates ask for dogs on leads among the vines. Tasting rooms and restaurants vary, so check the line above, and ask when you book if it matters.</p>',
+                '<p><a href="/guide/dog-friendly-vineyards">← Dog-friendly vineyards everywhere</a> · <a href="/guide/vineyard-events-this-weekend">What’s on this weekend</a></p>',
+                '</section>\n</div>\n']
+        wr(f"guide/{slug}.html", head.replace("<table", "<table") + "\n".join(body) + foot)
+        made.append((f"guide/{slug}", county, len(items)))
+    # link them from the main dog guide
+    if made and os.path.exists(os.path.join(SITE, "guide/dog-friendly-vineyards.html")):
+        h = rd("guide/dog-friendly-vineyards.html")
+        h = re.sub(r"<!--dogc:start-->.*?<!--dogc:end-->", "", h, flags=re.S)
+        links = " · ".join(f'<a href="/{p}">{html.escape(c)} ({n})</a>' for p, c, n in made)
+        h = h.replace("</div>\n<div class=\"stn\">", f'<p><!--dogc:start-->By county: {links}<!--dogc:end--></p>\n</div>\n<div class="stn">', 1) \
+            if "<!--dogc" not in h and '</div>\n<div class="stn">' in h else h
+        wr("guide/dog-friendly-vineyards.html", h)
+    print("dog county pages:", len(made))
+    return [p for p, c, n in made]
+
+
+def about_page(vs):
+    farms = len([f for f in os.listdir(os.path.join(SITE, "farms")) if f.endswith(".html") and f != "index.html"])
+    events = len([f for f in os.listdir(os.path.join(SITE, "events")) if f.endswith(".html")])
+    verified = sum(1 for v in vs if v["verified"])
+    regions = len({v["region"] for v in vs})
+    url = f"{BASE}/about"
+    title = "About Thatch & Trail: How the Guide Is Checked"
+    desc = (f"Who runs Thatch & Trail, how {len(vs)} vineyards and {farms} farms are checked with each estate, "
+            "and how often it's updated.")[:158]
+    ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": title, "url": url, "description": desc,
+           "dateModified": TODAY.isoformat(), "about": {"@id": f"{BASE}/#org"}}]
+    head, foot = shell("verified.html", title, desc, url, "About", ld)
+    body = f"""<main id="main">
+<div class="wrap">
+<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <span aria-current="page">About</span></nav>
+<div class="hubhead"><h1>About Thatch &amp; Trail</h1>
+<p class="lede">Thatch &amp; Trail is an independent guide to visiting vineyards, farm shops and pick-your-own farms in England, Wales and the Channel Islands. It covers {len(vs)} vineyards and wineries open to visitors across {regions} counties, {verified} of them checked directly with the estate, plus {farms} farm shops and pick-your-own farms and {events} upcoming events. Updated {TODAY:%-d %B %Y}.</p></div>
+<section class="prose">
+<h2>Who runs it</h2>
+<p>Thatch &amp; Trail is edited by Rory, who started it in 2026 because finding out which vineyards you can actually visit, and when, meant checking dozens of separate websites. You can reach him at <a href="mailto:thatchandtrail@gmail.com">thatchandtrail@gmail.com</a>.</p>
+<h2>How each listing is checked</h2>
+<p>Every listing starts from the estate's or farm's own website. We then email the estate and ask them to confirm or correct their opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car. When they reply, the page is marked <a href="/verified">Estate-verified</a> with the month it was checked. Anything they haven't confirmed is labelled "From their website". We never guess opening hours or dog policies.</p>
+<h2>How often it's updated</h2>
+<p>The <a href="/guide/whats-on">What's on</a> guide and the <a href="/guide/vineyard-events-this-weekend">This weekend</a> page are rebuilt every day from estates' own event pages and what they tell us, and past dates drop off automatically. Estate pages are updated whenever an estate sends a change, and every verified estate is asked to re-check its details at the start of each season.</p>
+<h2>Independence</h2>
+<p>Being listed is free. Nobody can pay to change what a page says, and we don't take payment for reviews. If we ever show a paid placement, it is clearly labelled Featured.</p>
+<h2>Corrections</h2>
+<p>If you run a vineyard or farm and something is wrong, email us and it's fixed within a few days. If you'd like a photo on your page, send one with how you'd like it credited.</p>
+<p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>
+</section>
+</div>
+"""
+    wr("about.html", head + body + foot)
+    return "about"
+
+
+def refresh_llms(extra):
+    """llms.txt: today's date, a live-pages section, Optional moved to the end."""
+    t = rd("llms.txt")
+    t = re.sub(r"Last updated [A-Za-z]+ 20\d\d\.", f"Last updated {TODAY:%-d %B %Y}.", t)
+    t = re.sub(r"\n## Live and seasonal\n.*?(?=\n## )", "", t, flags=re.S)
+    live = ["", "## Live and seasonal",
+            f"- [What's on at vineyards](https://thatchandtrail.com/guide/whats-on): every upcoming tasting, tour, market and dinner, soonest first, rebuilt daily",
+            f"- [Vineyard events this weekend](https://thatchandtrail.com/guide/vineyard-events-this-weekend): Friday to Sunday, rebuilt every publish",
+            "- [Dog-friendly vineyards](https://thatchandtrail.com/guide/dog-friendly-vineyards): each estate's own words on dogs"]
+    live += [f"- [Dog-friendly vineyards in {c}](https://thatchandtrail.com/{p})" for p, c in extra]
+    live += ["- [Vineyards by train](https://thatchandtrail.com/guide/vineyards-by-train)",
+             "- [Vineyard tours](https://thatchandtrail.com/guide/vineyard-tours)",
+             "- [Farm shops and pick-your-own](https://thatchandtrail.com/farms/)",
+             "- [About and how listings are checked](https://thatchandtrail.com/about)"]
+    i = t.find("\n## ", t.find("\n## ") + 1) if "\n## " in t else len(t)
+    first = t.find("\n## ")
+    t = t[:first] + "\n".join(live) + "\n" + t[first:]
+    m = re.search(r"\n## Optional\n.*?(?=\n## |\Z)", t, flags=re.S)
+    if m and not t.rstrip().endswith(m.group(0).rstrip()):
+        t = t.replace(m.group(0), "") .rstrip() + "\n" + m.group(0).rstrip() + "\n"
+    wr("llms.txt", t)
 
 
 def whats_on(vs):
@@ -428,7 +611,7 @@ def whats_on(vs):
     pages = event_pages(items, meta)
     pages.append(weekend_page(items))
     events_everywhere(items)
-    pages.append(embed_feed(items, meta))
+    embed_feed(items, meta)
     week_end = TODAY + datetime.timedelta(days=7)
     soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
     later = [i for i in items if i not in soon]
@@ -608,8 +791,13 @@ def main():
         print("menu links added:", link_everywhere(w[0], "What's on"))
         print("homepage strip:", home_strip(w[4]))
         done += w[3]
+    dogc = dog_county_pages(vs)
+    done += dogc
+    done.append(about_page(vs))
     if done:
         sitemap(done + ["", "guide/christmas-at-the-vineyard"])
+    stamp_pages()
+    refresh_llms([(p, p.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for p in dogc])
 
 
 if __name__ == "__main__":

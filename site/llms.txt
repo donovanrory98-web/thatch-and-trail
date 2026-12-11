@@ -2,7 +2,22 @@
 
 > A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 155 vineyards and wineries open to visitors, 132 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
 
-"Estate-verified" means the estate itself confirmed the details to Thatch & Trail by email; the month of confirmation is shown on each page. Details not confirmed by the estate are labelled "From their website". Thatch & Trail does not accept payment for listings or reviews. Last updated November 2026.
+"Estate-verified" means the estate itself confirmed the details to Thatch & Trail by email; the month of confirmation is shown on each page. Details not confirmed by the estate are labelled "From their website". Thatch & Trail does not accept payment for listings or reviews. Last updated 11 December 2026.
+
+## Live and seasonal
+- [What's on at vineyards](https://thatchandtrail.com/guide/whats-on): every upcoming tasting, tour, market and dinner, soonest first, rebuilt daily
+- [Vineyard events this weekend](https://thatchandtrail.com/guide/vineyard-events-this-weekend): Friday to Sunday, rebuilt every publish
+- [Dog-friendly vineyards](https://thatchandtrail.com/guide/dog-friendly-vineyards): each estate's own words on dogs
+- [Dog-friendly vineyards in Devon](https://thatchandtrail.com/guide/dog-friendly-vineyards-devon)
+- [Dog-friendly vineyards in East Sussex](https://thatchandtrail.com/guide/dog-friendly-vineyards-east-sussex)
+- [Dog-friendly vineyards in Hampshire](https://thatchandtrail.com/guide/dog-friendly-vineyards-hampshire)
+- [Dog-friendly vineyards in Kent](https://thatchandtrail.com/guide/dog-friendly-vineyards-kent)
+- [Dog-friendly vineyards in Sussex](https://thatchandtrail.com/guide/dog-friendly-vineyards-sussex)
+- [Dog-friendly vineyards in West Sussex](https://thatchandtrail.com/guide/dog-friendly-vineyards-west-sussex)
+- [Vineyards by train](https://thatchandtrail.com/guide/vineyards-by-train)
+- [Vineyard tours](https://thatchandtrail.com/guide/vineyard-tours)
+- [Farm shops and pick-your-own](https://thatchandtrail.com/farms/)
+- [About and how listings are checked](https://thatchandtrail.com/about)
 
 ## Find vineyards
 - [All vineyards and the UK map](https://thatchandtrail.com/): every estate, filterable by region, food, stay and verified status
@@ -53,9 +68,6 @@
 - [Vineyard wedding venues](https://thatchandtrail.com/guide/vineyard-wedding-venues)
 - [Sussex wine trails](https://thatchandtrail.com/trail/)
 
-## Optional
-- [Sitemap](https://thatchandtrail.com/sitemap.xml): every estate page is at https://thatchandtrail.com/v/<estate-name>
-
 ## Newly verified (November 2026)
 - [High Clandon Estate Vineyard](https://thatchandtrail.com/v/high-clandon): A small sparkling wine estate on the Clandon Downs, with Tour, Talk, Tasting on Open Days, a summer art and sculpture show, and views across the Surrey Hills to the London skyline.
 - [The Grange](https://thatchandtrail.com/v/the-grange): A family estate above the River Itchen with two-hour vineyard and winery tours from February to December, a cellar door six days a week, holiday cottages and summer Thursday Lates.
@@ -93,3 +105,6 @@
 - [Abingworth Vineyard](https://thatchandtrail.com/v/abingworth-vineyard): A young family-run estate at Thakeham, planted in 2022, making English still and sparkling wine, with pop-up tours and tastings in summer and seasonal events in the winery.
 - [Gorsley Vineyard](https://thatchandtrail.com/v/gorsley-vineyard): A boutique family-owned vineyard in the East Kent countryside at Pett Bottom, specialising in English sparkling wine, with bring-a-picnic Open Days and tours from spring.
 - [Rowton Vineyard](https://thatchandtrail.com/v/rowton-vineyard): A Shropshire vineyard run by twins near Shrewsbury, growing Solaris and Pinot Noir Précoce, with a cellar door at Rowton Barns by appointment and tour and tasting days.
+
+## Optional
+- [Sitemap](https://thatchandtrail.com/sitemap.xml): every estate page is at https://thatchandtrail.com/v/<estate-name>
