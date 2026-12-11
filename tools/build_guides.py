@@ -316,6 +316,44 @@ def events_everywhere(items):
     print("pages with upcoming events:", n)
 
 
+def embed_feed(items, meta):
+    """/embed/events.json for the free What's on box other sites paste in, and the page that explains it."""
+    up = [i for i in items if i.get("eslug")]
+    feed = {"updated": TODAY.isoformat(), "events": [
+        {"when": i["when"], "title": short_title(i), "name": i["name"], "town": i["town"],
+         "region": meta.get(i["slug"], {}).get("region", ""), "url": f"{BASE}/events/{i['eslug']}"} for i in up[:80]]}
+    os.makedirs(os.path.join(SITE, "embed"), exist_ok=True)
+    wr("embed/events.json", json.dumps(feed, ensure_ascii=False))
+    regions = sorted({e["region"] for e in feed["events"] if e["region"]})
+    url = f"{BASE}/guide/whats-on-box"
+    title = "Free What's On Box for B&Bs, Hotels & Holiday Lets"
+    desc = "Show your guests what's on at vineyards nearby, updated every week. Free, one paste, no sign-up."
+    snippet = ('<div class="tt-whats-on" data-region="West Sussex,East Sussex" data-count="5">'
+               '<a href="https://thatchandtrail.com/guide/whats-on">Vineyard events from Thatch &amp; Trail</a></div>\n'
+               '<script src="https://thatchandtrail.com/embed/whats-on.js" async></script>')
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url, "description": desc}]
+    head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, "What's on box", ld)
+    body = ['<main id="main">\n<div class="wrap">',
+            '<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">What’s on box</span></nav>',
+            '<div class="hubhead">\n<h1>A free what’s-on box for your guests</h1>',
+            '<p class="lede">If you run a B&amp;B, hotel, holiday cottage, campsite or a local tourism site, you can show your guests what’s on at vineyards nearby: '
+            'tastings, tours, markets and dinners, with dates and booking links. It updates itself every week, and it’s completely free, there’s nothing to pay.</p>\n</div>',
+            '<section class="prose">',
+            '<h2>How it looks</h2>',
+            '<div class="tt-whats-on" data-count="5"><a href="https://thatchandtrail.com/guide/whats-on">Vineyard events from Thatch &amp; Trail</a></div>',
+            '<script src="/embed/whats-on.js" async></script>',
+            '<h2>Add it to your website</h2><p>Copy this into your page where you want the box (on most website builders, use an “Embed” or “Custom HTML” block):</p>',
+            f'<pre style="white-space:pre-wrap;word-break:break-all;background:#f3f4f0;padding:12px;border-radius:6px;font-size:13px">{html.escape(snippet)}</pre>',
+            '<p>Change <code>data-region</code> to the counties near you, separated by commas, or remove it to show everywhere. '
+            '<code>data-count</code> is how many events to show.</p>',
+            f'<p>Counties with events right now: {html.escape(", ".join(regions))}.</p>',
+            '<p>Stuck, or want it set up for you? Email <a href="mailto:thatchandtrail@gmail.com">thatchandtrail@gmail.com</a> and I’ll send you the exact code for your site.</p>',
+            '</section>\n</div>\n']
+    wr("guide/whats-on-box.html", head + "\n".join(body) + foot)
+    print("embed feed:", len(feed["events"]), "events")
+    return "guide/whats-on-box"
+
+
 def whats_on(vs):
     meta = {v["slug"]: v for v in vs}
     items, seen = [], set()
@@ -363,6 +401,7 @@ def whats_on(vs):
     pages = event_pages(items, meta)
     pages.append(weekend_page(items))
     events_everywhere(items)
+    pages.append(embed_feed(items, meta))
     week_end = TODAY + datetime.timedelta(days=7)
     soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
     later = [i for i in items if i not in soon]
