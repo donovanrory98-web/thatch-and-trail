@@ -560,6 +560,109 @@ def refresh_llms(extra):
     wr("llms.txt", t)
 
 
+def station_pages():
+    """One page per railway station serving 2+ vineyards, built from the by-train guide's station groups."""
+    h = rd("guide/vineyards-by-train.html")
+    made = []
+    for m in re.finditer(r'<div class="stn">\s*<h2><span class="mono">([^<]+)</span>.*?</h2>\s*<div class="grid">(.*?)</div>\s*</div>', h, re.S):
+        station = text(m.group(1))
+        cards = re.findall(r'<a class="card"[^>]*href="/v/([a-z0-9-]+)">.*?<div class="cname">(.*?)</div>\s*<div class="ctown">(.*?)</div>.*?<div class="crail">(.*?)</div>\s*<p class="chook">(.*?)</p>', m.group(2), re.S)
+        if len(cards) < 2:
+            continue
+        slug = "vineyards-near-" + re.sub(r"[^a-z0-9]+", "-", station.lower()).strip("-") + "-station"
+        url = f"{BASE}/guide/{slug}"
+        names = [text(c[1]) for c in cards]
+        ans = (f"{len(cards)} vineyards can be reached from {station} station: " + ", ".join(names[:6])
+               + (", and more." if len(names) > 6 else ".") + " Each row below gives the transfer from the platform.")
+        title = f"Vineyards Near {station} Station: {len(cards)} by Train"
+        desc = f"{len(cards)} vineyards you can visit from {station} station, with the taxi or walk from the platform and what each estate offers."[:158]
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "description": desc,
+               "dateModified": TODAY.isoformat(), "publisher": {"@id": f"{BASE}/#org"},
+               "mainEntity": {"@type": "ItemList", "numberOfItems": len(cards), "itemListElement": [
+                   {"@type": "ListItem", "position": i + 1, "name": text(c[1]), "url": f"{BASE}/v/{c[0]}"} for i, c in enumerate(cards)]}},
+              {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                  {"@type": "Question", "name": f"Which vineyards can I visit from {station} station?", "acceptedAnswer": {"@type": "Answer", "text": ans}}]}]
+        head, foot = shell("guide/vineyards-by-train.html", title, desc, url, f"Vineyards near {station}", ld)
+        rows = "".join(f'<tr><td><a href="/v/{c[0]}">{c[1]}</a></td><td>{c[2]}</td><td>{c[3].replace("&#8614;", "").strip()}</td><td>{c[4]}</td></tr>' for c in cards)
+        body = ['<main id="main">\n<div class="wrap">',
+                '<nav aria-label="Breadcrumb" class="crumb"><a href="/regions/">Vineyards</a> <i>/</i> <a href="/guide/vineyards-by-train">Vineyards by train</a> '
+                f'<i>/</i> <span aria-current="page">{html.escape(station)}</span></nav>',
+                f'<div class="hubhead">\n<h1>Vineyards near {html.escape(station)} station</h1>',
+                f'<p class="lede">{html.escape(ans)} Updated {TODAY:%-d %B %Y}.</p>\n</div>',
+                '<section class="prose"><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%">'
+                '<thead><tr><th style="text-align:left">Vineyard</th><th style="text-align:left">Town</th><th style="text-align:left">From the station</th><th style="text-align:left">What to know</th></tr></thead>'
+                f'<tbody>{rows}</tbody></table></div>',
+                '<p>Taxis at small stations can be scarce at weekends, so book the transfer when you book the tour. Most estates will tell you the local firm they use.</p>',
+                '<p><a href="/guide/vineyards-by-train">← All vineyards by train</a> · <a href="/guide/vineyard-events-this-weekend">What’s on this weekend</a></p>',
+                '</section>\n</div>\n']
+        wr(f"guide/{slug}.html", head + "\n".join(body) + foot)
+        made.append(f"guide/{slug}")
+    print("station pages:", len(made))
+    return made
+
+
+SEASONS = [("valentines-day-at-vineyards", "Valentine's Day at vineyards", r"valentin"),
+           ("mothers-day-at-vineyards", "Mother's Day at vineyards", r"mother'?s day|mothering sunday"),
+           ("easter-at-vineyards", "Easter at vineyards", r"\beaster\b"),
+           ("new-year-at-vineyards", "New Year at vineyards", r"new year"),
+           ("wassails-at-vineyards", "Wassails at vineyards", r"wassail"),
+           ("burns-night-at-vineyards", "Burns Night at vineyards", r"burns night"),
+           ("lambing-days-at-farms", "Lambing days at farms", r"lambing")]
+
+
+def season_and_county_pages(items, meta):
+    """Pages that appear on their own once there's enough to say: a seasonal page when 3+ upcoming events match,
+    and a 'what's on at vineyards in <county>' page when a county has 3+ upcoming events."""
+    dated = [i for i in items if i.get("eslug")]
+    made = []
+    def page(slug, h1, evs, intro):
+        url = f"{BASE}/guide/{slug}"
+        title = f"{h1} {TODAY.year if TODAY.month < 12 else TODAY.year + 1}: {len(evs)} Events" if "at " in h1 else f"{h1}: {len(evs)} Events"
+        desc = f"{intro} Dates, what's included and booking links, updated {TODAY:%-d %b %Y}."[:158]
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": url, "description": desc,
+               "dateModified": TODAY.isoformat(), "publisher": {"@id": f"{BASE}/#org"},
+               "mainEntity": {"@type": "ItemList", "numberOfItems": len(evs), "itemListElement": [
+                   {"@type": "ListItem", "position": n + 1, "url": f"{BASE}/events/{i['eslug']}"} for n, i in enumerate(evs)]}}]
+        head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, h1, ld)
+        rows = "".join(f'<tr><td>{html.escape(i["when"])}</td><td><a href="/events/{i["eslug"]}">{html.escape(short_title(i))}</a>{feat(i)}</td>'
+                       f'<td><a href="/{i["kind"]}/{i["slug"]}">{html.escape(i["name"])}</a></td><td>{html.escape(i["town"])}</td></tr>' for i in evs)
+        body = ['<main id="main">\n<div class="wrap">',
+                f'<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">{html.escape(h1)}</span></nav>',
+                f'<div class="hubhead">\n<h1>{html.escape(h1)}</h1>\n<p class="lede">{html.escape(intro)} Updated {TODAY:%-d %B %Y}.</p>\n</div>',
+                '<section class="prose"><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr>'
+                '<th style="text-align:left">When</th><th style="text-align:left">Event</th><th style="text-align:left">Where</th><th style="text-align:left">Town</th></tr></thead>'
+                f'<tbody>{rows}</tbody></table></div>',
+                '<p>Most events need booking, and popular dates sell out, so book through the estate’s own link on each event page.</p>',
+                '<p><a href="/guide/whats-on">← Everything on at vineyards</a></p></section>\n</div>\n']
+        wr(f"guide/{slug}.html", head + "\n".join(body) + foot)
+        made.append(f"guide/{slug}")
+    for slug, h1, rx in SEASONS:
+        evs = [i for i in dated if re.search(rx, (i["text"] + " " + short_title(i)).lower())]
+        if len(evs) >= 3:
+            page(slug, h1, evs, f"{len(evs)} {h1.split(' at ')[0]} events at vineyards and farms in England and Wales, soonest first.")
+        elif os.path.exists(os.path.join(SITE, "guide", slug + ".html")):
+            os.remove(os.path.join(SITE, "guide", slug + ".html"))
+    counties = {}
+    for i in dated:
+        r = meta.get(i["slug"], {}).get("region", "")
+        if r:
+            counties.setdefault(r, []).append(i)
+    for county, evs in counties.items():
+        slug = "whats-on-at-vineyards-" + re.sub(r"[^a-z0-9]+", "-", county.lower()).strip("-")
+        if len(evs) >= 3:
+            page(slug, f"What's on at vineyards in {county}", evs, f"{len(evs)} upcoming tastings, tours, markets and dinners at vineyards in {county}, soonest first.")
+        elif os.path.exists(os.path.join(SITE, "guide", slug + ".html")):
+            os.remove(os.path.join(SITE, "guide", slug + ".html"))
+    if made:
+        h = rd("guide/whats-on.html")
+        h = re.sub(r"<!--sea:start-->.*?<!--sea:end-->", "", h, flags=re.S)
+        links = " · ".join(f'<a href="/{p}">{html.escape(p.split("/")[1].replace("-", " ").replace("whats on at vineyards ", "").capitalize())}</a>' for p in made)
+        h = h.replace("</h1>", f'</h1><!--sea:start--><p style="font-size:.95em">By county and season: {links}</p><!--sea:end-->', 1)
+        wr("guide/whats-on.html", h)
+    print("season and county pages:", len(made))
+    return made
+
+
 def whats_on(vs):
     meta = {v["slug"]: v for v in vs}
     items, seen = [], set()
@@ -612,6 +715,7 @@ def whats_on(vs):
     pages.append(weekend_page(items))
     events_everywhere(items)
     embed_feed(items, meta)
+    pages += season_and_county_pages(items, meta)
     week_end = TODAY + datetime.timedelta(days=7)
     soon = [i for i in items if (i["start"] or i["until"]) <= week_end]
     later = [i for i in items if i not in soon]
@@ -792,6 +896,7 @@ def main():
         print("homepage strip:", home_strip(w[4]))
         done += w[3]
     dogc = dog_county_pages(vs)
+    done += station_pages()
     done += dogc
     done.append(about_page(vs))
     if done:
