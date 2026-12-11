@@ -306,6 +306,60 @@
    "text": "New Year’s Eve Celebration at Bolney: from 7.30pm, a fizz welcome, canapés, a three-course set menu, live music and a midnight toast. Over-18s only.",
    "src": "website",
    "url": "https://bolneywineestate.com/estate-events/"
+  },
+  {
+   "slug": "denbies",
+   "start": "2026-12-12",
+   "end": "2026-12-18",
+   "when": "12 to 18 Dec",
+   "text": "Santa Express: a festive train ride through the Denbies vineyard. Children get a special passport from Santa before boarding.",
+   "src": "website",
+   "url": "https://www.denbies.co.uk/events"
+  },
+  {
+   "slug": "denbies",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "when": "Thu 17 Dec, 1.30pm",
+   "text": "Gin in the Vines: a guided tasting of three seasonal gins from Dorking Distillery, followed by a sparkling afternoon tea overlooking the vineyard.",
+   "src": "website",
+   "url": "https://www.denbies.co.uk/events"
+  },
+  {
+   "slug": "denbies",
+   "start": "2026-12-13",
+   "end": "2026-12-17",
+   "when": "13 to 17 Dec, evenings",
+   "text": "Pairing Menu in the Wine Library: a three-course seasonal dinner matched with Denbies wines, overlooking the vines at the Wine Library Brasserie and Bar.",
+   "src": "website",
+   "url": "https://www.denbies.co.uk/events"
+  },
+  {
+   "slug": "denbies",
+   "start": "2026-12-12",
+   "end": "2026-12-18",
+   "when": "12, 13, 16, 17 and 18 Dec",
+   "text": "Cellar Wine Tasting and Lunch: a tour starting in the cinema with The Vineyard Through the Seasons, a cellar tasting of three Denbies wines and a two-course seasonal lunch in The Gallery Restaurant.",
+   "src": "website",
+   "url": "https://www.denbies.co.uk/events"
+  },
+  {
+   "slug": "crouch-ridge-estate",
+   "start": "2026-12-12",
+   "end": "2026-12-19",
+   "when": "Sat 12 and Sat 19 Dec, 1.30pm to 4.30pm",
+   "text": "Expressions of Crouch Ridge: a Christmas tasting of six Crouch Ridge wines, three sparkling then three still, guided by the estate’s sommelier and served with a cheese or charcuterie board.",
+   "src": "website",
+   "url": "https://crouchridge.com/upcoming-events-at-the-vineyard/"
+  },
+  {
+   "slug": "crouch-ridge-estate",
+   "start": "2026-12-12",
+   "end": "2026-12-19",
+   "when": "Sat 12 and Sat 19 Dec, 12pm to 5pm",
+   "text": "Festive afternoon tea: festive sandwiches, savoury and sweet treats, scones with clotted cream and Tiptree jam, and unlimited tea and filtered coffee.",
+   "src": "website",
+   "url": "https://crouchridge.com/upcoming-events-at-the-vineyard/"
   }
  ]
 }

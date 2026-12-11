@@ -14,11 +14,11 @@ Hello! Here's what's on at vineyards and farms this weekend, and a few things wo
 
 ## Worth booking now
 - **Thu 17 Dec**: [Game Dinner](https://thatchandtrail.com/events/game-dinner-balfour-winery-2026-12-17), Balfour Winery (Hush Heath Estate) (Staplehurst)
+- **Thu 17 Dec, 1.30pm**: [Gin in the Vines](https://thatchandtrail.com/events/gin-in-vines-denbies-2026-12-17), Denbies Wine Estate (Dorking)
 - **Fri 18 Dec**: [Collective Christmas Party](https://thatchandtrail.com/events/collective-christmas-party-balfour-winery-2026-12-18), Balfour Winery (Hush Heath Estate) (Staplehurst)
 - **Fri 18 Dec**: [Indian Street Food in the Tasting Room](https://thatchandtrail.com/events/indian-street-food-in-tasting-black-chalk-2026-12-18), Black Chalk (near Andover)
 - **Fri 18 Dec**: [Festive Fridays](https://thatchandtrail.com/events/festive-fridays-bolney-2026-12-18), Bolney Wine Estate (Bolney / Haywards Heath)
 - **Fri 18 Dec**: [Cellar Table dinner cooked by Mark Hix](https://thatchandtrail.com/events/cellar-table-dinner-cooked-by-sugrue-south-downs-2026-12-18), Sugrue South Downs (Wivelsfield Green)
-- **Sat 19 Dec**: [Festive Fizz](https://thatchandtrail.com/events/festive-fizz-bailey-hills-2026-12-19), Bailey Hills (near Bishop’s Stortford)
 
 Everything on at vineyards: https://thatchandtrail.com/guide/whats-on
 
