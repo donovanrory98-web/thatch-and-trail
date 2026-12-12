@@ -4,13 +4,13 @@ Hello! Here's what's on at vineyards and farms this weekend, and a few things wo
 
 ## This weekend
 - **Fri 11 Dec to Sat 12 Dec**: [Tasting Menu Weekend](https://thatchandtrail.com/events/tasting-menu-weekend-artelium-2026-12-11), Artelium Wine Estate (Streat / Hassocks)
-- **Fri 11 Dec**: [Collective Christmas Party](https://thatchandtrail.com/events/collective-christmas-party-balfour-winery-2026-12-11), Balfour Winery (Hush Heath Estate) (Staplehurst)
 - **Fri 11 Dec to Sun 20 Dec**: [Christmas Afternoon Teas](https://thatchandtrail.com/events/christmas-afternoon-teas-beacon-down-2026-12-11), Beacon Down Vineyard (Heathfield)
-- **Fri 11 Dec**: [Festive Cheese and Wine](https://thatchandtrail.com/events/festive-cheese-wine-birchden-2026-12-11), Birchden Vineyards (Groombridge, near Tunbridge Wells)
-- **Fri 11 Dec**: [Loaded Flatbreads in the Tasting Room](https://thatchandtrail.com/events/loaded-flatbreads-in-tasting-room-black-chalk-2026-12-11), Black Chalk (near Andover)
-- **Fri 11 Dec**: [Festive Fridays](https://thatchandtrail.com/events/festive-fridays-bolney-2026-12-11), Bolney Wine Estate (Bolney / Haywards Heath)
 - **Sat 12 Dec**: [Christmas in the Winery](https://thatchandtrail.com/events/christmas-in-winery-abingworth-2026-12-12), Abingworth Vineyard (Thakeham, near Pulborough)
 - **Sat 12 Dec**: [Festive Fizz](https://thatchandtrail.com/events/festive-fizz-bailey-hills-2026-12-12), Bailey Hills (near Bishop’s Stortford)
+- **Sat 12 Dec to Sun 20 Dec**: [Winter Magic Christmas Markets](https://thatchandtrail.com/events/winter-magic-christmas-markets-birchden-2026-12-12), Birchden Vineyards (Groombridge, near Tunbridge Wells)
+- **Sat 12 Dec**: [12 Wines of Christmas Tasting](https://thatchandtrail.com/events/12-wines-of-christmas-tasting-bolney-2026-12-12), Bolney Wine Estate (Bolney / Haywards Heath)
+- **Sat 12 Dec**: [An in-depth tasting](https://thatchandtrail.com/events/indepth-tasting-brecks-2026-12-12), Brecks Vineyard (Hockwold cum Wilton)
+- **Sat 12 and Sat 19 Dec, 1.30pm to 4.30pm**: [Expressions of Crouch Ridge](https://thatchandtrail.com/events/expressions-of-crouch-ridge-2026-12-12), Crouch Ridge Estate (Althorne, near Burnham-on-Crouch)
 
 ## Worth booking now
 - **Thu 17 Dec**: [Game Dinner](https://thatchandtrail.com/events/game-dinner-balfour-winery-2026-12-17), Balfour Winery (Hush Heath Estate) (Staplehurst)

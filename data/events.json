@@ -360,6 +360,69 @@
    "text": "Festive afternoon tea: festive sandwiches, savoury and sweet treats, scones with clotted cream and Tiptree jam, and unlimited tea and filtered coffee.",
    "src": "website",
    "url": "https://crouchridge.com/upcoming-events-at-the-vineyard/"
+  },
+  {
+   "slug": "roves-farm",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "when": "Thu 21 to Sun 24 Jan",
+   "text": "Winter lambing at Roves Farm: watch from a viewing walkway as lambs are born. Part of the farm park, so a farm park ticket is needed; it is not open to people only visiting the farm shop and café.",
+   "src": "estate",
+   "url": "https://www.rovesfarm.co.uk"
+  },
+  {
+   "slug": "dunesforde",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "when": "Sat 16 Jan, 2pm",
+   "text": "Winter Wine Masterclass, The Art of Blending: explore different grape varieties and how winemakers create balance in a sparkling blend, with wine tasting and hands-on experimentation. Tickets are sold through the vineyard’s events partner.",
+   "src": "website",
+   "url": "https://www.dunesforde.com/events"
+  },
+  {
+   "slug": "dunesforde",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "when": "Sat 6 Feb, 2pm",
+   "text": "Winter Wine Masterclass, The Secrets of Sparkling Rosé: look at the techniques, grape varieties and colour behind sparkling rosé, with wine tasting and hands-on experimentation. Tickets are sold through the vineyard’s events partner.",
+   "src": "website",
+   "url": "https://www.dunesforde.com/events"
+  },
+  {
+   "slug": "dunesforde",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "when": "Thu 18 Feb",
+   "text": "Discovering Roman Aldborough and Queen Cartimandua: an informal fireside-style evening on the Brigantes ruler and Roman Aldborough, the story behind Dunesforde’s Queen of the North sparkling wine. Tickets are sold through the vineyard’s events partner.",
+   "src": "website",
+   "url": "https://www.dunesforde.com/events"
+  },
+  {
+   "slug": "gutter-and-stars",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "when": "Thu 14 Jan",
+   "text": "Wine tasting in the windmill winery: taste five wines from the range, including the latest releases, led by winemaker Chris Wilson, standing or perched on a barrel among the tanks and barrels.",
+   "src": "website",
+   "url": "https://www.gutterandstars.co.uk/events"
+  },
+  {
+   "slug": "gutter-and-stars",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "when": "Thu 28 Jan",
+   "text": "Wine tasting in the windmill winery: taste five wines from the range, including the latest releases, led by winemaker Chris Wilson, standing or perched on a barrel among the tanks and barrels.",
+   "src": "website",
+   "url": "https://www.gutterandstars.co.uk/events"
+  },
+  {
+   "slug": "gutter-and-stars",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "when": "Thu 11 Feb",
+   "text": "Wine tasting in the windmill winery: taste five wines from the range, including the latest releases, led by winemaker Chris Wilson, standing or perched on a barrel among the tanks and barrels.",
+   "src": "website",
+   "url": "https://www.gutterandstars.co.uk/events"
   }
  ]
 }

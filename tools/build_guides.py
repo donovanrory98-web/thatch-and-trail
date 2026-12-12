@@ -739,7 +739,14 @@ def whats_on(vs):
         if key in seen:
             continue
         seen.add(key)
-        items.append({"until": until, "start": datetime.date.fromisoformat(e["start"]), "when": e["when"], "kind": "v",
+        kind = "v"
+        if not v and os.path.exists(os.path.join(SITE, "farms", e["slug"] + ".html")):  # an event at a farm: link to /farms/<slug>
+            fh = open(os.path.join(SITE, "farms", e["slug"] + ".html"), encoding="utf-8").read()
+            fn = re.search(r"<h1[^>]*>(.*?)</h1>", fh, re.S)
+            ft = re.search(r'"addressLocality": "([^"]+)"', fh)
+            v = {"name": html.unescape(re.sub(r"<[^>]+>", "", fn.group(1))).strip() if fn else e["slug"].replace("-", " ").title(), "town": ft.group(1) if ft else ""}
+            kind = "farms"
+        items.append({"until": until, "start": datetime.date.fromisoformat(e["start"]), "when": e["when"], "kind": kind,
                       "slug": e["slug"], "name": v.get("name", e["slug"].replace("-", " ").title()), "town": v.get("town", ""),
                       "text": e["text"] + (" (from their website)" if e.get("src") == "website" else ""), "src": e.get("src"), "url": e.get("url", "")})
     if len(items) < 4:
