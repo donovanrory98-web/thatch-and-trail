@@ -11,7 +11,7 @@ publish (netlify.toml), so a fact confirmed by an estate today is in the guides 
 Rules: facts only as the vineyard page states them, word for word. Never invent. Safe to run
 repeatedly; it never fails the build (errors are printed and the old pages are kept).
 """
-import datetime, html, json, os, re, sys, traceback
+import collections, datetime, html, json, os, re, sys, traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(HERE, "..", "site")
@@ -528,6 +528,7 @@ def about_page(vs):
 <p>Every listing starts from the estate's or farm's own website. We then email the estate and ask them to confirm or correct their opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car. When they reply, the page is marked <a href="/verified">Estate-verified</a> with the month it was checked. Anything they haven't confirmed is labelled "From their website". We never guess opening hours or dog policies.</p>
 <h2>How often it's updated</h2>
 <p>The <a href="/guide/whats-on">What's on</a> guide and the <a href="/guide/vineyard-events-this-weekend">This weekend</a> page are rebuilt every day from estates' own event pages and what they tell us, and past dates drop off automatically. Estate pages are updated whenever an estate sends a change, and every verified estate is asked to re-check its details at the start of each season.</p>
+<p>The figures behind the guide, by county, are on <a href="/guide/english-vineyards-in-numbers">English vineyards in numbers</a>, free to quote with a link.</p>
 <h2>Independence</h2>
 <p>Being listed is free. Nobody can pay to change what a page says, and we don't take payment for reviews. If we ever show a paid placement, it is clearly labelled Featured.</p>
 <h2>Corrections</h2>
@@ -710,7 +711,7 @@ def home_guides():
          + [(f"guide/{x}", "Dog-friendly vineyards in " + x.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for x in g if x.startswith("dog-friendly-vineyards-")]),
         ("By train", [("guide/vineyards-by-train", "Vineyards by train")]
          + [(f"guide/{x}", "Vineyards near " + x[len("vineyards-near-"):-len("-station")].replace("-", " ").title() + " station") for x in g if x.startswith("vineyards-near-") and x.endswith("-station")]),
-        ("Plan a visit", [("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyards-with-restaurants", "Vineyards with restaurants"),
+        ("Plan a visit", [("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyard-wedding-venues", "Vineyard wedding venues"), ("guide/english-vineyards-in-numbers", "English vineyards in numbers"), ("guide/vineyards-with-restaurants", "Vineyards with restaurants"),
                           ("guide/vineyards-with-accommodation", "Vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"), ("trail/rother-wine-triangle", "Rother Wine Triangle"),
                           ("trail/haywards-heath-ditchling", "Vineyards near Haywards Heath"), ("farms/", "Farm shops and pick-your-own")]),
     ]
@@ -1030,6 +1031,119 @@ def fix_descriptions():
     print("descriptions mended:", n)
 
 
+def numbers_page(vs):
+    """English vineyards in numbers: a data page built from the guide's own records, refreshed every build,
+    with a free CSV so journalists, councils and wine writers can quote and link to it."""
+    cards = {}
+    for root_, _, files in os.walk(SITE):
+        for f in files:
+            if f.endswith(".html"):
+                for m in re.finditer(r'<a class="card"([^>]*)href="/v/([a-z0-9-]+)"', rd(os.path.relpath(os.path.join(root_, f), SITE))):
+                    cards.setdefault(m.group(2), {}).update(dict(re.findall(r'data-([a-z]+)="([^"]*)"', m.group(1))))
+    train = rd("guide/vineyards-by-train.html")
+    stn = collections.Counter()
+    on_train = set()
+    for m in re.finditer(r'<div class="stn">\s*<h2><span class="mono">([^<]+)</span>.*?</h2>\s*<div class="grid">(.*?)</div>\s*</div>', train, re.S):
+        slugs = set(re.findall(r'href="/v/([a-z0-9-]+)"', m.group(2)))
+        stn[text(m.group(1))] += len(slugs); on_train |= slugs
+    months = collections.Counter()
+    for f in os.listdir(os.path.join(SITE, "events")):
+        d = re.search(r"(\d{4})-(\d\d)-\d\d\.html$", f)
+        if d:
+            months[(int(d.group(1)), int(d.group(2)))] += 1
+    rows = collections.OrderedDict()
+    for v in vs:
+        c = v["region"] if v["region"] not in ("Other", "") else "Other"
+        r = rows.setdefault(c, {"n": 0, "ver": 0, "food": 0, "stay": 0, "dog": 0, "train": 0})
+        r["n"] += 1; r["ver"] += v["verified"]
+        k = cards.get(v["slug"], {})
+        r["food"] += k.get("food") == "Yes"; r["stay"] += k.get("stay") == "Yes"
+        r["dog"] += "dogs" in v["facts"] and dog_status(v["facts"]["dogs"][0]) == "yes"
+        r["train"] += v["slug"] in on_train
+    order = sorted(rows.items(), key=lambda x: (-x[1]["n"], x[0]))
+    tot = {k: sum(r[k] for r in rows.values()) for k in ("n", "ver", "food", "stay", "dog", "train")}
+    sus = rows.get("East Sussex", {}).get("n", 0) + rows.get("West Sussex", {}).get("n", 0)
+    top = order[0]
+    csv_lines = ["county,vineyards_open_to_visit,estate_verified,with_restaurant_or_cafe,with_places_to_stay,dog_friendly_confirmed,reachable_by_train_sussex_kent"]
+    csv_lines += [f'"{c}",{r["n"]},{r["ver"]},{r["food"]},{r["stay"]},{r["dog"]},{r["train"]}' for c, r in order]
+    os.makedirs(os.path.join(SITE, "downloads"), exist_ok=True)
+    wr("downloads/english-vineyards-by-county.csv", "\n".join(csv_lines) + "\n")
+    url = f"{BASE}/guide/english-vineyards-in-numbers"
+    title = f"English Vineyards in Numbers: {tot['n']} Open to Visit ({TODAY:%B %Y})"
+    if len(title) > 60:
+        title = f"English Vineyards in Numbers: {tot['n']} You Can Visit"
+    desc = (f"How many vineyards can you visit in England and Wales? {tot['n']} across {len(rows)} counties, "
+            f"by county: verified, dog-friendly, food and rooms. Free CSV to download.")
+    faq = [
+        ("How many vineyards can you visit in England?",
+         f"Thatch & Trail lists {tot['n']} vineyards and wineries in England, Wales and the Channel Islands that welcome visitors, "
+         f"across {len(rows)} counties. {tot['ver']} of them have confirmed their details directly with us. "
+         "It counts places you can actually visit, not every vineyard planted."),
+        ("Which county has the most vineyards to visit?",
+         f"Sussex, with {sus} ({rows.get('East Sussex', {}).get('n', 0)} in East Sussex and {rows.get('West Sussex', {}).get('n', 0)} in West Sussex), "
+         f"followed by Kent with {rows.get('Kent', {}).get('n', 0)} and Hampshire with {rows.get('Hampshire', {}).get('n', 0)}."),
+        ("Which station is best for visiting vineyards by train?",
+         f"In Sussex and Kent, {stn.most_common(1)[0][0] if stn else 'Pulborough'} is the nearest station to "
+         f"{stn.most_common(1)[0][1] if stn else 7} vineyards, more than any other."),
+        ("Can I use these figures?",
+         "Yes. They're free to quote or republish, including the CSV, as long as you credit Thatch & Trail with a link to this page."),
+    ]
+    ld = [{"@context": "https://schema.org", "@type": "Dataset", "name": "English vineyards open to visit, by county",
+           "description": desc, "url": url, "dateModified": TODAY.isoformat(), "isAccessibleForFree": True,
+           "license": "https://creativecommons.org/licenses/by/4.0/",
+           "creator": {"@id": f"{BASE}/#org"}, "spatialCoverage": "England, Wales and the Channel Islands",
+           "variableMeasured": ["vineyards open to visit", "estate-verified", "with restaurant or café", "with places to stay", "dog-friendly", "reachable by train"],
+           "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv",
+                             "contentUrl": f"{BASE}/downloads/english-vineyards-by-county.csv"}]},
+          {"@context": "https://schema.org", "@type": "FAQPage",
+           "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
+    head, foot = shell("guide/vineyard-tours.html", title, desc, url, "English vineyards in numbers", ld)
+    e = lambda x: html.escape(str(x), quote=False)
+    trs = "".join(f'<tr><td>{e(c)}</td><td>{r["n"]}</td><td>{r["ver"]}</td><td>{r["food"]}</td><td>{r["stay"]}</td><td>{r["dog"]}</td></tr>' for c, r in order)
+    stl = "".join(f"<li><b>{e(s_)}</b>: {n} vineyard{'s' if n > 1 else ''}</li>" for s_, n in stn.most_common(6))
+    mon = "".join(f"<li><b>{datetime.date(y, m_, 1):%B %Y}</b>: {n} event{'s' if n > 1 else ''}</li>" for (y, m_), n in sorted(months.items())[:6])
+    th = 'style="text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid currentColor"'
+    body = f"""<main id="main">
+<div class="wrap">
+<nav aria-label="Breadcrumb" class="crumb"><a href="/regions/">Vineyards</a> <i>/</i> <span aria-current="page">English vineyards in numbers</span></nav>
+<div class="hubhead"><h1>English vineyards in numbers</h1>
+<p class="lede">How many vineyards can you actually visit in England and Wales, and where are they? These figures come from the {tot['n']} vineyards and wineries in our guide that welcome visitors, {tot['ver']} of them checked directly with the estate. Updated automatically; last updated {TODAY:%-d %B %Y}.</p></div>
+<section class="prose">
+<h2>The headline figures</h2>
+<ul>
+<li><b>{tot['n']}</b> vineyards and wineries open to visitors, across <b>{len(rows)}</b> counties.</li>
+<li><b>{tot['ver']}</b> ({round(100 * tot['ver'] / tot['n'])}%) have confirmed their details directly with Thatch &amp; Trail.</li>
+<li><b>Sussex has the most</b>: {sus} vineyards you can visit, then Kent ({rows.get('Kent', {}).get('n', 0)}) and Hampshire ({rows.get('Hampshire', {}).get('n', 0)}).</li>
+<li>At least <b>{tot['food']}</b> serve food, from a café to a full restaurant, and at least <b>{tot['stay']}</b> have somewhere to stay on the estate.</li>
+<li>At least <b>{tot['dog']}</b> have told us, or say on their own website, that dogs are welcome.</li>
+<li><b>{tot['train']}</b> vineyards in Sussex and Kent can be reached from a railway station, on foot or by a short taxi ride.</li>
+</ul>
+<h2>Vineyards you can visit, by county</h2>
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums">
+<thead><tr><th {th}>County</th><th {th}>Open to visit</th><th {th}>Estate-verified</th><th {th}>Food</th><th {th}>Stay</th><th {th}>Dog-friendly</th></tr></thead>
+<tbody>{trs}</tbody></table></div>
+<p>Download the table: <a href="/downloads/english-vineyards-by-county.csv">english-vineyards-by-county.csv</a> (free to use with a credit link).</p>
+<h2>The best stations for a vineyard day out</h2>
+<p>Counting the nearest station to each vineyard in Sussex and Kent (see <a href="/guide/vineyards-by-train">vineyards by train</a>):</p>
+<ul>{stl}</ul>
+<h2>Vineyard events coming up</h2>
+<p>Dated events currently listed in our <a href="/guide/whats-on">What's on</a> calendar:</p>
+<ul>{mon}</ul>
+<h2>How we count</h2>
+<p>A vineyard is counted if it welcomes the public in some way, whether a cellar door, tours, tastings, a restaurant or open days, and is listed on Thatch &amp; Trail. It is not a count of every vineyard planted in Britain: many small vineyards sell their grapes and never open to visitors. "Estate-verified" means the estate has confirmed its details by email. "Dog-friendly" counts only vineyards that say dogs are welcome somewhere on the estate; rules often differ between the vines, the shop and the restaurant, so check each page. "Food" and "Stay" are what each estate offers on site, as recorded in our listings; outside Sussex these records are less complete, so treat every column except the first two as a minimum.</p>
+<h2>Using these figures</h2>
+<p>You're welcome to quote these numbers or republish the CSV in articles, reports and council or tourism pages. Please credit <b>Thatch &amp; Trail</b> with a link to <a href="{url}">thatchandtrail.com/guide/english-vineyards-in-numbers</a>. For a breakdown we don't show here, email <a href="mailto:thatchandtrail@gmail.com">thatchandtrail@gmail.com</a>.</p>
+<h2>Common questions</h2>
+{''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in faq)}
+<p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>
+</section>
+</div>
+"""
+    wr("guide/english-vineyards-in-numbers.html", head + body + foot)
+    print(f"numbers page: {tot['n']} vineyards, {len(rows)} counties, {sum(stn.values())} by train")
+    return "guide/english-vineyards-in-numbers"
+
+
 def main():
     vs = vineyards()
     done = []
@@ -1048,6 +1162,7 @@ def main():
     done += station_pages()
     done += dogc
     done.append(about_page(vs))
+    done.append(numbers_page(vs))
     if done:
         sitemap(done + ["", "guide/christmas-at-the-vineyard"])
     stamp_pages()
@@ -1055,7 +1170,7 @@ def main():
     page_hygiene()
     home_guides()
     gone_redirects()
-    refresh_llms([(p, p.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for p in dogc])
+    refresh_llms([("guide/english-vineyards-in-numbers", "English vineyards in numbers: counts by county, free CSV"), ("guide/vineyard-wedding-venues", "Vineyard wedding venues in the UK")] + [(p, p.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for p in dogc])
 
 
 if __name__ == "__main__":

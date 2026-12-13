@@ -1,0 +1,34 @@
+county,vineyards_open_to_visit,estate_verified,with_restaurant_or_cafe,with_places_to_stay,dog_friendly_confirmed,reachable_by_train_sussex_kent
+"East Sussex",28,22,12,10,13,20
+"Kent",23,14,12,2,14,10
+"West Sussex",20,12,10,5,7,17
+"Hampshire",10,10,4,1,5,0
+"Devon",7,7,4,0,4,0
+"Yorkshire",6,6,2,1,2,0
+"Norfolk",5,5,0,0,1,0
+"Surrey",5,5,2,1,2,0
+"Cornwall",4,4,2,1,1,0
+"Dorset",4,4,3,1,0,0
+"Essex",4,4,1,2,1,0
+"Gloucestershire",4,4,0,0,2,0
+"Berkshire",3,3,1,1,1,0
+"Somerset",3,3,0,0,1,0
+"Suffolk",3,3,3,1,0,0
+"Wiltshire",3,3,1,1,0,0
+"Buckinghamshire",2,2,0,0,2,0
+"Herefordshire",2,2,0,1,1,0
+"Monmouthshire",2,2,0,0,0,0
+"Oxfordshire",2,2,1,1,0,0
+"Shropshire",2,2,0,0,0,0
+"Worcestershire",2,2,0,1,1,0
+"Bedfordshire",1,1,0,0,1,0
+"Cambridgeshire",1,1,0,0,0,0
+"Ceredigion",1,1,0,1,1,0
+"Guernsey",1,1,0,0,1,0
+"Hertfordshire",1,1,1,0,0,0
+"Leicestershire",1,1,1,1,0,0
+"Nottinghamshire",1,1,1,1,0,0
+"Pembrokeshire",1,1,0,0,1,0
+"Staffordshire",1,1,1,0,1,0
+"Vale of Glamorgan",1,1,0,1,0,0
+"Wales",1,1,0,1,0,0
