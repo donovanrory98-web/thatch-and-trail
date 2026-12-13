@@ -27,6 +27,9 @@ def wr(p, s):
     open(os.path.join(SITE, p), "w", encoding="utf-8").write(s)
 
 
+GONE = {}  # generated page path -> where to send visitors if the page is removed later
+
+
 def text(fragment):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
 
@@ -567,14 +570,17 @@ def station_pages():
     for m in re.finditer(r'<div class="stn">\s*<h2><span class="mono">([^<]+)</span>.*?</h2>\s*<div class="grid">(.*?)</div>\s*</div>', h, re.S):
         station = text(m.group(1))
         cards = re.findall(r'<a class="card"[^>]*href="/v/([a-z0-9-]+)">.*?<div class="cname">(.*?)</div>\s*<div class="ctown">(.*?)</div>.*?<div class="crail">(.*?)</div>\s*<p class="chook">(.*?)</p>', m.group(2), re.S)
-        if len(cards) < 2:
-            continue
         slug = "vineyards-near-" + re.sub(r"[^a-z0-9]+", "-", station.lower()).strip("-") + "-station"
+        if len(cards) < 5:  # fewer than 5 is too thin for its own page; the by-train guide covers it
+            if os.path.exists(os.path.join(SITE, "guide", slug + ".html")):
+                GONE[f"guide/{slug}"] = "/guide/vineyards-by-train"
+                os.remove(os.path.join(SITE, "guide", slug + ".html"))
+            continue
         url = f"{BASE}/guide/{slug}"
         names = [text(c[1]) for c in cards]
         ans = (f"{len(cards)} vineyards can be reached from {station} station: " + ", ".join(names[:6])
                + (", and more." if len(names) > 6 else ".") + " Each row below gives the transfer from the platform.")
-        title = f"Vineyards Near {station} Station: {len(cards)} by Train"
+        title = f"{station} Station to the Vineyards: {len(cards)} by Taxi or Foot"
         desc = f"{len(cards)} vineyards you can visit from {station} station, with the taxi or walk from the platform and what each estate offers."[:158]
         ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url, "description": desc,
                "dateModified": TODAY.isoformat(), "publisher": {"@id": f"{BASE}/#org"},
@@ -587,7 +593,7 @@ def station_pages():
         body = ['<main id="main">\n<div class="wrap">',
                 '<nav aria-label="Breadcrumb" class="crumb"><a href="/regions/">Vineyards</a> <i>/</i> <a href="/guide/vineyards-by-train">Vineyards by train</a> '
                 f'<i>/</i> <span aria-current="page">{html.escape(station)}</span></nav>',
-                f'<div class="hubhead">\n<h1>Vineyards near {html.escape(station)} station</h1>',
+                f'<div class="hubhead">\n<h1>From {html.escape(station)} station to the vineyards</h1>',
                 f'<p class="lede">{html.escape(ans)} Updated {TODAY:%-d %B %Y}.</p>\n</div>',
                 '<section class="prose"><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%">'
                 '<thead><tr><th style="text-align:left">Vineyard</th><th style="text-align:left">Town</th><th style="text-align:left">From the station</th><th style="text-align:left">What to know</th></tr></thead>'
@@ -596,6 +602,7 @@ def station_pages():
                 '<p><a href="/guide/vineyards-by-train">← All vineyards by train</a> · <a href="/guide/vineyard-events-this-weekend">What’s on this weekend</a></p>',
                 '</section>\n</div>\n']
         wr(f"guide/{slug}.html", head + "\n".join(body) + foot)
+        GONE[f"guide/{slug}"] = "/guide/vineyards-by-train"
         made.append(f"guide/{slug}")
     print("station pages:", len(made))
     return made
@@ -628,19 +635,21 @@ def season_and_county_pages(items, meta):
                        f'<td><a href="/{i["kind"]}/{i["slug"]}">{html.escape(i["name"])}</a></td><td>{html.escape(i["town"])}</td></tr>' for i in evs)
         body = ['<main id="main">\n<div class="wrap">',
                 f'<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">{html.escape(h1)}</span></nav>',
-                f'<div class="hubhead">\n<h1>{html.escape(h1)}</h1>\n<p class="lede">{html.escape(intro)} Updated {TODAY:%-d %B %Y}.</p>\n</div>',
+                f'<div class="hubhead">\n<h1>{html.escape(h1, quote=False)}</h1>\n<p class="lede">{html.escape(intro, quote=False)} Updated {TODAY:%-d %B %Y}.</p>\n</div>',
                 '<section class="prose"><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr>'
                 '<th style="text-align:left">When</th><th style="text-align:left">Event</th><th style="text-align:left">Where</th><th style="text-align:left">Town</th></tr></thead>'
                 f'<tbody>{rows}</tbody></table></div>',
                 '<p>Most events need booking, and popular dates sell out, so book through the estate’s own link on each event page.</p>',
                 '<p><a href="/guide/whats-on">← Everything on at vineyards</a></p></section>\n</div>\n']
         wr(f"guide/{slug}.html", head + "\n".join(body) + foot)
+        GONE[f"guide/{slug}"] = "/guide/whats-on"
         made.append(f"guide/{slug}")
     for slug, h1, rx in SEASONS:
         evs = [i for i in dated if re.search(rx, (i["text"] + " " + short_title(i)).lower())]
         if len(evs) >= 3:
             page(slug, h1, evs, f"{len(evs)} {h1.split(' at ')[0]} events at vineyards and farms in England and Wales, soonest first.")
         elif os.path.exists(os.path.join(SITE, "guide", slug + ".html")):
+            GONE[f"guide/{slug}"] = "/guide/whats-on"
             os.remove(os.path.join(SITE, "guide", slug + ".html"))
     counties = {}
     for i in dated:
@@ -649,9 +658,10 @@ def season_and_county_pages(items, meta):
             counties.setdefault(r, []).append(i)
     for county, evs in counties.items():
         slug = "whats-on-at-vineyards-" + re.sub(r"[^a-z0-9]+", "-", county.lower()).strip("-")
-        if len(evs) >= 3:
+        if len(evs) >= 5:
             page(slug, f"What's on at vineyards in {county}", evs, f"{len(evs)} upcoming tastings, tours, markets and dinners at vineyards in {county}, soonest first.")
         elif os.path.exists(os.path.join(SITE, "guide", slug + ".html")):
+            GONE[f"guide/{slug}"] = "/guide/whats-on"
             os.remove(os.path.join(SITE, "guide", slug + ".html"))
     if made:
         h = rd("guide/whats-on.html")
@@ -701,7 +711,7 @@ def home_guides():
         ("By train", [("guide/vineyards-by-train", "Vineyards by train")]
          + [(f"guide/{x}", "Vineyards near " + x[len("vineyards-near-"):-len("-station")].replace("-", " ").title() + " station") for x in g if x.startswith("vineyards-near-") and x.endswith("-station")]),
         ("Plan a visit", [("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyards-with-restaurants", "Vineyards with restaurants"),
-                          ("guide/vineyards-with-accommodation", "Vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"),
+                          ("guide/vineyards-with-accommodation", "Vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"), ("trail/rother-wine-triangle", "Rother Wine Triangle"),
                           ("trail/haywards-heath-ditchling", "Vineyards near Haywards Heath"), ("farms/", "Farm shops and pick-your-own")]),
     ]
     rows = "".join(f'<p style="margin:6px 0"><b>{t}:</b> ' + " · ".join(f'<a href="/{u}">{html.escape(a)}</a>' for u, a in links) + "</p>" for t, links in groups if links)
@@ -849,6 +859,9 @@ def event_pages(items, meta):
     os.makedirs(os.path.join(SITE, "events"), exist_ok=True)
     for f in os.listdir(os.path.join(SITE, "events")):
         if f.endswith(".html"):
+            old = open(os.path.join(SITE, "events", f), encoding="utf-8").read()
+            m = re.search(r'<li><b>Where:</b> <a href="(/[a-z]+/[a-z0-9-]+)"', old)
+            GONE[f"events/{f[:-5]}"] = m.group(1) if m else "/guide/whats-on"
             os.remove(os.path.join(SITE, "events", f))
     made = []
     for i in items:
@@ -872,8 +885,15 @@ def event_pages(items, meta):
         end = i["until"] if i["until"] >= st else st
         when_txt = f"{st:%A %-d %B %Y}" + (f" to {end:%A %-d %B %Y}" if end != st else "")
         title = f"{full} ({st:%-d %b %Y})"
-        if len(title) > 65:
-            title = f"{name[:40].rsplit(' ', 1)[0]}…, {st:%-d %b %Y}"
+        if len(title) > 60:
+            title = f"{name} ({st:%-d %b %Y})"
+        if len(title) > 60:
+            title = f"{name[:44].rsplit(' ', 1)[0]} ({st:%-d %b %Y})"
+        if len(title) < 30:
+            title = f"{name} at {i['name']} ({st:%-d %b %Y})"
+            if len(title) > 60:
+                title = f"{name}, {i['name'][:60 - len(name) - 16].rsplit(' ', 1)[0]} ({st:%-d %b})"
+        GONE[f"events/{es}"] = f"/{i['kind']}/{i['slug']}"
         desc = f"{name} at {i['name']}{', ' + i['town'] if i['town'] else ''} on {when_txt}. Details, booking and how to get there."[:158]
         ld = [{"@context": "https://schema.org", "@type": "Event", "name": full,
                "startDate": st.isoformat(), "endDate": end.isoformat(),
@@ -895,7 +915,7 @@ def event_pages(items, meta):
         body = ['<main id="main">\n<div class="wrap">',
                 f'<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">{html.escape(name)}</span></nav>',
                 f'<div class="hubhead">\n<p class="eyebrow">Event · {html.escape(when_txt)}</p>',
-                f'<h1>{html.escape(full)}</h1>',
+                f'<h1>{html.escape(full)}<span style="display:block;font-size:.55em;font-weight:400;margin-top:.3em">{st:%A %-d %B %Y}</span></h1>',
                 f'<p class="lede">{html.escape(i["text"])}</p>\n</div>',
                 '<section class="prose">',
                 f'<h2>When and where</h2><ul><li><b>When:</b> {html.escape(when_txt)}</li>'
@@ -938,6 +958,78 @@ def home_strip(top):
     return True
 
 
+def gone_redirects():
+    """Generated pages come and go (past events, thin county pages). Remember every one ever made, and
+    301 any that no longer exist to the most useful live page, so Google and old links never hit a 404."""
+    store = os.path.join(HERE, "..", "data", "generated_pages.json")
+    try:
+        known = json.load(open(store, encoding="utf-8"))
+    except Exception:
+        known = {}
+    known.update(GONE)
+    json.dump(dict(sorted(known.items())), open(store, "w", encoding="utf-8"), indent=0)
+    lines = [f"/{p}  {t}  301" for p, t in sorted(known.items()) if not os.path.exists(os.path.join(SITE, p + ".html"))]
+    r = rd("_redirects")
+    r = re.sub(r"\n?# gone:start.*?# gone:end\n?", "\n", r, flags=re.S).rstrip("\n") + "\n"
+    r += "# gone:start (written by build_guides.py)\n" + "".join(l + "\n" for l in lines) + "# gone:end\n"
+    wr("_redirects", r)
+    print("gone redirects:", len(lines))
+
+
+def page_hygiene():
+    """Small fixes the SEO toolkit flagged: a page marked noindex keeps only its noindex tag, and the first
+    image inside <main> loads straight away (lazy-loading it delays the main picture Google times)."""
+    n = 0
+    for root_, _, files in os.walk(SITE):
+        for f in files:
+            if not f.endswith(".html"):
+                continue
+            rel = os.path.relpath(os.path.join(root_, f), SITE)
+            h = rd(rel); o = h
+            if re.search(r'<meta[^>]*name="robots"[^>]*content="noindex|<meta[^>]*content="noindex[^"]*"[^>]*name="robots"', h):
+                h = re.sub(r'<meta content="index,follow[^"]*" name="robots"/>\n?', "", h)
+            m = re.search(r"<main.*?</main>", h, re.S)
+            if m:
+                im = re.search(r'<img [^>]*loading="lazy"[^>]*>', m.group(0))
+                first = re.search(r"<img [^>]*>", m.group(0))
+                if im and first and im.group(0) == first.group(0):
+                    new = im.group(0).replace(' loading="lazy"', ' fetchpriority="high"')
+                    h = h.replace(im.group(0), new, 1)
+            if h != o:
+                wr(rel, h); n += 1
+    print("page hygiene fixes:", n)
+
+
+def fix_descriptions():
+    """Estate pages written by the agents sometimes cut a description mid-list (",." at the end). Mend it to a whole sentence."""
+    n = 0
+    for d in ("v", "farms"):
+        dp = os.path.join(SITE, d)
+        if not os.path.isdir(dp):
+            continue
+        for f in os.listdir(dp):
+            if not f.endswith(".html"):
+                continue
+            h = rd(f"{d}/{f}")
+            m = re.search(r'<meta content="([^"]*?),\." name="description"', h)
+            if not m:
+                continue
+            old = m.group(1) + ",."
+            body = m.group(1)
+            if ", " in body:
+                head, last = body.rsplit(", ", 1)
+                if " and " not in head.split(", ")[-1] and ", " in head:
+                    a, b = head.rsplit(", ", 1)
+                    new = f"{a}, {b} and {last}."
+                else:
+                    new = f"{head} and {last}."
+            else:
+                new = body + "."
+            h = h.replace(f'content="{old}"', f'content="{new}"')
+            wr(f"{d}/{f}", h); n += 1
+    print("descriptions mended:", n)
+
+
 def main():
     vs = vineyards()
     done = []
@@ -959,7 +1051,10 @@ def main():
     if done:
         sitemap(done + ["", "guide/christmas-at-the-vineyard"])
     stamp_pages()
+    fix_descriptions()
+    page_hygiene()
     home_guides()
+    gone_redirects()
     refresh_llms([(p, p.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for p in dogc])
 
 

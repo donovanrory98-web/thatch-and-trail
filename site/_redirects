@@ -325,3 +325,27 @@
 /farms/roves-farm.html  /farms/roves-farm  301!
 /guide/whats-on-at-vineyards-cambridgeshire.html  /guide/whats-on-at-vineyards-cambridgeshire  301!
 /guide/whats-on-at-vineyards-yorkshire.html  /guide/whats-on-at-vineyards-yorkshire  301!
+# gone:start (written by build_guides.py)
+/events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
+/events/christmas-in-winery-abingworth-2026-12-12  /v/abingworth-vineyard  301
+/events/collective-christmas-party-balfour-winery-2026-12-10  /v/balfour-winery  301
+/events/festive-fizz-bailey-hills-2026-12-12  /v/bailey-hills  301
+/events/indepth-tasting-brecks-2026-12-12  /v/brecks-vineyard  301
+/events/sip-shop-hambledon-2026-12-12  /v/hambledon-vineyard  301
+/events/sip-sketch-with-tom-middleton-artelium-2026-12-10  /v/artelium-wine-estate  301
+/events/style-your-festive-feast-simpsons-2026-12-10  /v/simpsons-wine-estate  301
+/events/tasting-menu-weekend-artelium-2026-12-11  /v/artelium-wine-estate  301
+/guide/vineyards-near-ashford-international-station  /guide/vineyards-by-train  301
+/guide/vineyards-near-eridge-station  /guide/vineyards-by-train  301
+/guide/vineyards-near-hassocks-station  /guide/vineyards-by-train  301
+/guide/vineyards-near-haywards-heath-station  /guide/vineyards-by-train  301
+/guide/vineyards-near-robertsbridge-station  /guide/vineyards-by-train  301
+/guide/vineyards-near-rye-station  /guide/vineyards-by-train  301
+/guide/vineyards-near-uckfield-station  /guide/vineyards-by-train  301
+/guide/whats-on-at-vineyards-cambridgeshire  /guide/whats-on  301
+/guide/whats-on-at-vineyards-east-sussex  /guide/whats-on  301
+/guide/whats-on-at-vineyards-hampshire  /guide/whats-on  301
+/guide/whats-on-at-vineyards-suffolk  /guide/whats-on  301
+/guide/whats-on-at-vineyards-surrey  /guide/whats-on  301
+/guide/whats-on-at-vineyards-yorkshire  /guide/whats-on  301
+# gone:end

@@ -29,12 +29,13 @@
  "guide/vineyards-with-accommodation.html": {
   "description": "Shepherd's huts, Jacobean farmhouses, vineyard lodges and a converted hop barn: the 14 Sussex vineyards where you can stay the night on the estate.",
   "title": "Sussex Vineyard Stays: 14 Vineyards with Accommodation",
-  "why": "'sussex vineyard stays' 32 impr pos 14.3, 'vineyard stays sussex' 21 impr: lead with the searched phrase"
+  "why": "~210 impr at 18-31",
+  "h1": "Sussex vineyard stays: vineyards with accommodation"
  },
  "guide/vineyards-with-restaurants.html": {
   "description": "The 16 Sussex vineyards that serve food on site, 6 in East Sussex and 10 in West: Michelin-recommended dining rooms, tapas among the vines and cafés.",
-  "title": "Sussex Vineyards with Restaurants: 16 in East & West",
-  "why": "'best sussex vineyards with restaurants' pos 11, 'east sussex vineyards with restaurants' 7.5, 'east sussex vineyards' 13 impr at 94 (Otis 29 Nov)"
+  "title": "Sussex Vineyards with Restaurants: 16 in East & West Sussex",
+  "why": "~250 impr at 10-29"
  },
  "trail/chichester-petworth.html": {
   "description": "West Sussex at its most polished: luxury lodges, tasting terraces and boutique sparkling specialists between the Downs and the coast.",
@@ -65,9 +66,10 @@
   "why": "'devon vineyards' 590/mo (difficulty 0), 'cornwall vineyards' 390/mo; fixes 'The South West vineyards' wording"
  },
  "east/index.html": {
-  "title": "Essex, Suffolk & Norfolk Vineyards: {n} to Visit",
+  "title": "Essex Vineyards to Visit, plus Suffolk & Norfolk: {n} Estates",
   "description": "15 East of England vineyards open to visitors in Essex, Suffolk, Norfolk, Herts, Cambs and Beds: opening days, tours, food, dogs and the nearest station.",
-  "why": "'vineyard essex', 'vineyards in essex', 'vineyard tour essex' and Suffolk queries (~28 impressions/wk) at positions 42-90; title only said East of England (Otis 29 Nov)"
+  "why": "'vineyards in essex' ~116 impr at 78-89",
+  "h1": "Essex, Suffolk & Norfolk vineyards you can visit"
  },
  "v/brabourne-vineyard.html": {
   "title": "Brabourne Vineyard, Kent: Visiting, Private Tours & Stays",
@@ -92,8 +94,9 @@
   "why": "'chapel down winery' and 'chapel down wine tasting' pos 28-29"
  },
  "v/court-garden-vineyard.html": {
-  "title": "Court Garden Vineyard, Ditchling: Tours & Wine Tasting",
-  "why": "'court garden sparkling wine' pos 17.7; tour questions pos 5-7"
+  "title": "Court Garden Vineyard, Ditchling: Tours, Tastings & Picnics",
+  "why": "312 impr at pos 8.8, 0 clicks; question queries about tours, cheese tour, picnics",
+  "description": "Wine & cheese and sparkling tours April to October, a winter winery experience to March, and Saturday picnic lunches in summer. Checked with the estate."
  },
  "trail/haywards-heath-ditchling.html": {
   "title": "Vineyards Near Haywards Heath & Ditchling: 7 to Visit",
@@ -125,5 +128,76 @@
   "title": "Vineyard Christmas Markets & Tastings 2026",
   "description": "Vineyard Christmas markets, festive tastings and cellar-door hours over Christmas 2026, with every date confirmed by the estate itself.",
   "why": "9 Dec: queries 'vineyard christmas market', 'kinsbrook vineyard christmas market' at positions 9-16 with 0 clicks; title now leads with the words people search"
+ },
+ "v/brecks-vineyard.html": {
+  "title": "Brecks Vineyard, Norfolk: Cellar Door Hours & Tastings",
+  "description": "Brecks Vineyard's cellar door opens Monday and Friday, 10am to 2pm, plus Slow Sundays and last-Friday evenings in the barn. Checked with the estate.",
+  "why": "292 impr at pos 8.2, 0 clicks (Sep-Dec 2026); lead with verified hours like Nyetimber"
+ },
+ "v/knotfield-vines.html": {
+  "title": "Knotfield Vines, Leeds: Vineyard Tours & Tastings",
+  "description": "Guided tours at Rawdon near Leeds (2027 dates out in January), dogs welcome, over-18s only, plus the Cabin bar and bottle shop. Checked with the estate.",
+  "why": "'knotfield vineyard tour' 87 impr at pos 10"
+ },
+ "v/newick-wine-estate.html": {
+  "title": "Newick Wine Estate, East Sussex: Tours & Tastings",
+  "description": "Tours May to September on Fridays and Saturdays at 11:30am, cheese and charcuterie plates, and dogs on leads welcome. Checked with the estate.",
+  "why": "94 impr at pos 8.4, 0 clicks; description was cut off"
+ },
+ "v/rowfant-vineyard.html": {
+  "title": "Rowfant Vineyard, West Sussex: Summer Tours & Tastings",
+  "description": "Pre-booked tours with a three-wine tasting on summer weekends, May or June to harvest, and two rescue donkeys to meet. No dogs. Checked with the estate.",
+  "why": "pos 5-14, 0 clicks"
+ },
+ "v/bailey-hills.html": {
+  "title": "Bailey Hills Vineyard, Bishop's Stortford: Tours & Tastings",
+  "description": "Tours and sparkling tastings all year, Fridays and Saturdays at 12:30pm and 3pm, open Fridays until 9pm. A 6-minute taxi from Bishop's Stortford station.",
+  "why": "90 impr at pos 12.7"
+ },
+ "v/pattingham-vineyard.html": {
+  "title": "Pattingham Vineyard, Wolverhampton: Tours & Café",
+  "description": "The SIP coffee shop opens Wednesday to Saturday, 10am to 4pm, and tours with charcuterie and four still wines run May to October. Dogs on leads welcome.",
+  "why": "96 impr at pos 10.8; description was cut off"
+ },
+ "v/new-hall-wine-estate.html": {
+  "title": "New Hall Wine Estate, Purleigh, Essex: Tours & Tastings",
+  "description": "Cellar Door Saturdays from Easter to mid-September, plus Friday Tour & Tastings and open days. Shepherd huts next door. Checked with the estate.",
+  "why": "pos 5-14, 0 clicks; description was cut off"
+ },
+ "v/highdown-vineyard.html": {
+  "title": "Highdown Vineyard, Worthing: Visits & Group Tastings",
+  "why": "'highdown vineyard' 26 impr at pos 12; add town"
+ },
+ "v/the-mount-vineyard.html": {
+  "title": "The Mount Vineyard, Sevenoaks: Tastings & Restaurant",
+  "description": "Tastings Friday to Sunday at 12.30pm and 2.30pm all year, the Courtyard Bar and Restaurant, and a 10-minute walk from Shoreham station near Sevenoaks.",
+  "why": "'vineyard/winery in sevenoaks' 82 impr at pos 27-29"
+ },
+ "trail/horsham-arun-valley.html": {
+  "title": "Horsham Vineyards: {n} to Visit Near Horsham & the Arun Valley",
+  "h1": "Vineyards near Horsham & the Arun Valley",
+  "why": "~390 impr for horsham vineyard(s)/wine tasting horsham at 5.6-19; own the head term"
+ },
+ "near/horsham.html": {
+  "title": "Every Vineyard Within 20 Miles of Horsham: {n} to Visit",
+  "h1": "Every vineyard within 20 miles of Horsham",
+  "why": "stop competing with the Horsham trail page for 'horsham vineyard'"
+ },
+ "west/index.html": {
+  "title": "Cotswolds Vineyards & Wine Tasting: Vineyards to Visit",
+  "h1": "Cotswolds & West vineyards you can visit",
+  "why": "'wine tasting cotswolds' 68 impr at 41-76; drop brand suffix"
+ },
+ "north/index.html": {
+  "title": "Yorkshire Vineyards & Wine Trail: Vineyards to Visit",
+  "why": "'yorkshire wine trail' 39 impr at 46-71"
+ },
+ "midlands/index.html": {
+  "title": "Midlands Vineyards to Visit: Tours & Wine Tasting",
+  "why": "weak generic title with brand suffix"
+ },
+ "wales/index.html": {
+  "title": "Welsh Vineyards to Visit: Tours & Wine Tasting in Wales",
+  "why": "weak generic title with brand suffix"
  }
 }
