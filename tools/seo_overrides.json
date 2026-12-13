@@ -1,10 +1,10 @@
 {
  "_note": "Titles, descriptions and H1s chosen from Search Console queries (25 Nov) and OpenSEO UK search volumes (26 Nov). tools/apply_seo.py applies them after every build.",
  "guide/vineyard-wedding-venues.html": {
-  "title": "Vineyard Wedding Venues in Sussex: 12 Wine Estates",
-  "description": "The 12 Sussex vineyards that host weddings and private events: tithe barns, garden bars, Grade I gardens and tasting rooms with a view.",
-  "h1": "Vineyard wedding venues in Sussex",
-  "why": "~400 impressions for 'vineyard wedding venues', 'winery wedding venues', 'wedding vineyard' at positions 30-65"
+  "title": "Vineyard Wedding Venues in the UK: 21 English Wine Estates",
+  "description": "21 English vineyards that host weddings, from Sussex and Kent to Cornwall and Yorkshire: spaces, guest numbers and stays, from each estate's own website.",
+  "h1": "Vineyard wedding venues in the UK",
+  "why": "~2,000 impr for UK-wide 'vineyard wedding venues' queries at 39-68 while the page was Sussex-only (Dec 2026 rebuild)"
  },
  "guide/vineyards-open-to-visit.html": {
   "title": "Sussex Vineyard Tours & Tastings: 33 Open to Visit",
