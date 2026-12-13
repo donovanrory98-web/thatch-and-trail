@@ -378,7 +378,7 @@ def embed_feed(items, meta):
             '<p>Change <code>data-region</code> to the counties near you, separated by commas, or remove it to show everywhere. '
             '<code>data-count</code> is how many events to show.</p>',
             f'<p>Counties with events right now: {html.escape(", ".join(regions))}.</p>',
-            '<p>Stuck, or want it set up for you? Email <a href="mailto:thatchandtrail@gmail.com">thatchandtrail@gmail.com</a> and I’ll send you the exact code for your site.</p>',
+            '<p>Stuck, or want it set up for you? Email <a href="mailto:rory@thatchandtrail.com">rory@thatchandtrail.com</a> and I’ll send you the exact code for your site.</p>',
             '</section>\n</div>\n']
     wr("guide/whats-on-box.html", head + "\n".join(body) + foot)
     print("embed feed:", len(feed["events"]), "events")
@@ -523,7 +523,7 @@ def about_page(vs):
 <p class="lede">Thatch &amp; Trail is an independent guide to visiting vineyards, farm shops and pick-your-own farms in England, Wales and the Channel Islands. It covers {len(vs)} vineyards and wineries open to visitors across {regions} counties, {verified} of them checked directly with the estate, plus {farms} farm shops and pick-your-own farms and {events} upcoming events. Updated {TODAY:%-d %B %Y}.</p></div>
 <section class="prose">
 <h2>Who runs it</h2>
-<p>Thatch &amp; Trail is edited by Rory, who started it in 2026 because finding out which vineyards you can actually visit, and when, meant checking dozens of separate websites. You can reach him at <a href="mailto:thatchandtrail@gmail.com">thatchandtrail@gmail.com</a>.</p>
+<p>Thatch &amp; Trail is edited by Rory, who started it in 2026 because finding out which vineyards you can actually visit, and when, meant checking dozens of separate websites. You can reach him at <a href="mailto:rory@thatchandtrail.com">rory@thatchandtrail.com</a>.</p>
 <h2>How each listing is checked</h2>
 <p>Every listing starts from the estate's or farm's own website. We then email the estate and ask them to confirm or correct their opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car. When they reply, the page is marked <a href="/verified">Estate-verified</a> with the month it was checked. Anything they haven't confirmed is labelled "From their website". We never guess opening hours or dog policies.</p>
 <h2>How often it's updated</h2>
@@ -1132,7 +1132,7 @@ def numbers_page(vs):
 <h2>How we count</h2>
 <p>A vineyard is counted if it welcomes the public in some way, whether a cellar door, tours, tastings, a restaurant or open days, and is listed on Thatch &amp; Trail. It is not a count of every vineyard planted in Britain: many small vineyards sell their grapes and never open to visitors. "Estate-verified" means the estate has confirmed its details by email. "Dog-friendly" counts only vineyards that say dogs are welcome somewhere on the estate; rules often differ between the vines, the shop and the restaurant, so check each page. "Food" and "Stay" are what each estate offers on site, as recorded in our listings; outside Sussex these records are less complete, so treat every column except the first two as a minimum.</p>
 <h2>Using these figures</h2>
-<p>You're welcome to quote these numbers or republish the CSV in articles, reports and council or tourism pages. Please credit <b>Thatch &amp; Trail</b> with a link to <a href="{url}">thatchandtrail.com/guide/english-vineyards-in-numbers</a>. For a breakdown we don't show here, email <a href="mailto:thatchandtrail@gmail.com">thatchandtrail@gmail.com</a>.</p>
+<p>You're welcome to quote these numbers or republish the CSV in articles, reports and council or tourism pages. Please credit <b>Thatch &amp; Trail</b> with a link to <a href="{url}">thatchandtrail.com/guide/english-vineyards-in-numbers</a>. For a breakdown we don't show here, email <a href="mailto:rory@thatchandtrail.com">rory@thatchandtrail.com</a>.</p>
 <h2>Common questions</h2>
 {''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q, a in faq)}
 <p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>
