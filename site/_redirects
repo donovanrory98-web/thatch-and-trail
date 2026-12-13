@@ -325,6 +325,7 @@
 /farms/roves-farm.html  /farms/roves-farm  301!
 /guide/whats-on-at-vineyards-cambridgeshire.html  /guide/whats-on-at-vineyards-cambridgeshire  301!
 /guide/whats-on-at-vineyards-yorkshire.html  /guide/whats-on-at-vineyards-yorkshire  301!
+/guide/english-vineyards-in-numbers.html  /guide/english-vineyards-in-numbers  301!
 # gone:start (written by build_guides.py)
 /events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
 /events/christmas-in-winery-abingworth-2026-12-12  /v/abingworth-vineyard  301
@@ -349,4 +350,3 @@
 /guide/whats-on-at-vineyards-surrey  /guide/whats-on  301
 /guide/whats-on-at-vineyards-yorkshire  /guide/whats-on  301
 # gone:end
-/guide/english-vineyards-in-numbers.html  /guide/english-vineyards-in-numbers  301!

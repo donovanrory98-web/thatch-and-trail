@@ -8,8 +8,8 @@
 - [What's on at vineyards](https://thatchandtrail.com/guide/whats-on): every upcoming tasting, tour, market and dinner, soonest first, rebuilt daily
 - [Vineyard events this weekend](https://thatchandtrail.com/guide/vineyard-events-this-weekend): Friday to Sunday, rebuilt every publish
 - [Dog-friendly vineyards](https://thatchandtrail.com/guide/dog-friendly-vineyards): each estate's own words on dogs
-- [Dog-friendly vineyards in English vineyards in numbers: counts by county, free CSV](https://thatchandtrail.com/guide/english-vineyards-in-numbers)
-- [Dog-friendly vineyards in Vineyard wedding venues in the UK](https://thatchandtrail.com/guide/vineyard-wedding-venues)
+- [English vineyards in numbers: counts by county, free CSV](https://thatchandtrail.com/guide/english-vineyards-in-numbers)
+- [Vineyard wedding venues in the UK](https://thatchandtrail.com/guide/vineyard-wedding-venues)
 - [Dog-friendly vineyards in Devon](https://thatchandtrail.com/guide/dog-friendly-vineyards-devon)
 - [Dog-friendly vineyards in East Sussex](https://thatchandtrail.com/guide/dog-friendly-vineyards-east-sussex)
 - [Dog-friendly vineyards in Hampshire](https://thatchandtrail.com/guide/dog-friendly-vineyards-hampshire)

@@ -550,7 +550,7 @@ def refresh_llms(extra):
             f"- [What's on at vineyards](https://thatchandtrail.com/guide/whats-on): every upcoming tasting, tour, market and dinner, soonest first, rebuilt daily",
             f"- [Vineyard events this weekend](https://thatchandtrail.com/guide/vineyard-events-this-weekend): Friday to Sunday, rebuilt every publish",
             "- [Dog-friendly vineyards](https://thatchandtrail.com/guide/dog-friendly-vineyards): each estate's own words on dogs"]
-    live += [f"- [Dog-friendly vineyards in {c}](https://thatchandtrail.com/{p})" for p, c in extra]
+    live += [f"- [{c if p.startswith('guide/english') or 'wedding' in p else 'Dog-friendly vineyards in ' + c}](https://thatchandtrail.com/{p})" for p, c in extra]
     live += ["- [Vineyards by train](https://thatchandtrail.com/guide/vineyards-by-train)",
              "- [Vineyard tours](https://thatchandtrail.com/guide/vineyard-tours)",
              "- [Farm shops and pick-your-own](https://thatchandtrail.com/farms/)",
