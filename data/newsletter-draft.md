@@ -1,4 +1,4 @@
-Subject: What's on at vineyards this weekend (11–13 Dec)
+Subject: What's on at vineyards this weekend (18–20 Dec)
 
 Hello! Here's what's on at vineyards and farms this weekend, and a few things worth booking now.
 
@@ -9,16 +9,16 @@ Hello! Here's what's on at vineyards and farms this weekend, and a few things wo
 - **Sat 12 and Sat 19 Dec, 12pm to 5pm**: [Festive afternoon tea](https://thatchandtrail.com/events/festive-afternoon-tea-crouch-ridge-2026-12-12), Crouch Ridge Estate (Althorne, near Burnham-on-Crouch)
 - **12 to 18 Dec**: [Santa Express](https://thatchandtrail.com/events/santa-express-denbies-2026-12-12), Denbies Wine Estate (Dorking)
 - **12, 13, 16, 17 and 18 Dec**: [Cellar Wine Tasting and Lunch](https://thatchandtrail.com/events/cellar-wine-tasting-lunch-denbies-2026-12-12), Denbies Wine Estate (Dorking)
-- **Sun 13 Dec**: [Chocolate Making Workshop with Atelier](https://thatchandtrail.com/events/chocolate-making-workshop-with-atelier-balfour-winery-2026-12-13), Balfour Winery (Hush Heath Estate) (Staplehurst)
-- **13 to 17 Dec, evenings**: [Pairing Menu in the Wine Library](https://thatchandtrail.com/events/pairing-menu-in-wine-library-denbies-2026-12-13), Denbies Wine Estate (Dorking)
-
-## Worth booking now
-- **Thu 17 Dec**: [Game Dinner](https://thatchandtrail.com/events/game-dinner-balfour-winery-2026-12-17), Balfour Winery (Hush Heath Estate) (Staplehurst)
-- **Thu 17 Dec, 1.30pm**: [Gin in the Vines](https://thatchandtrail.com/events/gin-in-vines-denbies-2026-12-17), Denbies Wine Estate (Dorking)
 - **Fri 18 Dec**: [Collective Christmas Party](https://thatchandtrail.com/events/collective-christmas-party-balfour-winery-2026-12-18), Balfour Winery (Hush Heath Estate) (Staplehurst)
 - **Fri 18 Dec**: [Indian Street Food in the Tasting Room](https://thatchandtrail.com/events/indian-street-food-in-tasting-black-chalk-2026-12-18), Black Chalk (near Andover)
-- **Fri 18 Dec**: [Festive Fridays](https://thatchandtrail.com/events/festive-fridays-bolney-2026-12-18), Bolney Wine Estate (Bolney / Haywards Heath)
-- **Fri 18 Dec**: [Cellar Table dinner cooked by Mark Hix](https://thatchandtrail.com/events/cellar-table-dinner-cooked-by-sugrue-south-downs-2026-12-18), Sugrue South Downs (Wivelsfield Green)
+
+## Worth booking now
+- **Wed 23 Dec**: [Stitch and Wine Club](https://thatchandtrail.com/events/stitch-wine-club-ark-wines-mount-farm-2026-12-23), ARK Wines at Mount Farm Vineyards (near Sudbury)
+- **Fri 25 Dec**: [Christmas Day lunch](https://thatchandtrail.com/events/christmas-day-lunch-balfour-winery-2026-12-25), Balfour Winery (Hush Heath Estate) (Staplehurst)
+- **Sat 26 Dec**: [Boxing Day Tour, Tasting and Festive Platter](https://thatchandtrail.com/events/boxing-day-tour-tasting-festive-balfour-winery-2026-12-26), Balfour Winery (Hush Heath Estate) (Staplehurst)
+- **Thu 31 Dec to Fri 1 Jan**: [Festive Walking Tour and Tasting](https://thatchandtrail.com/events/festive-walking-tour-tasting-black-chalk-2026-12-31), Black Chalk (near Andover)
+- **Thu 31 Dec**: [New Year’s Eve Celebration at Bolney](https://thatchandtrail.com/events/new-years-eve-celebration-bolney-2026-12-31), Bolney Wine Estate (Bolney / Haywards Heath)
+- **Thu 31 Dec**: [The New Year’s Party at Hambledon Wine Estate, 8pm to 1am](https://thatchandtrail.com/events/new-years-party-wine-estate-hambledon-2026-12-31), Hambledon Vineyard (Hambledon)
 
 Everything on at vineyards: https://thatchandtrail.com/guide/whats-on
 
