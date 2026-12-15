@@ -477,6 +477,105 @@
    "text": "Easter weekend wine and food at Burn Valley, on several dates over the weekend.",
    "src": "website",
    "url": "https://www.burnvalleyvineyard.co.uk/events"
+  },
+  {
+   "slug": "ridgeview-wine-estate",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan",
+   "src": "estate",
+   "url": "https://www.ridgeview.co.uk/visit/events/",
+   "text": "Plant-based cheese and wine tasting: a tasting in collaboration with La Fauxmagerie."
+  },
+  {
+   "slug": "ridgeview-wine-estate",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "when": "Sun 31 Jan",
+   "src": "estate",
+   "url": "https://www.ridgeview.co.uk/visit/events/",
+   "text": "Plant-based cheese and wine tasting: a second tasting in collaboration with La Fauxmagerie."
+  },
+  {
+   "slug": "ridgeview-wine-estate",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "when": "Thu 18 Feb",
+   "src": "estate",
+   "url": "https://www.ridgeview.co.uk/visit/events/",
+   "text": "The Grape British Quiz: a fun quiz evening with food, wine and trivia."
+  },
+  {
+   "slug": "ridgeview-wine-estate",
+   "start": "2027-07-16",
+   "end": "2027-07-16",
+   "when": "Fri 16 Jul",
+   "src": "estate",
+   "url": "https://www.ridgeview.co.uk/visit/events/",
+   "text": "Bottles and Brushstrokes: a paint and sip evening next to the vines."
+  },
+  {
+   "slug": "ridgeview-wine-estate",
+   "start": "2027-08-12",
+   "end": "2027-08-12",
+   "when": "Thu 12 Aug",
+   "src": "estate",
+   "url": "https://www.ridgeview.co.uk/visit/events/",
+   "text": "Fizz and Chips: a wine and crisp pairing."
+  },
+  {
+   "slug": "wroxham-barns",
+   "start": "2026-12-19",
+   "end": "2026-12-22",
+   "when": "19 to 22 Dec",
+   "src": "website",
+   "url": "https://www.wroxhambarns.co.uk/plan-your-visit/whats-on/the-christmas-experience/",
+   "text": "The Christmas Experience: a private visit to Santa in his grotto, plus festive activities, shows and animal encounters across the Adventure Farm."
+  },
+  {
+   "slug": "wroxham-barns",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "when": "19 and 20 Dec, 11am to 1pm",
+   "src": "website",
+   "url": "https://www.wroxhambarns.co.uk/plan-your-visit/whats-on/christmas-crafting-lanterns-cards/",
+   "text": "Christmas crafting, lanterns and cards: festive crafting with Norfolk Children’s Book Centre, making a paper lantern and decorating Christmas cards to take home."
+  },
+  {
+   "slug": "wroxham-barns",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "when": "Thu 31 Dec, 4pm to 8pm",
+   "src": "website",
+   "url": "https://www.wroxhambarns.co.uk/plan-your-visit/whats-on/new-years-eve-party-night/",
+   "text": "New Year’s Eve party night: a family celebration with low-bang fireworks and entertainment, bringing midnight forward to welcome 2027."
+  },
+  {
+   "slug": "wroxham-barns",
+   "start": "2027-02-12",
+   "end": "2027-02-20",
+   "when": "12 to 20 Feb (half term)",
+   "src": "estate",
+   "url": "https://www.wroxhambarns.co.uk",
+   "text": "Lambing Live: the lambing area in the February half term, with pregnant ewes and newborn lambs. It runs again during Easter."
+  },
+  {
+   "slug": "farmer-palmers",
+   "start": "2026-12-11",
+   "end": "2026-12-24",
+   "when": "11 to 24 Dec",
+   "src": "website",
+   "url": "https://www.farmerpalmers.co.uk/events/farmer-palmers-family-christmas-dorset-santa-twilight/",
+   "text": "Family Christmas, Santa and Twilight: Christmas at the farm park from 11 to 24 December."
+  },
+  {
+   "slug": "farmer-palmers",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "when": "Sat 9 Jan",
+   "src": "estate",
+   "url": "https://www.farmerpalmers.co.uk",
+   "text": "Farm park reopens for 2027: Farmer Palmer’s opens its gates again for the new season."
   }
  ]
 }
