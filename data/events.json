@@ -423,6 +423,60 @@
    "text": "Wine tasting in the windmill winery: taste five wines from the range, including the latest releases, led by winemaker Chris Wilson, standing or perched on a barrel among the tanks and barrels.",
    "src": "website",
    "url": "https://www.gutterandstars.co.uk/events"
+  },
+  {
+   "slug": "rathfinny-wine-estate",
+   "start": "2027-02-12",
+   "end": "2027-02-13",
+   "when": "Fri 12 – Sat 13 Feb",
+   "text": "Flint Barns Valentine's package: an overnight stay with breakfast, a three-course candlelit dinner and a bottle of Sussex Sparkling Rosé.",
+   "src": "website",
+   "url": "https://rathfinnyestate.com/rathfinny-events/autumn-and-winter-experiences-at-rathfinny-wine-estate/"
+  },
+  {
+   "slug": "rathfinny-wine-estate",
+   "start": "2027-02-12",
+   "end": "2027-02-15",
+   "when": "Fri 12 – Mon 15 Feb",
+   "text": "Valentine's at The Cottage: a three-night self-catering stay in the heart of the vineyard, with a bottle of Rathfinny Rosé and a three-course candlelit dinner.",
+   "src": "website",
+   "url": "https://rathfinnyestate.com/rathfinny-events/autumn-and-winter-experiences-at-rathfinny-wine-estate/"
+  },
+  {
+   "slug": "kenton-park-estate",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "when": "Sat 13 Feb",
+   "text": "Death on Valentine Island: a murder mystery evening of vintage glamour in The Tasting Room.",
+   "src": "website",
+   "url": "https://www.kentonparkestate.com/event-details/death-on-valentine-island-murder-mystery"
+  },
+  {
+   "slug": "the-mount-vineyard",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "when": "Fri 12 Feb",
+   "text": "The Love Letters Club: an experiential Valentine's supper club with Maraki Beach, celebrating love in all its forms, 7.30pm to 11.30pm.",
+   "src": "website",
+   "url": "https://www.themountvineyard.co.uk/upcoming-events/"
+  },
+  {
+   "slug": "kenton-park-estate",
+   "start": "2027-03-28",
+   "end": "2027-03-28",
+   "when": "Sun 28 Mar",
+   "text": "Easter Artisan Chocolate Experience at The Cooperage.",
+   "src": "website",
+   "url": "https://www.kentonparkestate.com"
+  },
+  {
+   "slug": "burn-valley-vineyard",
+   "start": "2027-03-26",
+   "end": "2027-03-29",
+   "when": "Easter weekend, from Fri 26 Mar",
+   "text": "Easter weekend wine and food at Burn Valley, on several dates over the weekend.",
+   "src": "website",
+   "url": "https://www.burnvalleyvineyard.co.uk/events"
   }
  ]
 }
