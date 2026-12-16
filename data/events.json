@@ -576,6 +576,69 @@
    "src": "estate",
    "url": "https://www.farmerpalmers.co.uk",
    "text": "Farm park reopens for 2027: Farmer Palmer’s opens its gates again for the new season."
+  },
+  {
+   "slug": "trenchmore-farm",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "when": "Fri 18 Dec",
+   "text": "Live comedy: Next Stop Comedy brings comedians from around the country to a small, friendly room at Trenchmore, 6pm to 10pm, with Silly Moo Cider if you fancy a glass. Limited space; tickets through the farm.",
+   "src": "website",
+   "url": "https://www.trenchmore.co.uk/events"
+  },
+  {
+   "slug": "trenchmore-farm",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "when": "Sat 19 Dec",
+   "text": "Winter Market: the second of the farm’s two winter markets, 11am to 4pm, with a DJ, food and drink stalls and plenty of mulled cider.",
+   "src": "website",
+   "url": "https://www.trenchmore.co.uk/events"
+  },
+  {
+   "slug": "trenchmore-farm",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "when": "Fri 12 Feb",
+   "text": "The Trenchmore Table: Chef Sam Lambert’s annual steak night is back, from 6pm with food served from 7pm. Book ahead.",
+   "src": "website",
+   "url": "https://www.trenchmore.co.uk/events"
+  },
+  {
+   "slug": "the-mount-vineyard",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "when": "Sat 9 Jan",
+   "text": "Winter Walk and Lunch: meet at 10am for a walk of about 1 hour 45 minutes, then lunch at 12pm at The Mount Vineyard.",
+   "src": "website",
+   "url": "https://www.themountvineyard.co.uk/upcoming-events/"
+  },
+  {
+   "slug": "the-mount-vineyard",
+   "start": "2027-02-03",
+   "end": "2027-02-03",
+   "when": "Wed 3 Feb",
+   "text": "Comedy Night in the Courtyard Restaurant: three comedians and a host from 8.30pm, with tables bookable from 5.30pm for dinner first. A second night follows on Wednesday 10 March.",
+   "src": "website",
+   "url": "https://www.themountvineyard.co.uk/upcoming-events/"
+  },
+  {
+   "slug": "the-mount-vineyard",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "when": "Thu 11 Feb",
+   "text": "Sip and Sketch: an art class in the Wine Loft with a guided tasting of four Mount Vineyard wines and light cheese and crackers to share, 7pm to 9pm.",
+   "src": "website",
+   "url": "https://www.themountvineyard.co.uk/upcoming-events/"
+  },
+  {
+   "slug": "the-grange",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "when": "Thu 17 Dec",
+   "text": "Christmas garland forage and workshop: a forage and garland-making session with Hortus Poeticus, 12.30pm to 4.30pm, limited to 18 guests.",
+   "src": "website",
+   "url": "https://www.thegrangewine.co.uk/shop/a-christmas-foliage-forage-the-grange-x-hortus-poeticus"
   }
  ]
 }
