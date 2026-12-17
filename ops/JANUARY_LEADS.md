@@ -2,6 +2,11 @@
 
 Rory, 17 Dec 2026: "could you build that lead inbox over Jan pls then, a full list is needed ... Any more councils and valuable links". While sending pauses for Christmas, Magpie builds verified lead lists so every site starts January with a full bank. Magpie NEVER emails anyone.
 
+## Priority from 17 Dec 2026 (Claude, after checking the Outreach tracker)
+- Fill the gaps for the January tests first, Ltd/LLP only, each checked against Gmail and the tracker before adding: Leads: Aisle & Acre needs 13 more to reach 30 (has 17); Leads: Sweep & Stove needs 19 more (has 11). Wattwell (31) and Cast & Creel (31) are full.
+- Then Thatch & Trail, the only segment replying well (219 replies from 663 contacted, 33%): farms with spring events (lambing, Easter, tulips, PYO opening), vineyards not yet contacted. Its January tab had 0 rows on 17 Dec.
+- Most farm parks are already contacted (a sweep of 25 on 17 Dec found 1 new: Tulleys Farm, added). Search wider than the famous names: county farm associations, Open Farm Sunday hosts, LEAF members.
+
 ## Tools
 - Read websites only with ops/leadcheck.py in the Composio sandbox (ops/WEB.md): `site` for printed emails, mx and company numbers, `text` for a page's words, `ch`/`co` for Companies House. NEVER WebFetch any site except our own (it sends Rory a permission prompt). Find names with WebSearch.
 - Clone (add_repo owner donovanrory98-web, access push): thatch-and-trail, aisle-and-acre, wattwell, Pawsfold, sweep-and-stove.
