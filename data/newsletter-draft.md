@@ -13,12 +13,12 @@ Hello! Here's what's on at vineyards and farms this weekend, and a few things wo
 - **Fri 18 Dec**: [Collective Christmas Party](https://thatchandtrail.com/events/collective-christmas-party-balfour-winery-2026-12-18), Balfour Winery (Hush Heath Estate) (Staplehurst)
 
 ## Worth booking now
+- **Mon 21 Dec, 9am to 6pm**: [Bank holiday Monday opening](https://thatchandtrail.com/events/bank-holiday-monday-opening-stanlake-park-2026-12-21), Stanlake Park (Twyford)
 - **Wed 23 Dec**: [Stitch and Wine Club](https://thatchandtrail.com/events/stitch-wine-club-ark-wines-mount-farm-2026-12-23), ARK Wines at Mount Farm Vineyards (near Sudbury)
 - **Fri 25 Dec**: [Christmas Day lunch](https://thatchandtrail.com/events/christmas-day-lunch-balfour-winery-2026-12-25), Balfour Winery (Hush Heath Estate) (Staplehurst)
 - **Sat 26 Dec**: [Boxing Day Tour, Tasting and Festive Platter](https://thatchandtrail.com/events/boxing-day-tour-tasting-festive-balfour-winery-2026-12-26), Balfour Winery (Hush Heath Estate) (Staplehurst)
+- **Mon 28 Dec, 9am to 6pm**: [Bank holiday Monday opening](https://thatchandtrail.com/events/bank-holiday-monday-opening-stanlake-park-2026-12-28), Stanlake Park (Twyford)
 - **Thu 31 Dec to Fri 1 Jan**: [Festive Walking Tour and Tasting](https://thatchandtrail.com/events/festive-walking-tour-tasting-black-chalk-2026-12-31), Black Chalk (near Andover)
-- **Thu 31 Dec**: [New Year’s Eve Celebration at Bolney](https://thatchandtrail.com/events/new-years-eve-celebration-bolney-2026-12-31), Bolney Wine Estate (Bolney / Haywards Heath)
-- **Thu 31 Dec**: [The New Year’s Party at Hambledon Wine Estate, 8pm to 1am](https://thatchandtrail.com/events/new-years-party-wine-estate-hambledon-2026-12-31), Hambledon Vineyard (Hambledon)
 
 Everything on at vineyards: https://thatchandtrail.com/guide/whats-on
 

@@ -639,6 +639,96 @@
    "text": "Christmas garland forage and workshop: a forage and garland-making session with Hortus Poeticus, 12.30pm to 4.30pm, limited to 18 guests.",
    "src": "website",
    "url": "https://www.thegrangewine.co.uk/shop/a-christmas-foliage-forage-the-grange-x-hortus-poeticus"
+  },
+  {
+   "slug": "carvers-hill-estate",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "when": "Fri 12 Feb",
+   "src": "estate",
+   "url": "https://carvershillestate.com",
+   "text": "Valentine’s Food and Wine Pairings Evening: three wines matched with canapes chosen by the winemaker, in the Cedar room of the winery. Book ahead."
+  },
+  {
+   "slug": "larkhill-vineyard",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "when": "Sat 19 Dec, 12 to 5pm",
+   "src": "estate",
+   "url": "https://www.larkhillvineyard.co.uk/visitus",
+   "text": "Saturday cellar door: open from 12 to 5pm for wine flights and more."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "when": "Mon 21 Dec, 9am to 6pm",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "Bank holiday Monday opening: the wine bar is open 9am to 6pm on Monday 21 December."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "when": "Mon 28 Dec, 9am to 6pm",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "Bank holiday Monday opening: the wine bar is open 9am to 6pm on Monday 28 December."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2027-01-06",
+   "end": "2027-01-06",
+   "when": "Wed 6 Jan",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "Sip Relax Restore: a January event at Stanlake Park."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2027-01-13",
+   "end": "2027-01-13",
+   "when": "Wed 13 Jan",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "Sip Relax Restore: a second January date at Stanlake Park."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "when": "Fri 22 Jan",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "Owls and Vine: an evening at Stanlake Park with Berkshire Birds of Prey."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "when": "Sun 24 Jan, 10am to 6pm",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "WSET Level 1 wine course: a one-day course at Stanlake Park, 10am to 6pm."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "when": "Thu 11 Feb",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "Colour Style and Sip: a Galentine’s evening at Stanlake Park."
+  },
+  {
+   "slug": "stanlake-park",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "when": "Sun 21 Feb, 10am to 6pm",
+   "src": "estate",
+   "url": "https://stanlakepark.com",
+   "text": "WSET Level 1 wine course: a one-day course at Stanlake Park, 10am to 6pm."
   }
  ]
 }
