@@ -1,0 +1,122 @@
+"""Thatch & Trail index-quality pass. Idempotent. Runs after tools/build_guides.py (netlify.toml) and by hand.
+
+1. No placeholder text on estate pages: drops FAQ answers that only say we're still confirming, and
+   At-a-glance rows that say "Checking with the estate". Drops the "Also near here" links to /near/ pages.
+2. No FAQ structured data anywhere (Google retired FAQ rich results in 2026; real answers stay on the page).
+3. Thin page types stay up for visitors but leave Google's index: /near/<town> pages (no impressions in
+   13 weeks) and single event pages (the calendar is the page to rank). noindex,follow and out of the sitemap.
+4. County and region hubs get a comparison table built from each estate's own At-a-glance facts."""
+import glob, html, os, re, sys
+
+ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+SITE = os.path.join(ROOT, "site")
+E = lambda s: html.escape(str(s), quote=True)
+FAQ_LD = re.compile(r'<script type="application/ld\+json"[^>]*>(?:(?!</script>).)*"FAQPage"(?:(?!</script>).)*</script>', re.S)
+PENDING = re.compile(r"still confirming|checking with the estate|check before you go\.$", re.I)
+NOINDEX_DIRS = ("near", "events")
+ROBOTS = '<meta name="robots" content="noindex,follow">'
+COLS = [("Tours & tastings", "Tours and tastings"), ("Food on site", "Food"), ("Stay on site", "Stay"), ("Dogs", "Dogs"), ("Nearest station", "Nearest station")]
+
+
+def strip_tags(s):
+    return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
+
+
+def clean_estate(h):
+    h = re.sub(r'<div class="fq"><h3>(?:(?!</div>).)*?</h3><p>(?:(?!</p>).)*?still confirming(?:(?!</p>).)*?</p></div>', "", h, flags=re.S | re.I)
+    h = re.sub(r'<div><dt>[^<]*</dt><dd class="gap">Checking with the estate</dd></div>', "", h)
+    h = re.sub(r'<p[^>]*><b>Also near here:</b>.*?</p>', "", h, flags=re.S)
+    return h
+
+
+def estate_facts(path):
+    h = open(path, encoding="utf-8").read()
+    dl = re.search(r'<dl class="facts">(.*?)</dl>', h, re.S)
+    if not dl:
+        return {}
+    return {strip_tags(k): strip_tags(v) for k, v in re.findall(r"<dt>(.*?)</dt><dd[^>]*>(.*?)</dd>", dl.group(1), re.S)}
+
+
+def hub_table(h):
+    flags = {m.group(1): m.group(2) == "true" for m in re.finditer(r'"s":"([a-z0-9-]+)"[^}]*?"v":(true|false)', h)}
+    cards = [(m.group(1), m.group(2)) for m in re.finditer(r'<article class="vcard" id="v-([a-z0-9-]+)"(.*?)</article>', h, re.S)]
+    cards += [(m.group(1), m.group(2)) for m in re.finditer(r'<a class="card"[^>]*href="/v/([a-z0-9-]+)">(.*?)</a>', h, re.S)]
+    rows, seen = [], set()
+    for slug, inner in cards:
+        p = os.path.join(SITE, "v", slug + ".html")
+        if slug in seen or not os.path.exists(p):
+            continue
+        seen.add(slug)
+        f = estate_facts(p)
+        nm = re.search(r'<h3 class="vc-name">(.*?)</h3>|<div class="cname">(.*?)</div>', inner, re.S)
+        tw = re.search(r'<p class="vc-town">(.*?)</p>|<div class="ctown">(.*?)</div>', inner, re.S)
+        name = strip_tags(next(g for g in nm.groups() if g)) if nm else slug
+        town = strip_tags(next(g for g in tw.groups() if g)) if tw else ""
+        rows.append((slug, name, town, flags.get(slug, "vc-tag--v" in inner), f))
+    if len(rows) < 3:
+        return ""
+    head = '<th scope="col">Vineyard</th><th scope="col">Checked with the estate</th>' + "".join(f'<th scope="col">{E(l)}</th>' for _, l in COLS)
+    body = "".join(f'<tr><th scope="row"><a href="/v/{s}">{E(n)}</a><br><small>{E(t)}</small></th><td>{"Yes" if v else "From its website"}</td>'
+                   + "".join(f"<td>{E(f.get(k))}</td>" if f.get(k) and not PENDING.search(f.get(k, "")) else '<td class="dash">&ndash;</td>' for k, _ in COLS) + "</tr>"
+                   for s, n, t, v, f in rows)
+    return (f'<section class="wrap cmpsec" id="compare"><h2>Compare these {len(rows)} vineyards</h2>'
+            '<p>Tours, food, rooms, dogs and the nearest station, as each estate told us or publishes it. A dash means we haven\'t confirmed it yet.</p>'
+            f'<div class="cmpwrap" tabindex="0" role="region" aria-label="Vineyards compared"><table class="cmp"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div></section>')
+
+
+def run():
+    changed = 0
+    for p in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        h0 = h = open(p, encoding="utf-8").read()
+        rel = os.path.relpath(p, SITE).replace(os.sep, "/")
+        h = FAQ_LD.sub("", h)
+        if rel.startswith(("v/", "farms/")):
+            h = clean_estate(h)
+        if rel.split("/")[0] in NOINDEX_DIRS and ROBOTS not in h and "</head>" in h:
+            h = h.replace("</head>", ROBOTS + "\n</head>", 1)
+        if ('<article class="vcard"' in h or '<a class="card"' in h) and rel.endswith("index.html") and rel.count("/") == 1 and rel.split("/")[0] not in ("regions", "farms"):
+            t = hub_table(h)
+            if t:
+                if 'id="compare"' in h:
+                    h = re.sub(r'<section class="wrap cmpsec" id="compare">.*?</section>', lambda m: t, h, count=1, flags=re.S)
+                else:
+                    h = h.replace("</main>", t + "\n</main>", 1)
+        if h != h0:
+            open(p, "w", encoding="utf-8").write(h); changed += 1
+    sp = os.path.join(SITE, "sitemap.xml")
+    if os.path.exists(sp):
+        sm0 = sm = open(sp, encoding="utf-8").read()
+        sm = re.sub(r"<url>\s*<loc>[^<]*/(?:near|events)/[^<]*</loc>.*?</url>\s*", "", sm, flags=re.S)
+        if sm != sm0:
+            open(sp, "w", encoding="utf-8").write(sm)
+    css = os.path.join(SITE, "style.css")
+    c = open(css, encoding="utf-8").read()
+    if "/* refine:start */" not in c:
+        c += CSS
+        open(css, "w", encoding="utf-8").write(c)
+    print("refine: changed", changed, "pages")
+
+
+CSS = """
+/* refine:start */
+:root{--chalk:#EFEDEA;--chalk-2:#F7F6F4;--paper:#FCFBFA;--vine:#6B2234;--vine-2:#4B1825;--line:#D9D3CD;
+  --warm-olive:#6B2234;--warm-olive-dark:#4B1825;--warm-paper:#FAF9F7;--warm-cream:#F1EEEA;--warm-cream-2:#E5E0DA;--warm-line:#D9D3CD;--terracotta:#7A2E3A}
+.promise{background:#F1EEEA}footer{background:#EEEAE6}.v4-home .directory{background:#F2EFEC}.v4-home .favourite-card{background:#EFE9E4}
+.count,.visit{background:#F3F0EC}.plan-h{background:#F7F5F2}.editor-pick-pill{background:#F3E6EA;border-color:#D9B4BE;color:#6B2234}
+.cmpsec{padding-block:clamp(28px,5vw,56px)}
+.cmpsec h2{margin-bottom:8px}
+.cmpwrap{overflow-x:auto;border:1px solid var(--line);background:#fff;margin-top:14px}
+table.cmp{border-collapse:collapse;width:100%;min-width:900px;font-size:.93rem}
+table.cmp th,table.cmp td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.cmp thead th{font-weight:700;font-size:.84rem;background:var(--chalk-2)}
+table.cmp tbody th a{color:var(--vine);font-weight:700}
+table.cmp td.dash{color:#A39C95}
+/* refine:end */
+"""
+
+if __name__ == "__main__":
+    try:
+        run()
+    except Exception as ex:
+        print("refine failed:", repr(ex), file=sys.stderr)
+    sys.exit(0)
