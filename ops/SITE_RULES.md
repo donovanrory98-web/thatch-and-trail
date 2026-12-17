@@ -1,0 +1,12 @@
+# Thatch & Trail page rules (17 Dec 2026)
+
+## PAGE RULES (17 Dec 2026, Rory: "massively improve the 5 websites so they look much more appealing and have much more data which is unique and SEO friendly")
+Every agent that changes this site follows these. They override any older instruction about creating pages.
+1. Never create thin pages: no town pages, no "near <town>" pages, no page per event or open day. Events and open days go only into the data file; the build turns them into one calendar page.
+2. No placeholder text anywhere ("we're checking", "to follow", "still confirming", "not stated", "TBC", "ask the venue" as an answer). If a fact is unknown, leave the field out.
+3. No FAQ structured data (Google retired FAQ rich results in 2026). Plain questions with real answers on the page are fine.
+4. No stock photos standing in for a real place, and no snow, lights or other seasonal decoration code. Real photos only with the owner's permission and a credit line.
+5. Facts only from the business itself, its official register, or named official statistics with the date. Never invent or estimate a figure.
+6. Don't hand-edit generated pages: change the data file or the build script, run the build, check two pages, then push once.
+7. tools/refine.py runs after tools/build_guides.py on every deploy. It removes FAQ markup and "still confirming" answers, keeps /near/ and single event pages out of Google's index, and builds the comparison table on every region hub from each estate's At-a-glance facts. Fill At-a-glance rows only with what the estate told us or publishes.
+8. Don't create new /near/<town> pages or new county "near" pages. Events still go into data/events.json for the calendars; single event pages are noindex automatically.

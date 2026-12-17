@@ -1,3 +1,5 @@
+PAGE RULES: before changing any page on the site, read ops/SITE_RULES.md (17 Dec 2026) and follow it.
+
 # LEAD SPRINT: sending paused, gather leads (from Thu 17 Dec 2026 until Rory says "resume sending")
 
 Rory, 17 Dec 2026: "Temporary increase the leads the agents gather to a much larger number please, email send out can halt for a bit unless it is responding to an email, I want a huge list pls in the excel file to be gathered every day for each domain and start with the others that have yet to come online".

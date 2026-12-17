@@ -1,3 +1,5 @@
+PAGE RULES: before changing any page on the site, read ops/SITE_RULES.md (17 Dec 2026) and follow it.
+
 # Reading websites: no permission prompts, ever (Rory, Mon 14 Dec 2026)
 
 LEAD SPRINT (Rory, 17 Dec 2026): SENDING IS PAUSED until Rory says "resume sending". Read ops/LEADS.md FIRST and follow it: send no first emails, chases, link or council asks; only answer people who write to us; spend the run gathering leads into the Sheet as ops/LEADS.md says. This overrides every sending number and step below.
