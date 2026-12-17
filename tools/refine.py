@@ -5,8 +5,11 @@
 2. No FAQ structured data anywhere (Google retired FAQ rich results in 2026; real answers stay on the page).
 3. Thin page types stay up for visitors but leave Google's index: /near/<town> pages (no impressions in
    13 weeks) and single event pages (the calendar is the page to rank). noindex,follow and out of the sitemap.
-4. County and region hubs get a comparison table built from each estate's own At-a-glance facts."""
-import glob, html, os, re, sys
+4. County and region hubs, the Sussex trail pages and the day-out pages get a comparison table built
+   from each estate's own At-a-glance facts.
+5. "What's on" boxes tagged data-until="YYYY-MM-DD" disappear from estate pages once that date has passed,
+   so a page never advertises an event that has already happened. Tag dated boxes when you add them."""
+import datetime, glob, html, os, re, sys
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SITE = os.path.join(ROOT, "site")
@@ -15,6 +18,8 @@ FAQ_LD = re.compile(r'<script type="application/ld\+json"[^>]*>(?:(?!</script>).
 PENDING = re.compile(r"still confirming|checking with the estate|check before you go\.$", re.I)
 NOINDEX_DIRS = ("near", "events")
 ROBOTS = '<meta name="robots" content="noindex,follow">'
+TODAY = datetime.date.today().isoformat()
+EXPIRED = re.compile(r'<div class="estate-answer" data-until="(\d{4}-\d{2}-\d{2})">(?:(?!</div>).)*</div>\s*', re.S)
 COLS = [("Tours & tastings", "Tours and tastings"), ("Food on site", "Food"), ("Stay on site", "Stay"), ("Dogs", "Dogs"), ("Nearest station", "Nearest station")]
 
 
@@ -26,6 +31,7 @@ def clean_estate(h):
     h = re.sub(r'<div class="fq"><h3>(?:(?!</div>).)*?</h3><p>(?:(?!</p>).)*?still confirming(?:(?!</p>).)*?</p></div>', "", h, flags=re.S | re.I)
     h = re.sub(r'<div><dt>[^<]*</dt><dd class="gap">Checking with the estate</dd></div>', "", h)
     h = re.sub(r'<p[^>]*><b>Also near here:</b>.*?</p>', "", h, flags=re.S)
+    h = EXPIRED.sub(lambda m: "" if m.group(1) < TODAY else m.group(0), h)
     return h
 
 
@@ -41,6 +47,8 @@ def hub_table(h):
     flags = {m.group(1): m.group(2) == "true" for m in re.finditer(r'"s":"([a-z0-9-]+)"[^}]*?"v":(true|false)', h)}
     cards = [(m.group(1), m.group(2)) for m in re.finditer(r'<article class="vcard" id="v-([a-z0-9-]+)"(.*?)</article>', h, re.S)]
     cards += [(m.group(1), m.group(2)) for m in re.finditer(r'<a class="card"[^>]*href="/v/([a-z0-9-]+)">(.*?)</a>', h, re.S)]
+    if not cards:  # day-out pages: the estates are listed in the itinerary markup
+        cards = [(s, f'<div class="cname">{n}</div>') for n, s in re.findall(r'"name": "([^"]+)", "url": "https://thatchandtrail.com/v/([a-z0-9-]+)"', h)]
     rows, seen = [], set()
     for slug, inner in cards:
         p = os.path.join(SITE, "v", slug + ".html")
@@ -74,7 +82,9 @@ def run():
             h = clean_estate(h)
         if rel.split("/")[0] in NOINDEX_DIRS and ROBOTS not in h and "</head>" in h:
             h = h.replace("</head>", ROBOTS + "\n</head>", 1)
-        if ('<article class="vcard"' in h or '<a class="card"' in h) and rel.endswith("index.html") and rel.count("/") == 1 and rel.split("/")[0] not in ("regions", "farms"):
+        hub = ('<article class="vcard"' in h or '<a class="card"' in h) and rel.endswith("index.html") and rel.count("/") == 1 and rel.split("/")[0] not in ("regions", "farms")
+        trail = rel.startswith(("trail/", "days/")) and not rel.endswith("index.html")
+        if hub or trail:
             t = hub_table(h)
             if t:
                 if 'id="compare"' in h:

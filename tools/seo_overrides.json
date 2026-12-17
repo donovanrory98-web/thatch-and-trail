@@ -101,7 +101,8 @@
  "trail/haywards-heath-ditchling.html": {
   "title": "Vineyards Near Haywards Heath & Ditchling: 7 to Visit",
   "h1": "Vineyards near Haywards Heath & Ditchling",
-  "why": "'vineyards near haywards heath' 28 impr pos 11.3 (GSC Nov); old title said 5, page lists 7"
+  "why": "'vineyards near haywards heath' 28 impr pos 11.3 (GSC Nov); old title said 5, page lists 7",
+  "description": "Ridgeview, Artelium, Court Garden, Newick and three more vineyards near Haywards Heath and Ditchling, with tours, lunch, dogs and the nearest station for each."
  },
  "trail/east-grinstead-high-weald.html": {
   "title": "Vineyards Near East Grinstead & Tunbridge Wells: 5 to Visit",
@@ -176,7 +177,8 @@
  "trail/horsham-arun-valley.html": {
   "title": "Horsham Vineyards: {n} to Visit Near Horsham & the Arun Valley",
   "h1": "Vineyards near Horsham & the Arun Valley",
-  "why": "~390 impr for horsham vineyard(s)/wine tasting horsham at 5.6-19; own the head term"
+  "why": "~390 impr for horsham vineyard(s)/wine tasting horsham at 5.6-19; own the head term; 17 Dec: description names the estates and the cheapest verified tour (pos 10.8, 4.6% CTR)",
+  "description": "Eight vineyards near Horsham and Pulborough: Kinsbrook's £30 daily tours, Nutbourne's free vine trail, Nyetimber, Bolney and more, with the nearest station for each."
  },
  "near/horsham.html": {
   "title": "Every Vineyard Within 20 Miles of Horsham: {n} to Visit",
