@@ -372,13 +372,26 @@
 /farms/manor-farm-fruits.html  /farms/manor-farm-fruits  301!
 /farms/writtle-sunflowers.html  /farms/writtle-sunflowers  301!
 /guide/whats-on-at-vineyards-berkshire.html  /guide/whats-on-at-vineyards-berkshire  301!
+/events/bacchus-friends-burnt-house-2027-02-25.html  /events/bacchus-friends-burnt-house-2027-02-25  301!
+/events/burns-night-vineyard-from-6pm-chet-valley-2027-01-23.html  /events/burns-night-vineyard-from-6pm-chet-valley-2027-01-23  301!
+/events/chocolate-wine-burnt-house-2027-02-11.html  /events/chocolate-wine-burnt-house-2027-02-11  301!
+/events/hidden-gems-of-english-wine-burnt-house-2027-01-21.html  /events/hidden-gems-of-english-wine-burnt-house-2027-01-21  301!
+/events/posh-crisps-nostalgic-favourites-burnt-house-2027-01-07.html  /events/posh-crisps-nostalgic-favourites-burnt-house-2027-01-07  301!
+/events/reopens-woodchurch-2027-01-14.html  /events/reopens-woodchurch-2027-01-14  301!
+/events/slow-sunday-vineyard-brecks-2026-12-20.html  /events/slow-sunday-vineyard-brecks-2026-12-20  301!
+/events/wedding-open-day-estate-aldwick-2027-01-10.html  /events/wedding-open-day-estate-aldwick-2027-01-10  301!
+/events/wine-masterclass-winter-warmer-reds-brecks-2027-01-31.html  /events/wine-masterclass-winter-warmer-reds-brecks-2027-01-31  301!
 # gone:start (written by build_guides.py)
 /events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
 /events/chocolate-making-workshop-with-atelier-balfour-winery-2026-12-13  /v/balfour-winery  301
+/events/christmas-garland-forage-workshop-the-grange-2026-12-17  /v/the-grange  301
 /events/christmas-in-winery-abingworth-2026-12-12  /v/abingworth-vineyard  301
 /events/collective-christmas-party-balfour-winery-2026-12-10  /v/balfour-winery  301
 /events/festive-fizz-bailey-hills-2026-12-12  /v/bailey-hills  301
+/events/game-dinner-balfour-winery-2026-12-17  /v/balfour-winery  301
+/events/gin-in-vines-denbies-2026-12-17  /v/denbies  301
 /events/indepth-tasting-brecks-2026-12-12  /v/brecks-vineyard  301
+/events/pairing-menu-in-wine-library-denbies-2026-12-13  /v/denbies  301
 /events/sip-shop-hambledon-2026-12-12  /v/hambledon-vineyard  301
 /events/sip-sketch-with-tom-middleton-artelium-2026-12-10  /v/artelium-wine-estate  301
 /events/style-your-festive-feast-simpsons-2026-12-10  /v/simpsons-wine-estate  301
@@ -392,7 +405,6 @@
 /guide/vineyards-near-uckfield-station  /guide/vineyards-by-train  301
 /guide/whats-on-at-vineyards-cambridgeshire  /guide/whats-on  301
 /guide/whats-on-at-vineyards-hampshire  /guide/whats-on  301
-/guide/whats-on-at-vineyards-suffolk  /guide/whats-on  301
 /guide/whats-on-at-vineyards-surrey  /guide/whats-on  301
 /guide/whats-on-at-vineyards-yorkshire  /guide/whats-on  301
 # gone:end

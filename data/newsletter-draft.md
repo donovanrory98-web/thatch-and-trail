@@ -4,7 +4,7 @@ Hello! Here's what's on at vineyards and farms this weekend, and a few things wo
 
 ## This weekend
 - **Fri 11 Dec to Sun 20 Dec**: [Christmas Afternoon Teas](https://thatchandtrail.com/events/christmas-afternoon-teas-beacon-down-2026-12-11), Beacon Down Vineyard (Heathfield)
-- **11 to 24 Dec**: [Family Christmas, Santa and Twilight](https://thatchandtrail.com/events/family-christmas-santa-twilight-farmer-palmers-2026-12-11), Farmer Palmer’s Farm Park (Organford, near Poole)
+- **11 to 24 Dec**: [Family Christmas, Santa and Twilight](https://thatchandtrail.com/events/family-christmas-santa-twilight-farmer-palmers-2026-12-11), Farmer Palmer’s Farm Park
 - **Sat 12 Dec to Sun 20 Dec**: [Winter Magic Christmas Markets](https://thatchandtrail.com/events/winter-magic-christmas-markets-birchden-2026-12-12), Birchden Vineyards (Groombridge, near Tunbridge Wells)
 - **Sat 12 and Sat 19 Dec, 1.30pm to 4.30pm**: [Expressions of Crouch Ridge](https://thatchandtrail.com/events/expressions-of-crouch-ridge-2026-12-12), Crouch Ridge Estate (Althorne, near Burnham-on-Crouch)
 - **Sat 12 and Sat 19 Dec, 12pm to 5pm**: [Festive afternoon tea](https://thatchandtrail.com/events/festive-afternoon-tea-crouch-ridge-2026-12-12), Crouch Ridge Estate (Althorne, near Burnham-on-Crouch)

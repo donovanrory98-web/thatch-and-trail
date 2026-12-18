@@ -729,6 +729,87 @@
    "src": "estate",
    "url": "https://stanlakepark.com",
    "text": "WSET Level 1 wine course: a one-day course at Stanlake Park, 10am to 6pm."
+  },
+  {
+   "slug": "woodchurch-wine-estate",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "when": "Thu 14 Jan",
+   "text": "Woodchurch reopens: the estate is back after its winter break, open Thursday to Sunday.",
+   "src": "estate",
+   "url": "https://woodchurchwine.co.uk/pages/visit-us"
+  },
+  {
+   "slug": "aldwick-estate",
+   "start": "2027-01-10",
+   "end": "2027-01-10",
+   "when": "Sun 10 Jan, 11am to 3pm",
+   "text": "Wedding open day at Aldwick Estate: explore the barns and grounds and meet the team and suppliers. Free entry; reserve a place.",
+   "src": "website",
+   "url": "https://aldwickestate.co.uk/whatson"
+  },
+  {
+   "slug": "brecks-vineyard",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "when": "Sun 20 Dec, 11am to 4pm",
+   "text": "Slow Sunday at Brecks Vineyard: no tickets and no rush. Wander the vines with a glass of Brecks Bacchus, coffee or something to eat. Family and dog friendly.",
+   "src": "website",
+   "url": "https://brecksvineyard.com/events/"
+  },
+  {
+   "slug": "brecks-vineyard",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "when": "Sun 31 Jan, 4pm to 6pm",
+   "text": "Wine masterclass, winter warmer reds: an informative, relaxed tasting of rich, spicy red wines with Jim Gore from the Global Wine Academy.",
+   "src": "website",
+   "url": "https://brecksvineyard.com/events/"
+  },
+  {
+   "slug": "burnt-house-vineyard",
+   "start": "2027-01-07",
+   "end": "2027-01-07",
+   "when": "Thu 7 Jan",
+   "text": "Posh Crisps & Nostalgic Favourites: a ticketed Thursday event at Burnt House Vineyard in Suffolk. Book ahead.",
+   "src": "website",
+   "url": "https://www.burnthousevineyard.co.uk/upcoming-events"
+  },
+  {
+   "slug": "burnt-house-vineyard",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "when": "Thu 21 Jan",
+   "text": "Hidden Gems of English Wine: a ticketed Thursday event at Burnt House Vineyard in Suffolk. Book ahead.",
+   "src": "website",
+   "url": "https://www.burnthousevineyard.co.uk/upcoming-events"
+  },
+  {
+   "slug": "burnt-house-vineyard",
+   "start": "2027-02-11",
+   "end": "2027-02-11",
+   "when": "Thu 11 Feb",
+   "text": "Chocolate & Wine: a ticketed Thursday event at Burnt House Vineyard in Suffolk. Book ahead.",
+   "src": "website",
+   "url": "https://www.burnthousevineyard.co.uk/upcoming-events"
+  },
+  {
+   "slug": "burnt-house-vineyard",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "when": "Thu 25 Feb",
+   "text": "Bacchus & Friends: a ticketed Thursday event at Burnt House Vineyard in Suffolk. Book ahead.",
+   "src": "website",
+   "url": "https://www.burnthousevineyard.co.uk/upcoming-events"
+  },
+  {
+   "slug": "chet-valley-vineyard",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "when": "Sat 23 Jan, 6pm to 9pm",
+   "text": "Burns Night at Chet Valley Vineyard, from 6pm to 9pm. Book ahead.",
+   "src": "website",
+   "url": "https://chetvineyard.co.uk/product/burns-night-23rd-january-2027-6-9pm/"
   }
  ]
 }
