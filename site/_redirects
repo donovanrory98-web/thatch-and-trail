@@ -383,15 +383,22 @@
 /events/wine-masterclass-winter-warmer-reds-brecks-2027-01-31.html  /events/wine-masterclass-winter-warmer-reds-brecks-2027-01-31  301!
 # gone:start (written by build_guides.py)
 /events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
+/events/cellar-table-dinner-cooked-by-sugrue-south-downs-2026-12-18  /v/sugrue-south-downs  301
+/events/cellar-wine-tasting-lunch-denbies-2026-12-12  /v/denbies  301
 /events/chocolate-making-workshop-with-atelier-balfour-winery-2026-12-13  /v/balfour-winery  301
 /events/christmas-garland-forage-workshop-the-grange-2026-12-17  /v/the-grange  301
 /events/christmas-in-winery-abingworth-2026-12-12  /v/abingworth-vineyard  301
 /events/collective-christmas-party-balfour-winery-2026-12-10  /v/balfour-winery  301
+/events/collective-christmas-party-balfour-winery-2026-12-18  /v/balfour-winery  301
 /events/festive-fizz-bailey-hills-2026-12-12  /v/bailey-hills  301
+/events/festive-fridays-bolney-2026-12-18  /v/bolney-wine-estate  301
 /events/game-dinner-balfour-winery-2026-12-17  /v/balfour-winery  301
 /events/gin-in-vines-denbies-2026-12-17  /v/denbies  301
 /events/indepth-tasting-brecks-2026-12-12  /v/brecks-vineyard  301
+/events/indian-street-food-in-tasting-black-chalk-2026-12-18  /v/black-chalk  301
+/events/live-comedy-trenchmore-farm-2026-12-18  /farms/trenchmore-farm  301
 /events/pairing-menu-in-wine-library-denbies-2026-12-13  /v/denbies  301
+/events/santa-express-denbies-2026-12-12  /v/denbies  301
 /events/sip-shop-hambledon-2026-12-12  /v/hambledon-vineyard  301
 /events/sip-sketch-with-tom-middleton-artelium-2026-12-10  /v/artelium-wine-estate  301
 /events/style-your-festive-feast-simpsons-2026-12-10  /v/simpsons-wine-estate  301
@@ -404,7 +411,20 @@
 /guide/vineyards-near-rye-station  /guide/vineyards-by-train  301
 /guide/vineyards-near-uckfield-station  /guide/vineyards-by-train  301
 /guide/whats-on-at-vineyards-cambridgeshire  /guide/whats-on  301
-/guide/whats-on-at-vineyards-hampshire  /guide/whats-on  301
 /guide/whats-on-at-vineyards-surrey  /guide/whats-on  301
 /guide/whats-on-at-vineyards-yorkshire  /guide/whats-on  301
 # gone:end
+/events/breakfast-club-launch-heron-farm-2027-01-09.html  /events/breakfast-club-launch-heron-farm-2027-01-09  301!
+/events/christmas-carol-concert-kingscote-2026-12-19.html  /events/christmas-carol-concert-kingscote-2026-12-19  301!
+/events/christmas-flower-arranging-kingscote-2026-12-20.html  /events/christmas-flower-arranging-kingscote-2026-12-20  301!
+/events/curry-night-heron-farm-2027-01-22.html  /events/curry-night-heron-farm-2027-01-22  301!
+/events/estate-gardening-club-kenton-park-2027-01-28.html  /events/estate-gardening-club-kenton-park-2027-01-28  301!
+/events/festive-afternoon-tea-in-tithe-kingscote-2026-12-23.html  /events/festive-afternoon-tea-in-tithe-kingscote-2026-12-23  301!
+/events/january-jazz-kingscote-2027-01-30.html  /events/january-jazz-kingscote-2027-01-30  301!
+/events/omakase-coffee-experience-kenton-park-2027-01-22.html  /events/omakase-coffee-experience-kenton-park-2027-01-22  301!
+/events/phil-howard-x-collaboration-dinner-hambledon-2027-02-05.html  /events/phil-howard-x-collaboration-dinner-hambledon-2027-02-05  301!
+/events/wine-dine-discovery-night-hambledon-2027-02-27.html  /events/wine-dine-discovery-night-hambledon-2027-02-27  301!
+/events/wine-tasting-in-windmill-winery-gutter-and-stars-2027-02-25.html  /events/wine-tasting-in-windmill-winery-gutter-and-stars-2027-02-25  301!
+/events/winemakers-insight-tour-tasting-hambledon-2027-01-30.html  /events/winemakers-insight-tour-tasting-hambledon-2027-01-30  301!
+/farms/four-elms-fruit-farm.html  /farms/four-elms-fruit-farm  301!
+/guide/whats-on-at-vineyards-devon.html  /guide/whats-on-at-vineyards-devon  301!

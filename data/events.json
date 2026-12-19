@@ -810,6 +810,114 @@
    "text": "Burns Night at Chet Valley Vineyard, from 6pm to 9pm. Book ahead.",
    "src": "website",
    "url": "https://chetvineyard.co.uk/product/burns-night-23rd-january-2027-6-9pm/"
+  },
+  {
+   "slug": "gutter-and-stars",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "when": "Thu 25 Feb, 6.30pm",
+   "text": "Wine tasting in the windmill winery: the Thursday evening tasting, 6.30pm to 7.30pm, in the winery among the tanks and barrels. Book ahead.",
+   "src": "website",
+   "url": "https://www.gutterandstars.co.uk/events"
+  },
+  {
+   "slug": "hambledon-vineyard",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "when": "Sat 30 Jan, 10.30am",
+   "text": "Winemaker’s Insight Tour and Tasting: a behind-the-scenes tour of the gravity-fed winery and barrel room, at 10.30am. The barrel room is not part of the public tour.",
+   "src": "website",
+   "url": "https://hambledonvineyard.co.uk/collections/wine-tours"
+  },
+  {
+   "slug": "hambledon-vineyard",
+   "start": "2027-02-05",
+   "end": "2027-02-05",
+   "when": "Fri 5 Feb",
+   "text": "Phil Howard x Hambledon collaboration dinner: a five-course menu shaped by both kitchens.",
+   "src": "website",
+   "url": "https://hambledonvineyard.co.uk/collections/wine-tours"
+  },
+  {
+   "slug": "hambledon-vineyard",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "when": "Sat 27 Feb, 7.30pm",
+   "text": "Wine, Dine and Discovery Night: a hosted evening, 7.30pm to 9.45pm, following a wine theme with a three-course menu designed to match the wines.",
+   "src": "website",
+   "url": "https://hambledonvineyard.co.uk/collections/wine-tasting"
+  },
+  {
+   "slug": "kingscote-estate",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "when": "Sat 19 Dec, 3pm",
+   "text": "Christmas Carol Concert: an afternoon of carols with Coro Nuovo in the Tithe Barn, 3pm to 4.30pm. No booking needed.",
+   "src": "website",
+   "url": "https://kingscoteestate.com/pages/whats-on-1"
+  },
+  {
+   "slug": "kingscote-estate",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "when": "Sun 20 Dec, 2pm",
+   "text": "Christmas flower arranging: an afternoon from 2pm making a Christmas flower arrangement to take home, with a glass of bubbles and nibbles. Book ahead.",
+   "src": "website",
+   "url": "https://kingscoteestate.com/pages/whats-on-1"
+  },
+  {
+   "slug": "kingscote-estate",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "when": "Wed 23 Dec, 2pm",
+   "text": "Festive afternoon tea in the Tithe Barn, 2pm to 4.30pm, with finger sandwiches, scones and festive sweet bites, served with a glass of Kingscote wine. Book ahead.",
+   "src": "website",
+   "url": "https://kingscoteestate.com/pages/whats-on-1"
+  },
+  {
+   "slug": "kingscote-estate",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "when": "Sat 30 Jan, 7pm",
+   "text": "January Jazz: an evening of live jazz from The Cafe Society Jazz Band in the Tithe Barn, from 7pm, with food and drinks from the menu.",
+   "src": "website",
+   "url": "https://kingscoteestate.com/pages/whats-on-1"
+  },
+  {
+   "slug": "heron-farm",
+   "start": "2027-01-09",
+   "end": "2027-01-09",
+   "when": "Sat 9 Jan",
+   "text": "The Breakfast Club launch: Heron Farm launches its Breakfast Club with a pancake offer on Saturday 9 January.",
+   "src": "website",
+   "url": "https://heron-farm.co.uk/news-events/events/"
+  },
+  {
+   "slug": "heron-farm",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "when": "Fri 22 Jan and Sat 23 Jan",
+   "text": "Curry Night: part of the Heron Farm Table Series, on Friday 22 and Saturday 23 January.",
+   "src": "website",
+   "url": "https://heron-farm.co.uk/news-events/events/"
+  },
+  {
+   "slug": "kenton-park-estate",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "when": "Fri 22 Jan",
+   "text": "Omakase coffee experience: billed as the ultimate coffee experience, at Kenton Park Estate. Several dates are listed.",
+   "src": "website",
+   "url": "https://www.kentonparkestate.com/event-list"
+  },
+  {
+   "slug": "kenton-park-estate",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "when": "Thu 28 Jan",
+   "text": "The Estate Gardening Club: a Thursday session at Kenton Park Estate. Tickets are listed on the estate’s events page.",
+   "src": "website",
+   "url": "https://www.kentonparkestate.com/event-list"
   }
  ]
 }
