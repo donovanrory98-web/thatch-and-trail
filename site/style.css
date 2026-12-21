@@ -978,3 +978,34 @@ table.cmp thead th{font-weight:700;font-size:.84rem;background:var(--chalk-2)}
 table.cmp tbody th a{color:var(--vine);font-weight:700}
 table.cmp td.dash{color:#A39C95}
 /* refine:end */
+
+/* Christmas 2026 hero (21 Dec 2026; take down 6 Jan 2027) */
+.xmas-home .warm-hero-photo img{filter:saturate(.92) contrast(1.05) brightness(.9);object-position:center 55%}
+.xmas-home .warm-hero-shade{background:linear-gradient(90deg,rgba(16,26,34,.84) 0%,rgba(22,34,44,.58) 44%,rgba(22,34,44,.10) 80%),linear-gradient(0deg,rgba(14,22,30,.35),rgba(255,255,255,0) 60%)}
+.xmas-home .hero-signoff em{color:#f1d9a6}
+.au-pill-xmas{background:#8f2a2a}
+.hero-credit{position:absolute;right:16px;bottom:10px;margin:0;font-size:.68rem;color:rgba(255,255,255,.72);z-index:2}
+.hero-credit a{color:inherit}
+.au-snow{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.au-snow i{position:absolute;top:-4%;width:6px;height:6px;border-radius:50%;background:#fff;opacity:0;animation:au-snowfall 16s linear infinite;filter:blur(.4px)}
+@keyframes au-snowfall{0%{transform:translate(0,0);opacity:0}8%{opacity:.85}50%{transform:translate(18px,55vh)}92%{opacity:.7}100%{transform:translate(-10px,110vh);opacity:0}}
+.au-snow .s1{left:3%;animation-delay:0s;width:5px;height:5px;animation-duration:14s}
+.au-snow .s2{left:9%;animation-delay:4s;width:4px;height:4px;animation-duration:17s}
+.au-snow .s3{left:15%;animation-delay:9s;width:6px;height:6px;animation-duration:12s}
+.au-snow .s4{left:21%;animation-delay:2s;width:3px;height:3px;animation-duration:19s}
+.au-snow .s5{left:28%;animation-delay:12s;width:5px;height:5px;animation-duration:14s}
+.au-snow .s6{left:34%;animation-delay:6s;width:4px;height:4px;animation-duration:12s}
+.au-snow .s7{left:41%;animation-delay:1s;width:6px;height:6px;animation-duration:17s}
+.au-snow .s8{left:47%;animation-delay:10s;width:3px;height:3px;animation-duration:14s}
+.au-snow .s9{left:53%;animation-delay:5s;width:5px;height:5px;animation-duration:12s}
+.au-snow .s10{left:59%;animation-delay:14s;width:4px;height:4px;animation-duration:19s}
+.au-snow .s11{left:65%;animation-delay:3s;width:6px;height:6px;animation-duration:14s}
+.au-snow .s12{left:71%;animation-delay:8s;width:3px;height:3px;animation-duration:12s}
+.au-snow .s13{left:77%;animation-delay:11s;width:5px;height:5px;animation-duration:17s}
+.au-snow .s14{left:83%;animation-delay:0.5s;width:4px;height:4px;animation-duration:14s}
+.au-snow .s15{left:89%;animation-delay:7s;width:6px;height:6px;animation-duration:12s}
+.au-snow .s16{left:95%;animation-delay:13s;width:3px;height:3px;animation-duration:19s}
+.au-snow .s17{left:38%;animation-delay:15s;width:4px;height:4px;animation-duration:14s}
+.au-snow .s18{left:62%;animation-delay:9.5s;width:5px;height:5px;animation-duration:17s}
+@media (prefers-reduced-motion:reduce){.au-snow{display:none}}
+@media (max-width:560px){.hero-credit{font-size:.6rem}}
