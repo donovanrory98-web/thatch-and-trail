@@ -918,6 +918,87 @@
    "text": "The Estate Gardening Club: a Thursday session at Kenton Park Estate. Tickets are listed on the estate’s events page.",
    "src": "website",
    "url": "https://www.kentonparkestate.com/event-list"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2026-12-21",
+   "end": "2026-12-24",
+   "when": "21 to 24 Dec",
+   "text": "Make your own Mereworth fizz: join the winemaker to disgorge, top up and cork your own bottle of sparkling wine to take home.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2026-12-27",
+   "end": "2026-12-30",
+   "when": "27 to 30 Dec",
+   "text": "Festive winery tours: a guided tour of the winery, a tutored tasting of three English sparkling wines and a mince pie, starting at 12 noon.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "when": "Sun 27 Dec",
+   "text": "Live music with Rachel Rivers: festive singing at the winery from 1pm to 3pm, free entry.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "when": "Mon 28 Dec",
+   "text": "Candle Lit Live Lounge: Rosie Carr on vocals and Paul Malsom on guitar, 5pm to 7pm, free entry.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "when": "Tue 29 Dec",
+   "text": "Festive piano at the winery: Pasqual plays from 1pm to 3pm, free entry.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "when": "Thu 31 Dec",
+   "text": "New Year’s Eve at Mereworth: a glass of their sparkling wine on arrival, then an evening of wine and food. Book a table.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "when": "Fri 12 Feb",
+   "text": "Miller and Moore pop up shop: preloved and vintage clothing at the winery from 5pm to 9pm, with cocktails and food. Free entry.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "mereworth-wines",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "when": "Thu 18 Feb",
+   "text": "Guided walk from Mereworth Wines: a five mile women’s group walk through orchards, fields and woods with MJ Outdoor Adventures, from 10am. Book ahead.",
+   "src": "website",
+   "url": "https://mereworth.co.uk/collections/events-and-experiences"
+  },
+  {
+   "slug": "langham-wine-estate",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "when": "Thu 24 Dec",
+   "text": "Christmas Eve Brunch: classic brunch dishes at Langham, with their wines by the glass or bottle and bottles to take home.",
+   "src": "website",
+   "url": "https://langhamwine.co.uk/event/christmas-eve-brunch/"
   }
  ]
 }
