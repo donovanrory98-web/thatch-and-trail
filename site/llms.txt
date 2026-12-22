@@ -122,3 +122,8 @@
 ## Optional
 - [Sitemap](https://thatchandtrail.com/sitemap.xml): every estate page is at https://thatchandtrail.com/v/<estate-name>
 - https://thatchandtrail.com/guide/which-sussex-vineyard : which Sussex vineyard to visit, by kind of day
+- https://thatchandtrail.com/guide/which-kent-vineyard
+- https://thatchandtrail.com/guide/which-hampshire-vineyard
+- https://thatchandtrail.com/guide/which-surrey-vineyard
+- https://thatchandtrail.com/guide/which-south-west-vineyard
+- https://thatchandtrail.com/guide/find-a-vineyard
