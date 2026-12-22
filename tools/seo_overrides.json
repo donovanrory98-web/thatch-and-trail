@@ -7,10 +7,10 @@
   "why": "~2,000 impr for UK-wide 'vineyard wedding venues' queries at 39-68 while the page was Sussex-only (Dec 2026 rebuild)"
  },
  "guide/vineyards-open-to-visit.html": {
-  "title": "Sussex Vineyard Tours & Tastings: 33 Open to Visit",
-  "description": "The 33 Sussex vineyards running regular public tours and wine tastings, with opening days, food, dogs and the nearest station. No waiting for an open day.",
-  "h1": "Sussex vineyard tours and tastings: 33 open to visit",
-  "why": "'sussex vineyards', 'wine tasting in sussex', 'sussex vineyard tours'; title said 32, page lists 33"
+  "title": "Sussex Vineyard Tours Compared: Prices, Days & Tastings",
+  "description": "Which Sussex vineyard tour should you book? 16 compared by price, from £20 to £50, with length, wines and days, plus 18 more you can visit.",
+  "h1": "Sussex vineyard tours and tastings, compared",
+  "why": "22 Dec 2026: rebuilt as a detailed comparison page (build_v58)"
  },
  "days/rother-weekend.html": {
   "title": "A Vineyard Weekend Near Rye: 3 Estates with Rooms",
@@ -27,15 +27,16 @@
   "why": "'vineyards near london by train' and 'kent vineyard tour without driving from london' at positions 9-11"
  },
  "guide/vineyards-with-accommodation.html": {
-  "description": "Shepherd's huts, Jacobean farmhouses, vineyard lodges and a converted hop barn: the 14 Sussex vineyards where you can stay the night on the estate.",
-  "title": "Sussex Vineyard Stays: 14 Vineyards with Accommodation",
-  "why": "~210 impr at 18-31",
-  "h1": "Sussex vineyard stays: vineyards with accommodation"
+  "description": "Sussex vineyards with accommodation, compared: lodges, shepherd’s huts, hop-barn rooms and a manor. Who each suits, published prices, dogs and dinner.",
+  "title": "Sussex Vineyard Stays: Which of 15 to Choose (2027)",
+  "why": "22 Dec 2026: rebuilt as a detailed comparison page (build_v58)",
+  "h1": "Sussex vineyard stays: which one to choose"
  },
  "guide/vineyards-with-restaurants.html": {
-  "description": "The 16 Sussex vineyards that serve food on site, 6 in East Sussex and 10 in West: Michelin-recommended dining rooms, tapas among the vines and cafés.",
-  "title": "Sussex Vineyards with Restaurants: 16 in East & West Sussex",
-  "why": "~250 impr at 10-29"
+  "description": "Which Sussex vineyard should you eat at? 13 compared on menus, prices, days and dogs, from a Michelin star to walk-in lunches. Checked December 2026.",
+  "title": "Sussex Vineyards with Restaurants: Which of 13 to Book",
+  "why": "22 Dec 2026: rebuilt as a detailed comparison page (build_v58)",
+  "h1": "Sussex vineyards with restaurants: which one to book"
  },
  "trail/chichester-petworth.html": {
   "description": "West Sussex at its most polished: luxury lodges, tasting terraces and boutique sparkling specialists between the Downs and the coast.",
@@ -175,10 +176,10 @@
   "why": "'vineyard/winery in sevenoaks' 82 impr at pos 27-29"
  },
  "trail/horsham-arun-valley.html": {
-  "title": "Horsham Vineyards: {n} to Visit Near Horsham & the Arun Valley",
+  "title": "Vineyards near Horsham: Which of 8 to Visit (2027)",
   "h1": "Vineyards near Horsham & the Arun Valley",
   "why": "~390 impr for horsham vineyard(s)/wine tasting horsham at 5.6-19; own the head term; 17 Dec: description names the estates and the cheapest verified tour (pos 10.8, 4.6% CTR)",
-  "description": "Eight vineyards near Horsham and Pulborough: Kinsbrook's £30 daily tours, Nutbourne's free vine trail, Nyetimber, Bolney and more, with the nearest station for each."
+  "description": "Eight vineyards near Horsham and Pulborough compared: Kinsbrook's £30 daily tours, Nutbourne's vine trail, Nyetimber, Bolney and more, with stations."
  },
  "near/horsham.html": {
   "title": "Every Vineyard Within 20 Miles of Horsham: {n} to Visit",

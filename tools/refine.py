@@ -20,7 +20,12 @@ NOINDEX_DIRS = ("near", "events")
 ROBOTS = '<meta name="robots" content="noindex,follow">'
 TODAY = datetime.date.today().isoformat()
 EXPIRED = re.compile(r'<div class="estate-answer" data-until="(\d{4}-\d{2}-\d{2})">(?:(?!</div>).)*</div>\s*', re.S)
-COLS = [("Tours & tastings", "Tours and tastings"), ("Food on site", "Food"), ("Stay on site", "Stay"), ("Dogs", "Dogs"), ("Nearest station", "Nearest station")]
+# each column takes the first of these At-a-glance rows the estate page has (pages word them differently)
+COLS = [(("Tours & tastings", "Public tours", "Guided tour & tasting", "Tour & Tasting", "Open Day Tours", "Tours", "Summer tours", "Tour pricing", "Wine experiences", "Tours and tastings", "Cellar door", "Wine flights"), "Tours and tastings"),
+        (("Food on site", "Food", "Café", "Café & shop"), "Food"), (("Stay on site", "Stay"), "Stay"), (("Dogs", "Dogs and children"), "Dogs"),
+        (("Nearest station", "Nearest stations", "Getting there", "By train", "Car-free"), "Nearest station")]
+def pick(f, keys):
+    return next((f[k] for k in keys if f.get(k) and not PENDING.search(f[k])), "")
 
 
 def strip_tags(s):
@@ -60,12 +65,12 @@ def hub_table(h):
         tw = re.search(r'<p class="vc-town">(.*?)</p>|<div class="ctown">(.*?)</div>', inner, re.S)
         name = strip_tags(next(g for g in nm.groups() if g)) if nm else slug
         town = strip_tags(next(g for g in tw.groups() if g)) if tw else ""
-        rows.append((slug, name, town, flags.get(slug, "vc-tag--v" in inner), f))
+        rows.append((slug, name, town, 'class="verified-note"' in open(p, encoding="utf-8").read(), f))
     if len(rows) < 3:
         return ""
     head = '<th scope="col">Vineyard</th><th scope="col">Checked with the estate</th>' + "".join(f'<th scope="col">{E(l)}</th>' for _, l in COLS)
     body = "".join(f'<tr><th scope="row"><a href="/v/{s}">{E(n)}</a><br><small>{E(t)}</small></th><td>{"Yes" if v else "From its website"}</td>'
-                   + "".join(f"<td>{E(f.get(k))}</td>" if f.get(k) and not PENDING.search(f.get(k, "")) else '<td class="dash">&ndash;</td>' for k, _ in COLS) + "</tr>"
+                   + "".join(f"<td>{E(pick(f, k))}</td>" if pick(f, k) else '<td class="dash">&ndash;</td>' for k, _ in COLS) + "</tr>"
                    for s, n, t, v, f in rows)
     return (f'<section class="wrap cmpsec" id="compare"><h2>Compare these {len(rows)} vineyards</h2>'
             '<p>Tours, food, rooms, dogs and the nearest station, as each estate told us or publishes it. A dash means we haven\'t confirmed it yet.</p>'
