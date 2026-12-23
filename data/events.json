@@ -999,6 +999,51 @@
    "text": "Christmas Eve Brunch: classic brunch dishes at Langham, with their wines by the glass or bottle and bottles to take home.",
    "src": "website",
    "url": "https://langhamwine.co.uk/event/christmas-eve-brunch/"
+  },
+  {
+   "slug": "rathfinny-wine-estate",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "when": "Thu 4 Feb",
+   "text": "Sip & Sketch: sketch the native wildlife found on the Rathfinny vineyard with an award-winning artist and enjoy a sparkling wine tasting.",
+   "src": "website",
+   "url": "https://rathfinnyestate.com/rathfinny-events/whats-on/"
+  },
+  {
+   "slug": "rathfinny-wine-estate",
+   "start": "2027-02-19",
+   "end": "2027-02-19",
+   "when": "Fri 19 Feb",
+   "text": "The Vintage Series, Cradle Valley Celebration Dinner: a four-course menu with optional wine pairings and a chance to try the new Cradle Valley Pinot Gris 2026 and Rosé 2025.",
+   "src": "website",
+   "url": "https://rathfinnyestate.com/rathfinny-events/whats-on/"
+  },
+  {
+   "slug": "silverhand-estate",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "when": "Fri 29 Jan",
+   "text": "A Taste of Royalty: two glasses of their KYNG in an intimate setting, 6.45pm to 8.45pm. Described as their most exclusive event to date and a reason to break Dry January a couple of days early.",
+   "src": "website",
+   "url": "https://silverhandestate.com/visit-us/"
+  },
+  {
+   "slug": "silverhand-estate",
+   "start": "2027-01-03",
+   "end": "2027-01-03",
+   "when": "Sun 3 Jan",
+   "text": "Luddesdown Court history tour: a tour of the Grade 1 listed manor house on the estate, with a glass of wine from their range. It runs on the first Sunday of every month and 2027 booking is open.",
+   "src": "website",
+   "url": "https://silverhandestate.com/visit-us/"
+  },
+  {
+   "slug": "silverhand-estate",
+   "start": "2027-02-07",
+   "end": "2027-02-07",
+   "when": "Sun 7 Feb",
+   "text": "Luddesdown Court history tour: a tour of the Grade 1 listed manor house on the estate, with a glass of wine from their range. It runs on the first Sunday of every month and 2027 booking is open.",
+   "src": "website",
+   "url": "https://silverhandestate.com/visit-us/"
   }
  ]
 }
