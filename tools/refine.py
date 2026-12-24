@@ -3,8 +3,9 @@
 1. No placeholder text on estate pages: drops FAQ answers that only say we're still confirming, and
    At-a-glance rows that say "Checking with the estate". Drops the "Also near here" links to /near/ pages.
 2. No FAQ structured data anywhere (Google retired FAQ rich results in 2026; real answers stay on the page).
-3. Thin page types stay up for visitors but leave Google's index: /near/<town> pages (no impressions in
-   13 weeks) and single event pages (the calendar is the page to rank). noindex,follow and out of the sitemap.
+3. Single event pages stay up for visitors but leave Google's index (the calendar is the page to rank):
+   noindex,follow and out of the sitemap. /near/<town> pages ARE indexed and in the sitemap: they were
+   wrongly taken out on 17 Dec 2026 and put back on 24 Dec, as they rank around 8th to 12th. Keep them in.
 4. County and region hubs, the Sussex trail pages and the day-out pages get a comparison table built
    from each estate's own At-a-glance facts.
 5. "What's on" boxes tagged data-until="YYYY-MM-DD" disappear from estate pages once that date has passed,
@@ -16,7 +17,7 @@ SITE = os.path.join(ROOT, "site")
 E = lambda s: html.escape(str(s), quote=True)
 FAQ_LD = re.compile(r'<script type="application/ld\+json"[^>]*>(?:(?!</script>).)*"FAQPage"(?:(?!</script>).)*</script>', re.S)
 PENDING = re.compile(r"still confirming|checking with the estate|check before you go\.$", re.I)
-NOINDEX_DIRS = ("near", "events")
+NOINDEX_DIRS = ("events",)
 ROBOTS = '<meta name="robots" content="noindex,follow">'
 TODAY = datetime.date.today().isoformat()
 EXPIRED = re.compile(r'<div class="estate-answer" data-until="(\d{4}-\d{2}-\d{2})">(?:(?!</div>).)*</div>\s*', re.S)
@@ -87,6 +88,8 @@ def run():
             h = clean_estate(h)
         if rel.split("/")[0] in NOINDEX_DIRS and ROBOTS not in h and "</head>" in h:
             h = h.replace("</head>", ROBOTS + "\n</head>", 1)
+        if rel.startswith("near/"):
+            h = h.replace(ROBOTS + "\n", "").replace(ROBOTS, "")
         hub = ('<article class="vcard"' in h or '<a class="card"' in h) and rel.endswith("index.html") and rel.count("/") == 1 and rel.split("/")[0] not in ("regions", "farms")
         trail = rel.startswith(("trail/", "days/")) and not rel.endswith("index.html")
         if hub or trail:
@@ -101,7 +104,12 @@ def run():
     sp = os.path.join(SITE, "sitemap.xml")
     if os.path.exists(sp):
         sm0 = sm = open(sp, encoding="utf-8").read()
-        sm = re.sub(r"<url>\s*<loc>[^<]*/(?:near|events)/[^<]*</loc>.*?</url>\s*", "", sm, flags=re.S)
+        sm = re.sub(r"<url>\s*<loc>[^<]*/events/[^<]*</loc>.*?</url>\s*", "", sm, flags=re.S)
+        for p in sorted(glob.glob(os.path.join(SITE, "near", "*.html"))):
+            slug = os.path.basename(p)[:-5]
+            loc = "https://thatchandtrail.com/near/" + ("" if slug == "index" else slug)
+            if "<loc>" + loc + "</loc>" not in sm:
+                sm = sm.replace("</urlset>", "<url><loc>" + loc + "</loc></url>\n</urlset>")
         if sm != sm0:
             open(sp, "w", encoding="utf-8").write(sm)
     css = os.path.join(SITE, "style.css")

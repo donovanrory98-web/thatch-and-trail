@@ -8,8 +8,8 @@ Every agent that changes this site follows these. They override any older instru
 4. No stock photos standing in for a real place, and no snow, lights or other seasonal decoration code. Real photos only with the owner's permission and a credit line.
 5. Facts only from the business itself, its official register, or named official statistics with the date. Never invent or estimate a figure.
 6. Don't hand-edit generated pages: change the data file or the build script, run the build, check two pages, then push once.
-7. tools/refine.py runs after tools/build_guides.py on every deploy. It removes FAQ markup and "still confirming" answers, keeps /near/ and single event pages out of Google's index, and builds the comparison table on every region hub from each estate's At-a-glance facts. Fill At-a-glance rows only with what the estate told us or publishes.
-8. Don't create new /near/<town> pages or new county "near" pages. Events still go into data/events.json for the calendars; single event pages are noindex automatically.
+7. tools/refine.py runs after tools/build_guides.py on every deploy. It removes FAQ markup and "still confirming" answers, keeps single event pages out of Google's index (/near/ pages must stay IN the index and sitemap), and builds the comparison table on every region hub from each estate's At-a-glance facts. Fill At-a-glance rows only with what the estate told us or publishes.
+8. Don't create new /near/<town> pages or new county "near" pages. Events still go into data/events.json for the calendars; single event pages are noindex automatically. (Existing /near/ pages stay indexed.)
 
 ## Which-vineyard guides and the finder (22 Dec 2026)
 guide/which-{sussex,kent,hampshire,surrey,south-west}-vineyard and guide/find-a-vineyard are built by _build/build_v58_which.py and build_v59_which_counties.py from the estate pages. After adding an estate or changing its At a glance facts, run build_v59 (it fails loudly if a Kent, Hampshire, Surrey or South West estate has no one-line pick), then check_site.py.
