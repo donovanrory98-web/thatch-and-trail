@@ -1044,6 +1044,69 @@
    "text": "Luddesdown Court history tour: a tour of the Grade 1 listed manor house on the estate, with a glass of wine from their range. It runs on the first Sunday of every month and 2027 booking is open.",
    "src": "website",
    "url": "https://silverhandestate.com/visit-us/"
+  },
+  {
+   "slug": "woodchester-valley",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "when": "Sun 17 Jan",
+   "text": "Vineyard Tour and Dog Walk: a welcome drink in the Tasting Room, a walk through the vines with your dog, then a flight of three wines. 11am; book ahead.",
+   "src": "website",
+   "url": "https://www.woodchestervalleyvineyard.co.uk/pages/book-your-visit"
+  },
+  {
+   "slug": "woodchester-valley",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "when": "Sun 21 Feb",
+   "text": "Vineyard Tour and Dog Walk: a welcome drink in the Tasting Room, a walk through the vines with your dog, then a flight of three wines. 11am; book ahead.",
+   "src": "website",
+   "url": "https://www.woodchestervalleyvineyard.co.uk/pages/book-your-visit"
+  },
+  {
+   "slug": "woodchester-valley",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "when": "Fri 29 Jan",
+   "text": "Fizz and Chips: a sparkling wine tasting followed by fish and chips from Simpson’s and a glass of sparkling to enjoy. Last Friday of the month, 6:30pm; book ahead.",
+   "src": "website",
+   "url": "https://www.woodchestervalleyvineyard.co.uk/pages/book-your-visit"
+  },
+  {
+   "slug": "woodchester-valley",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "when": "Fri 26 Feb",
+   "text": "Fizz and Chips: a sparkling wine tasting followed by fish and chips from Simpson’s and a glass of sparkling to enjoy. Last Friday of the month, 6:30pm; book ahead.",
+   "src": "website",
+   "url": "https://www.woodchestervalleyvineyard.co.uk/pages/book-your-visit"
+  },
+  {
+   "slug": "bocketts-farm-park",
+   "start": "2026-12-27",
+   "end": "2027-01-04",
+   "when": "27 Dec to 4 Jan",
+   "text": "Festive Farm Fun: animals to meet and feed, pig racing, pony and tractor rides, indoor soft play, the Giant Snow Globe, a craft corner and gingerbread decorating for each child.",
+   "src": "website",
+   "url": "https://www.bockettsfarm.co.uk/events"
+  },
+  {
+   "slug": "bocketts-farm-park",
+   "start": "2027-02-13",
+   "end": "2027-02-21",
+   "when": "13 to 21 Feb",
+   "text": "February Farming: the start of spring lambing at February half term, with Meet the Shepherd sessions daily and the Little Farmer stamp trail.",
+   "src": "website",
+   "url": "https://www.bockettsfarm.co.uk/events"
+  },
+  {
+   "slug": "westwell-wine-estates",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "when": "Tue 29 Dec",
+   "text": "Cellar Door open 12 to 3pm for drinks and wine shopping, before a winter break. It reopens on Saturday 23 January.",
+   "src": "website",
+   "url": "https://www.westwellwines.com/pages/events"
   }
  ]
 }
