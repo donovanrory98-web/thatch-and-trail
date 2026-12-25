@@ -13,3 +13,11 @@ Every agent that changes this site follows these. They override any older instru
 
 ## Which-vineyard guides and the finder (22 Dec 2026)
 guide/which-{sussex,kent,hampshire,surrey,south-west}-vineyard and guide/find-a-vineyard are built by _build/build_v58_which.py and build_v59_which_counties.py from the estate pages. After adding an estate or changing its At a glance facts, run build_v59 (it fails loudly if a Kent, Hampshire, Surrey or South West estate has no one-line pick), then check_site.py.
+
+## Pictures on every page (25 Dec 2026, Rory: "make the graphics for all the other sites much better and SEO friendly")
+tools/pictures.py runs last on every deploy. It puts the map on each page, gives the page its own share picture and lists the pictures in the sitemap. A new page gets a safe picture on its own.
+- After adding a vineyard or farm, or changing which vineyards a page lists, redraw its maps: `pip install --break-system-packages pillow numpy opencv-python-headless cairocffi pyproj`, then `python3 tools/maps.py`. It only redraws pages whose list has changed. Commit site/img/maps, site/img/share and data/pictures.json with the page.
+- A photo beats a map. When an estate sends a photo it has the right to share, add it the usual way with a credit and it becomes the share picture by itself.
+- Never use AI-made pictures of a place, and never put a pin on a home address.
+- Keep the credit "Contains OS data © Crown copyright and database right". It is a condition of using the maps.
+- Event and calendar pages use the area map, because their lists change every week.

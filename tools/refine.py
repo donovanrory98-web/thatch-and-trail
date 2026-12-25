@@ -9,7 +9,8 @@
 4. County and region hubs, the Sussex trail pages and the day-out pages get a comparison table built
    from each estate's own At-a-glance facts.
 5. "What's on" boxes tagged data-until="YYYY-MM-DD" disappear from estate pages once that date has passed,
-   so a page never advertises an event that has already happened. Tag dated boxes when you add them."""
+   so a page never advertises an event that has already happened. Tag dated boxes when you add them.
+6. The counts quoted at the top of hub and near pages are recounted from the vineyards on the page."""
 import datetime, glob, html, os, re, sys
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -78,12 +79,32 @@ def hub_table(h):
             f'<div class="cmpwrap" tabindex="0" role="region" aria-label="Vineyards compared"><table class="cmp"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div></section>')
 
 
+def true_counts(h, V):
+    """The numbers quoted on a hub page, recounted from the vineyards actually on it."""
+    d = re.search(r'id="hub-map-data">(.*?)</script>', h, re.S)
+    if not d:
+        return h
+    L = [s for s in re.findall(r'"s":"([a-z0-9-]+)"', d.group(1)) if s in V]
+    n, v = len(L), sum(V[s] for s in L)
+    m = re.search(r'<p class="lede">.*?</p>', h, re.S)
+    if m and v > 1 and n > 1:
+        p = re.sub(r"\b\d+(?=(?: of them)? (?:have confirmed|checked with the estate itself))", str(v), m.group(0))
+        p = re.sub(r'^(<p class="lede">)\d+(?= (?:vineyards|[A-Z][a-z]+ estates))', lambda x: x.group(1) + str(n), p)
+        p = re.sub(r"(?<=visitors: )\d+(?= estates)", str(n), p)
+        h = h.replace(m.group(0), p, 1)
+        h = re.sub(r"\d+( vineyards in [^<]{3,60}? welcome visitors, and )\d+(?= of them)", lambda x: str(n) + x.group(1) + str(v), h)
+    return h
+
+
 def run():
     changed = 0
+    V = {a: b == "true" for a, b in re.findall(r'\{"s":"([a-z0-9-]+)","n":[^}]*?"v":(true|false)', open(os.path.join(SITE, "index.html"), encoding="utf-8").read())}
     for p in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
         h0 = h = open(p, encoding="utf-8").read()
         rel = os.path.relpath(p, SITE).replace(os.sep, "/")
         h = FAQ_LD.sub("", h)
+        h = re.sub(r'<div class="crail">(?:&#8614;|↦)? ?Check(?:ing)? with the estate</div>\s*', "", h)
+        h = true_counts(h, V)
         if rel.startswith(("v/", "farms/")):
             h = clean_estate(h)
         if rel.split("/")[0] in NOINDEX_DIRS and ROBOTS not in h and "</head>" in h:

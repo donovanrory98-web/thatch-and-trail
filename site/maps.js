@@ -79,7 +79,13 @@
     var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = '/vendor/leaflet/leaflet.css'; document.head.appendChild(css);
     var js = document.createElement('script'); js.src = '/vendor/leaflet/leaflet.js'; js.onload = build; document.head.appendChild(js);
   }
-  if ('IntersectionObserver' in window) {
+  var live = document.querySelector('.tlive');
+  if (live && hubData && !ukData) {
+    // the picture is the map; the zoomable one only loads when somebody asks for it
+    live.addEventListener('click', function () {
+      var f = live.closest('.tmap'); f.querySelector('.tmap-f').hidden = true; el.hidden = false; live.hidden = true; load();
+    });
+  } else if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: '500px' });
     io.observe(el);
   } else { load(); }

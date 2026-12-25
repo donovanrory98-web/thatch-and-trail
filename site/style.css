@@ -1032,3 +1032,30 @@ table.cmp td.dash{color:#A39C95}
 .vl h3{margin:0 0 2px;font-size:1.12rem}.vl .fw{margin:0 0 6px;font-size:.93rem;opacity:.8}.vl dl{margin:0;font-size:.93rem;line-height:1.5}.vl dl div{margin-top:3px}.vl dt{display:inline;font-weight:700}.vl dt:after{content:": "}.vl dd{display:inline;margin:0}
 @media(max-width:700px){.vf{position:static}}
 /* find:end */
+/* map pictures */
+.tmap{margin:22px 0 34px;padding:0}
+.hubhead+.tmap{margin-top:6px}.lhead+.tmap{margin-top:26px}
+.tmap-f{position:relative;border-radius:10px;overflow:hidden;background:#d3dedc;border:1px solid var(--line)}
+.tmap-f picture,.tmap-f img{display:block;width:100%;height:auto}
+.tp{position:absolute;left:var(--x);top:var(--y);width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;z-index:1}
+.tp span{position:absolute;left:50%;bottom:calc(100% + 5px);transform:translateX(-50%);background:#2c2a24;color:#fffaf0;font:600 .84rem/1.25 'Karla','Helvetica Neue',Arial,sans-serif;padding:6px 10px;border-radius:5px;white-space:nowrap;opacity:0;pointer-events:none}
+.tp:hover,.tp:focus-visible{outline:3px solid #6b2234;outline-offset:-2px;background:rgba(255,250,240,.35);z-index:3}
+.tp:hover span,.tp:focus span{opacity:1}
+.tp-p{display:none}
+.tmap figcaption{margin:11px 0 0;font-size:.95rem;line-height:1.5;color:var(--flint-2);max-width:none}
+.tmap figcaption small{font-size:.8rem;color:#6b6154}
+.tlive{display:block;margin:12px 0 0;font:700 .95rem/1 'Karla','Helvetica Neue',Arial,sans-serif;color:#6b2234;background:none;border:1.5px solid #6b2234;border-radius:6px;padding:11px 15px;cursor:pointer}
+.tlive:hover{background:#6b2234;color:#fffaf0}
+.tmap .hub-map{margin:0;height:min(64vh,560px)}
+.tkey{margin:12px 0 0;font-size:.95rem}
+.tkey summary{cursor:pointer;font-weight:700;color:#6b2234;padding:6px 0}
+.tkey ol{margin:6px 0 0;padding:0 0 0 1.9em;columns:3 230px;column-gap:28px}
+.tkey li{margin:0 0 7px;break-inside:avoid;padding-left:3px}
+.tkey li::marker{color:#6b2234;font-weight:700}
+@media(max-width:640px){
+.tp{left:var(--p);top:var(--q)}.tp-d{display:none}.tp-p{display:block}
+.tkey ol{columns:2 140px;column-gap:18px}.tkey li a{display:inline-block;padding:3px 0}
+}
+main>.prose{max-width:1220px;margin:0 auto;padding-left:clamp(18px,4vw,38px);padding-right:clamp(18px,4vw,38px)}
+main>.prose>*{max-width:74ch}
+footer .legal-links{max-width:1220px;margin:0 auto!important;padding:0 clamp(18px,4vw,38px) 26px}
