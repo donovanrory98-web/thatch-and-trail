@@ -425,16 +425,25 @@
 /events/vineyard-tour-dog-walk-woodchester-valley-2027-01-17.html  /events/vineyard-tour-dog-walk-woodchester-valley-2027-01-17  301!
 /events/vineyard-tour-dog-walk-woodchester-valley-2027-02-21.html  /events/vineyard-tour-dog-walk-woodchester-valley-2027-02-21  301!
 /guide/lambing-days-at-farms.html  /guide/lambing-days-at-farms  301!
+/events/burns-night-supper-carlton-towers-2027-01-21.html  /events/burns-night-supper-carlton-towers-2027-01-21  301!
+/events/house-vineyard-cream-tea-tour-carlton-towers-2027-01-28.html  /events/house-vineyard-cream-tea-tour-carlton-towers-2027-01-28  301!
+/events/introduction-to-sourdough-workshop-carlton-towers-2027-02-06.html  /events/introduction-to-sourdough-workshop-carlton-towers-2027-02-06  301!
+/events/new-years-day-brunch-carlton-towers-2027-01-01.html  /events/new-years-day-brunch-carlton-towers-2027-01-01  301!
+/events/new-years-eve-party-carlton-towers-2026-12-31.html  /events/new-years-eve-party-carlton-towers-2026-12-31  301!
+/events/sunday-lunch-carlton-towers-2027-01-24.html  /events/sunday-lunch-carlton-towers-2027-01-24  301!
+/guide/burns-night-at-vineyards.html  /guide/burns-night-at-vineyards  301!
 # gone:start (written by build_guides.py)
 /events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
 /events/12-wines-of-christmas-tasting-bolney-2026-12-19  /v/bolney-wine-estate  301
 /events/bank-holiday-monday-opening-stanlake-park-2026-12-21  /v/stanlake-park  301
+/events/boxing-day-tour-tasting-festive-balfour-winery-2026-12-26  /v/balfour-winery  301
 /events/cellar-table-dinner-cooked-by-sugrue-south-downs-2026-12-18  /v/sugrue-south-downs  301
 /events/cellar-wine-tasting-lunch-denbies-2026-12-12  /v/denbies  301
 /events/chocolate-making-workshop-with-atelier-balfour-winery-2026-12-13  /v/balfour-winery  301
 /events/christmas-afternoon-teas-beacon-down-2026-12-11  /v/beacon-down-vineyard  301
 /events/christmas-carol-concert-kingscote-2026-12-19  /v/kingscote-estate  301
 /events/christmas-crafting-lanterns-cards-wroxham-barns-2026-12-19  /farms/wroxham-barns  301
+/events/christmas-day-lunch-balfour-winery-2026-12-25  /v/balfour-winery  301
 /events/christmas-eve-brunch-langham-2026-12-24  /v/langham-wine-estate  301
 /events/christmas-experience-wroxham-barns-2026-12-19  /farms/wroxham-barns  301
 /events/christmas-flower-arranging-kingscote-2026-12-20  /v/kingscote-estate  301
@@ -454,6 +463,7 @@
 /events/indepth-tasting-brecks-2026-12-12  /v/brecks-vineyard  301
 /events/indian-street-food-in-tasting-black-chalk-2026-12-18  /v/black-chalk  301
 /events/live-comedy-trenchmore-farm-2026-12-18  /farms/trenchmore-farm  301
+/events/live-music-with-rachel-rivers-mereworth-wines-2026-12-27  /v/mereworth-wines  301
 /events/make-your-own-fizz-mereworth-wines-2026-12-21  /v/mereworth-wines  301
 /events/pairing-menu-in-wine-library-denbies-2026-12-13  /v/denbies  301
 /events/santa-express-denbies-2026-12-12  /v/denbies  301
@@ -476,5 +486,4 @@
 /guide/vineyards-near-uckfield-station  /guide/vineyards-by-train  301
 /guide/whats-on-at-vineyards-cambridgeshire  /guide/whats-on  301
 /guide/whats-on-at-vineyards-surrey  /guide/whats-on  301
-/guide/whats-on-at-vineyards-yorkshire  /guide/whats-on  301
 # gone:end

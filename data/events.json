@@ -1107,6 +1107,60 @@
    "text": "Cellar Door open 12 to 3pm for drinks and wine shopping, before a winter break. It reopens on Saturday 23 January.",
    "src": "website",
    "url": "https://www.westwellwines.com/pages/events"
+  },
+  {
+   "slug": "carlton-towers",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "when": "Thu 31 Dec",
+   "text": "New Year’s Eve Party at Carlton Towers: a glass of fizz by the open fire, a candlelit three-course dinner in the state rooms, live bagpipes at midnight and dancing until 1am. Arrival 7pm, black tie suggested.",
+   "src": "website",
+   "url": "https://www.carltontowers.co.uk/events-2"
+  },
+  {
+   "slug": "carlton-towers",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "when": "Fri 1 Jan",
+   "text": "New Year’s Day Brunch: a relaxed one-course brunch in the state rooms overlooking 250 acres of Yorkshire parkland, with table times from 11am to 1pm and coffee by the open fire.",
+   "src": "website",
+   "url": "https://www.carltontowers.co.uk/events-2"
+  },
+  {
+   "slug": "carlton-towers",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "when": "Thu 21 Jan",
+   "text": "Burns Night Supper: bagpipes on arrival, a four-course candlelit dinner in the state rooms, the haggis piped in and a DJ until midnight. Arrival 7pm.",
+   "src": "website",
+   "url": "https://www.carltontowers.co.uk/events-2"
+  },
+  {
+   "slug": "carlton-towers",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "when": "Sun 24 Jan",
+   "text": "Sunday Lunch: a three-course lunch in the state rooms, freshly prepared by the in-house chef, from 12.30pm to 2.30pm.",
+   "src": "website",
+   "url": "https://www.carltontowers.co.uk/events-2"
+  },
+  {
+   "slug": "carlton-towers",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "when": "Thu 28 Jan",
+   "text": "House, Vineyard & Cream Tea Tour: a guided historic tour of the stately home, its interiors and its stories, 10am to noon.",
+   "src": "website",
+   "url": "https://www.carltontowers.co.uk/events-2"
+  },
+  {
+   "slug": "carlton-towers",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "when": "Sat 6 Feb",
+   "text": "An Introduction to Sourdough Workshop: a half day masterclass in the Cooks Kitchen with Luke’s Bakery, for all abilities. You bake your own loaf and take it home with some starter; lunch is provided. 10am to 4pm.",
+   "src": "website",
+   "url": "https://www.carltontowers.co.uk/events-2"
   }
  ]
 }
