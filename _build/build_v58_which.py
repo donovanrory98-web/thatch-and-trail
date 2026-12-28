@@ -61,11 +61,14 @@ TOUR = [  # price sort, slug, price, length, what, when
  (23, 'charles-palmer-vineyards', '£23', 'Ask', 'Winery tour and three wines (£28 for four, £33 with cheese)', 'Wed–Sat 11am; longer tastings to Sunday'),
  (25, 'sedlescombe-organic', '£25', 'Ask', 'Tour and tutored tasting; children go along at no charge', 'Changes with the season'),
  (25.1, 'highweald-wine-estate', '£25', '90 min', 'Four wines; £35 for two hours with the winemaker and cheese', 'Fri–Sun from 5 March 2027: check dates'),
+ (27.5, 'court-garden-vineyard', '£27.50', 'Morning or afternoon', 'Four sparkling wines; £37.50 with four wines and four cheeses', 'April–October'),
  (30, 'artelium-wine-estate', '£30', '1½–2 hrs', 'Vines, sculpture and three wines; dogs can come', 'Fri–Sun'),
  (30.1, 'kinsbrook-vineyard', '£30', '1½–2 hrs', 'Welcome glass, three wines and a small plate', 'Daily, 11am'),
  (30.2, 'mousehall-distillery-and-vineyard', '£30', '90 min', 'Tidebrook wines; £40 to add the spirits', 'Wed, Fri and Sat, by appointment'),
  (30.3, 'roebuck-estates', '£30 in 2027', 'Ask', 'Small groups, dogs welcome on a lead', 'May–September'),
  (30.4, 'bolney-wine-estate', '£30, or £40 Fri–Sun', '90 min up', 'Wine pairing tour and tasting; over-18s', 'Daily, book ahead'),
+ (30.5, 'wiston-estate', '£30', '90 min', 'The winery and four wines, all under cover; over-18s', 'Wed–Sun, fewer in winter'),
+ (32, 'albourne-estate', '£64 for two, as a voucher', '1 hr 45', 'Four wines with Sussex cheeses, 22 people at most', 'Most Saturdays, May–September; Sundays in July and August'),
  (35, 'ridgeview-wine-estate', '£35', '90 min', 'Winery, cellar and four wines; £20 for the tasting alone', 'All year'),
  (35.1, 'nutbourne-vineyard', '£35', 'Morning', 'Coffee and cake, alpacas, winery and tasting', 'Saturdays, 17 April–25 September 2027'),
  (36.5, 'leonardslee-wine-estate', '£36.50', 'Ask', 'Round the vines by electric buggy, then a tasting', 'Wed–Sun, noon (3pm too, April–October)'),
@@ -127,7 +130,7 @@ def table(cap, heads, rows):
     return (f'<div class="cmpwrap" tabindex="0" role="region" aria-label="{E(cap)}"><table class="cmp"><thead><tr>' + ''.join(f'<th scope="col">{E(h)}</th>' for h in heads)
             + '</tr></thead><tbody>' + ''.join('<tr><th scope="row">' + r[0] + '</th>' + ''.join(f'<td>{E(c)}</td>' for c in r[1:]) + '</tr>' for r in rows) + '</tbody></table></div>')
 def faq(qs): return '<h2>Common questions</h2>' + ''.join(f'<h3>{E(q)}</h3><p>{X(a)}</p>' for q, a in qs)
-def src(what='each estate’s own website'): return f'<p class="wsrc">Prices, days and hours come from {what}, read on {CHK}, or from what the estate told us. They change with the season, so check before you travel.</p>'
+def src(what='each estate’s own website'): return f'<p class="wsrc">Prices, days and hours come from {what}, read between 22 and 28 December 2026, or from what the estate told us. They change with the season, so check before you travel.</p>'
 def block(slug, prose, url, link): return f'<article class="wblock" id="{slug}"><h3>{L(slug)}</h3><p>{X(prose)}</p><p class="wgo"><a href="/v/{slug}">Everything about a visit</a> <a href="{url}" rel="noopener">{E(link)}</a></p></article>'
 
 def rebuild(path, title, desc, h1, lede, body, names, crumb):
@@ -137,18 +140,18 @@ def rebuild(path, title, desc, h1, lede, body, names, crumb):
     for k in ('name="description"', 'property="og:description"'): head = re.sub(r'<meta content="[^"]*" ' + k + '/>', lambda m: f'<meta content="{d}" {k}/>', head)
     head = re.sub(r'<meta content="[^"]*" property="og:title"/>', lambda m: f'<meta content="{t}" property="og:title"/>', head)
     head = re.sub(r'<link href="[^"]*" rel="canonical"/>', f'<link href="{url}" rel="canonical"/>', head); head = re.sub(r'<meta content="[^"]*" property="og:url"/>', f'<meta content="{url}" property="og:url"/>', head)
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "description": desc, "url": url, "dateModified": "2026-12-22", "mainEntity": {"@type": "ItemList", "numberOfItems": len(names), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": N[s], "url": "https://thatchandtrail.com/v/" + s} for i, s in enumerate(names)]}},
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "description": desc, "url": url, "dateModified": "2026-12-28", "mainEntity": {"@type": "ItemList", "numberOfItems": len(names), "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": N[s], "url": "https://thatchandtrail.com/v/" + s} for i, s in enumerate(names)]}},
           {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Sussex vineyards", "item": "https://thatchandtrail.com/sussex/"}, {"@type": "ListItem", "position": 2, "name": crumb, "item": url}]}]
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>', head, count=1, flags=re.S)
     main = (f'<main id="main">\n<div class="wrap">\n<nav aria-label="Breadcrumb" class="crumb"><a href="/sussex/">Sussex vineyards</a> <i>/</i> <span aria-current="page">{E(crumb)}</span></nav>\n'
-            f'<div class="hubhead">\n<p class="eyebrow">Checked {CHK}</p>\n<h1>{E(h1)}</h1>\n<p class="lede">{X(lede)}</p>\n</div>\n<section class="prose wide">\n{body}\n</section>\n</div>\n')
+            f'<div class="hubhead">\n<p class="eyebrow">Checked December 2026</p>\n<h1>{E(h1)}</h1>\n<p class="lede">{X(lede)}</p>\n</div>\n<section class="prose wide">\n{body}\n</section>\n</div>\n')
     wr(path, head + main + foot)
 
 # ---------------- food
 ftab = [(L(s) + f'<br><small>{E(pl)}</small>',) + t for s, _, pl, t, _, _ in FOOD]
 fb = lambda side: ''.join(block(s, p, u, 'Menus and booking') for s, sd, _, _, p, u in FOOD if sd == side)
-rebuild('guide/vineyards-with-restaurants.html', 'Sussex Vineyards with Restaurants: Which of the 13 to Book',
- 'Which Sussex vineyard should you eat at? 13 compared on menus, prices, days, evenings and dogs, from a Michelin star to walk-in lunches. Checked December 2026.',
+rebuild('guide/vineyards-with-restaurants.html', 'Sussex Vineyards with Restaurants: Which of 13 to Book',
+ 'Which Sussex vineyard should you eat at? 13 compared on menus, prices, days and dogs, from a Michelin star to walk-in lunches. Checked December 2026.',
  'Sussex vineyards with restaurants: which one to book',
  'Thirteen Sussex vineyards will feed you properly, from a Michelin-starred tasting menu to a platter you can walk in for on a Tuesday. Here is what each one serves, when it opens, what it costs where the estate says, and which suits the day you have in mind.',
  '<h2>Which one should you book?</h2>' + picks([
@@ -173,7 +176,7 @@ rebuild('guide/vineyards-with-restaurants.html', 'Sussex Vineyards with Restaura
 # ---------------- stays
 stab = [(L(s), k, sl, pr, dg) for s, k, sl, pr, dg, _, _ in STAY]
 rebuild('guide/vineyards-with-accommodation.html', 'Sussex Vineyard Stays: Which of 15 to Choose (2027)',
- 'Sussex vineyards with accommodation, compared: lodges, shepherd’s huts, hop-barn rooms and a manor. Who each suits, prices where published, dogs and dinner.',
+ 'Sussex vineyards with accommodation, compared: lodges, shepherd’s huts, hop-barn rooms and a manor. Who each suits, published prices, dogs and dinner.',
  'Sussex vineyard stays: which one to choose',
  'Stay the night and nobody has to drive home. Fifteen Sussex vineyards have somewhere to sleep, from a glass cabin on a lake to two wings of a 16th-century manor. Here’s who each one suits.',
  '<h2>Which stay suits you?</h2>' + picks([
@@ -195,18 +198,20 @@ rebuild('guide/vineyards-with-accommodation.html', 'Sussex Vineyard Stays: Which
 # ---------------- tours
 old = rd('guide/vineyards-open-to-visit.html'); open_ = list(dict.fromkeys(re.findall(r'class="card"[^>]*href="/v/([a-z0-9-]+)"', old))) or json.loads(open(ROOT + '/_build/v58_open.json').read())
 open(ROOT + '/_build/v58_open.json', 'w').write(json.dumps(open_))
+NUM = {16: 'Sixteen', 17: 'Seventeen', 18: 'Eighteen', 19: 'Nineteen', 20: 'Twenty', 21: 'Twenty-one', 22: 'Twenty-two'}
 ttab = [(L(s), p, ln, w, wh) for _, s, p, ln, w, wh in sorted(TOUR)]
 rest = [s for s in open_ if s not in {t[1] for t in TOUR}]
 nt = len(set(open_) | {t[1] for t in TOUR})
 rebuild('guide/vineyards-open-to-visit.html', f'Sussex Vineyard Tours Compared: Prices, Days & Tastings',
- f'Which Sussex vineyard tour should you book? 16 compared by price, from £20 to £50, with length, wines and days, plus {len(rest)} more that open to visitors.',
+ f'Which Sussex vineyard tour should you book? {len(TOUR)} compared by price, from £20 to £50, with length, wines and days, plus {len(rest)} more you can visit.',
  'Sussex vineyard tours and tastings, compared',
- f'Sixteen Sussex vineyards publish a tour price, from £20 to £50 a head. Here they are in order, with what you get for it, followed by {len(rest)} more you can visit.',
+ f'{NUM[len(TOUR)]} Sussex vineyards publish a tour price, from £20 to £50 a head. Here they are in order, with what you get for it, followed by {len(rest)} more you can visit.',
  '<h2>Which tour should you book?</h2>' + picks([
   ('Best value:', '[tinwood-estate|Tinwood], £21 for 90 minutes and three sparkling wines, every day.'),
   ('With the owners:', '[beacon-down-vineyard|Beacon Down], £20, where the couple who planted the vines show you round.'),
   ('In a small group:', '[tillingham-estate|Tillingham] takes seven at most, and [sugrue-south-downs|Sugrue South Downs] eight.'),
-  ('In winter:', '[tinwood-estate|Tinwood], [ridgeview-wine-estate|Ridgeview], [rathfinny-wine-estate|Rathfinny], [kinsbrook-vineyard|Kinsbrook], [sugrue-south-downs|Sugrue South Downs] and [ambriel-redfold-vineyards|Ambriel] all keep going.'),
+  ('In winter:', '[wiston-estate|Wiston], where the whole tour is under cover, or [tinwood-estate|Tinwood], [ridgeview-wine-estate|Ridgeview], [rathfinny-wine-estate|Rathfinny], [kinsbrook-vineyard|Kinsbrook], [sugrue-south-downs|Sugrue South Downs] and [ambriel-redfold-vineyards|Ambriel] all keep going.'),
+  ('In a wheelchair:', '[wiston-estate|Wiston], where the tour is fully accessible, with lifts.'),
   ('With children:', '[sedlescombe-organic|Sedlescombe] and [kinsbrook-vineyard|Kinsbrook] welcome them on tours. [bolney-wine-estate|Bolney] is strictly over-18s.'),
   ('With a dog:', '[artelium-wine-estate|Artelium], [beacon-down-vineyard|Beacon Down], [roebuck-estates|Roebuck], [tinwood-estate|Tinwood] and [kinsbrook-vineyard|Kinsbrook].'),
   ('Just a tasting:', 'walk in for a £15 flight at [leonardslee-wine-estate|Leonardslee] or [tillingham-estate|Tillingham], or book the £20 tasting at [ridgeview-wine-estate|Ridgeview].')])

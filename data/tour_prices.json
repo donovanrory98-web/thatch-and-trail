@@ -1,0 +1,72 @@
+{
+ "about": "Tour and tasting prices printed on each estate's own website. Used by _build/build_v60_prices.py. Re-read the source page before changing a price, and change checked at the same time.",
+ "checked": "28 December 2026",
+ "estates": {
+  "court-garden-vineyard": {
+   "source": "https://courtgarden.com/vineyard-tours/",
+   "rows": [["Vineyard and Sparkling Wine Tour, with four sparkling wines", "from £27.50pp"], ["Wines & Cheese Vineyard Tour, with four wines and four cheeses", "from £37.50pp"], ["Autumn & Winter Winery Experience, with a vermouth spritz", "£27.50pp"]],
+   "glance": {"Tours & tastings": "From £27.50pp, April–October; winery experience to end of March", "Nearest station": "Hassocks (40 min walk) or Burgess Hill (10 min taxi)"},
+   "faq": ["How much is a tour at Court Garden?", "From £27.50 a person for the Vineyard and Sparkling Wine Tour, which ends with four of its sparkling wines. The Wines & Cheese Vineyard Tour is from £37.50 and comes with two sparkling wines, two still wines and four cheeses. There’s also a self-guided picnic tour, with half a bottle of sparkling wine between two."],
+   "replace": [["Nearest station: <strong>Hassocks</strong>. Sussex vineyards sit down winding lanes, so check parking and access with the estate if you’re not driving.", "Take a <strong>10-minute taxi from Burgess Hill</strong>, or walk from <strong>Hassocks</strong> in about 40 minutes. Ring the estate first and it’ll tell you the shortcut away from the main road. There’s plenty of room to park."], ["Hassocks. It’s not a walk, so allow for a taxi from the platform.", "Hassocks, about 40 minutes on foot. Or take a 10-minute taxi from Burgess Hill."]],
+   "desc": "Court Garden, Ditchling: sparkling wine tours from £27.50, wine and cheese tours from £37.50, a winter winery experience and summer picnics. How to get there."
+  },
+  "artelium-wine-estate": {
+   "source": "https://www.artelium.com/tours-tastings",
+   "rows": [["Tour and tasting, 1½ to 2 hours, with three wines", "£30pp"], ["Private tour", "ask the estate"]],
+   "glance": {"Tours & tastings": "£30pp, 1½–2 hrs, three wines; 11am in winter, Thu–Sun 11, 1 and 3 in summer"},
+   "faq": ["How much is a tour at Artelium, and how long does it take?", "£30 a person. Allow two hours: about 40 minutes among the vines and the art, then up to an hour in the tasting room with three wines. Food isn’t included, so book the Artelium Kitchen separately. You can also just turn up for a tasting, but book if there are more than four of you."],
+   "replace": [],
+   "desc": "Artelium, near Ditchling: £30 vineyard tours with three wines, art among the vines, and lunch or dinner in its own kitchen. Open Friday to Sunday in winter."
+  },
+  "ridgeview-wine-estate": {
+   "source": "https://www.ridgeview.co.uk/visit/tours-and-tastings/",
+   "rows": [["Signature Tour & Tasting, 1½ hours, four wines", "£35pp"], ["Discovery Wine Tasting, 45 minutes, six wines", "£20pp"], ["Discovery Vineyard Walk & Tasting, 1 hour, three wines", "£25pp"], ["Ridgeview Reserve Experience, 2 hours, six wines with Sussex cheeses", "£65pp"]],
+   "glance": {"Tours": "£35pp, 1½ hrs, four wines · 18+ · all year", "Tastings": "£20pp, 45 minutes, six wines; walk-ins if there’s room"},
+   "faq": ["How much is a tour at Ridgeview?", "The Signature Tour & Tasting is £35 a person for an hour and a half, with four wines. A 45-minute tasting without the tour is £20, a guided vineyard walk with three wines is £25, and the two-hour Reserve Experience with Sussex cheeses is £65."],
+   "replace": [],
+   "desc": "Ridgeview, Ditchling: £35 winery tours, £20 tastings and £25 vineyard walks, with a restaurant over the vines and free parking. Ten minutes from Burgess Hill."
+  },
+  "bolney-wine-estate": {
+   "source": "https://bolneywineestate.com/plan-your-visit/",
+   "rows": [["Wine Pairing Tour & Tasting, 90 minutes, food with every wine, Monday to Thursday", "£30pp"], ["The same tour, Friday to Sunday", "£40pp"], ["Bolney Experience, 3 hours with a mezze board, Monday to Thursday", "£60pp"], ["The same, Friday to Sunday", "£70pp"], ["Cellar Door tasting, 30 minutes, 11am daily", "£20pp"]],
+   "glance": {"Tour pricing": "£30pp Mon–Thu, £40pp Fri–Sun, 90 minutes, food with every wine", "Drop-in tasting": "Cellar Door from £20pp, 11am daily"},
+   "faq": null,
+   "replace": [],
+   "desc": "Bolney Wine Estate: 90-minute tours at £30 Monday to Thursday or £40 at weekends, £20 cellar door tastings, a daily café, a restaurant and free grounds to walk."
+  },
+  "leonardslee-wine-estate": {
+   "source": "https://shop.leonardslee.co.uk/pages/tasting-experiences",
+   "rows": [["Estate Buggy Tour, 12pm Wednesday to Sunday", "£36.50pp"], ["Brunch Club, 2 to 3 hours, with a vineyard tour and tasting", "£59.50pp"], ["Buggy Tour and Sabrage", "£69pp"], ["Evening Experience, tasting and three-course dinner, 5pm Wednesday to Saturday", "£59pp"], ["From Gardens to Glass, 10am Thursday to Sunday", "£65pp"], ["Tale of the Swallow, 1.30pm and 3pm Thursday to Sunday", "£45pp"], ["Walk-in wine flight, daily from 11am", "from £15pp"]],
+   "glance": {"Wine experiences": "Buggy tour £36.50pp · Brunch Club £59.50pp · Gardens to Glass £65pp"},
+   "faq": null,
+   "replace": [
+    ["<h3>Brunch, Tour &amp; Tasting — and the golf buggy</h3>", "<h3>The electric golf buggy, £36.50pp</h3>"],
+    ["<p>The estate’s pick for a first visit is the <strong>Brunch, Tour &amp; Tasting at Leonardslee Wine Estate (£49.50pp)</strong>. Vineyards surrounded by forest are rare enough on their own — but you also <strong>drive your own electric golf buggy out to the vines</strong>, which is genuinely unlike anywhere else in Sussex.</p>", "<p>Vineyards surrounded by forest are rare enough, and here you <strong>drive your own electric golf buggy out to the vines</strong>. The <strong>Estate Buggy Tour</strong> runs at <strong>12pm, Wednesday to Sunday</strong>, with an extra one at 3pm from April to October.</p>\n</div>\n<div class=\"estate-answer\">\n<span>With brunch</span>\n<h3>The Brunch Club, £59.50pp</h3>\n<p>A glass of Brut Rosé, a guided tour of the vines at midday and a tutored tasting. It runs <strong>Wednesday to Sunday</strong> and takes <strong>two to three hours</strong>.</p>"],
+    ["<h3>The Gardens to Glass Tour — £65pp</h3>", "<h3>From Gardens to Glass, £65pp</h3>"],
+    ["pairing the historic gardens with the wine. The <strong>Gardens themselves", "pairing the historic gardens with the wine at <strong>10am, Thursday to Sunday</strong>. The <strong>Gardens themselves"],
+    ["Two signature experiences: the Brunch, Tour and Tasting at Leonardslee Wine Estate at £49.50 per person, and the Gardens to Glass Tour at Leonardslee Lakes and Gardens at £65 per person.", "The Estate Buggy Tour is £36.50 a person, the Brunch Club is £59.50 and From Gardens to Glass, over at the Gardens, is £65. An evening tasting with a three-course dinner is £59. You can also walk in for a wine flight, from £15."]
+   ],
+   "desc": "Leonardslee, Horsham: £36.50 vineyard buggy tours, £59.50 Brunch Club, £65 Gardens to Glass, two hotels, a Michelin-starred restaurant and gardens open daily."
+  },
+  "wiston-estate": {
+   "source": "https://www.wistonestate.com/product/the-wiston-tour-and-tasting/",
+   "rows": [["Winery tour and tasting, 1½ hours, four wines", "£30pp"], ["Cellar Door counter tasting", "£10pp"], ["The same, if you buy a bottle", "free"]],
+   "glance": {"Tours & tastings": "£30pp, 1½ hrs, four wines · Wed–Sun · book ahead"},
+   "faq": null,
+   "replace": [["The standard tour and tasting is £30 per person. For just a taste,", "The standard tour and tasting is £30 per person for an hour and a half, with four wines. It’s for over-18s, all under cover, and fully accessible in a wheelchair. There are fewer tours from October to March. For just a taste,"]],
+   "desc": "Wiston Estate, West Sussex: £30 winery tours with four wines, £10 cellar door tastings, the Chalk restaurant and 58km of footpaths. Open Wednesday to Sunday."
+  },
+  "albourne-estate": {
+   "source": "https://albourneestate.co.uk/visit-us/vineyard-tour-and-wine-tasting/",
+   "rows": [["Vineyard tour and tasting for two, bought as a voucher", "from £64"], ["Vineyard Trail, with a map from the Tasting Room", "free"]],
+   "glance": {"Tours & tastings": "11am and 2pm most Saturdays, May–September; 2pm Sundays in July and August"},
+   "faq": ["What do you get on a tour at Albourne Estate?", "It takes about an hour and three quarters. You go round the vineyard and winery, then taste four wines matched with Sussex cheeses: a sparkling, two still wines and the estate’s vermouth. There are never more than 22 people. It’s for over-18s, and the ground’s rough, so wear sensible shoes."],
+   "replace": [
+    ["<p style=\"margin:0\">Open to visitors for tours and tastings. <strong>Sat/Sun mornings (summer).</strong></p>", "<p style=\"margin:0\">Tours run at <strong>11am and 2pm on most Saturdays from May to September</strong>, and at <strong>2pm on Sundays in July and August</strong>. They end with four wines and Sussex cheeses. On selected summer weekends there’s also a guided tasting of five wines, without the tour, and you can walk the Vineyard Trail on your own.</p>"],
+    ["Open to visitors for tours and tastings. Sat/Sun mornings (summer).</p>", "Yes. Tours run at 11am and 2pm on most Saturdays from May to September, and at 2pm on Sundays in July and August. The Vineyard Trail is self-guided, with a map from the Tasting Room.</p>"],
+    ["Hassocks (10 min). It's not a walk — allow for a taxi from the platform.", "Hassocks, about 10 minutes away by taxi."]
+   ],
+   "desc": "Albourne Estate, near Hassocks: summer Saturday tours with four wines and Sussex cheeses, guided tastings of five wines, and a free vineyard trail to walk."
+  }
+ }
+}
