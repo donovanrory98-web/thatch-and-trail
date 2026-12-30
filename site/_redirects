@@ -432,11 +432,21 @@
 /events/new-years-eve-party-carlton-towers-2026-12-31.html  /events/new-years-eve-party-carlton-towers-2026-12-31  301!
 /events/sunday-lunch-carlton-towers-2027-01-24.html  /events/sunday-lunch-carlton-towers-2027-01-24  301!
 /guide/burns-night-at-vineyards.html  /guide/burns-night-at-vineyards  301!
+/events/burns-night-2027-denbies-2027-01-23.html  /events/burns-night-2027-denbies-2027-01-23  301!
+/events/cellar-door-reopens-henners-2027-01-14.html  /events/cellar-door-reopens-henners-2027-01-14  301!
+/events/fear-faithful-denbies-2027-02-20.html  /events/fear-faithful-denbies-2027-02-20  301!
+/events/public-tours-kinsbrook-2027-01-03.html  /events/public-tours-kinsbrook-2027-01-03  301!
+/events/reopens-for-season-highweald-2027-03-05.html  /events/reopens-for-season-highweald-2027-03-05  301!
+/events/winter-wine-masterclass-finishing-touch-dunesforde-2027-03-06.html  /events/winter-wine-masterclass-finishing-touch-dunesforde-2027-03-06  301!
+/events/wset-level-1-course-wine-gusbourne-2027-02-21.html  /events/wset-level-1-course-wine-gusbourne-2027-02-21  301!
 # gone:start (written by build_guides.py)
 /events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
 /events/12-wines-of-christmas-tasting-bolney-2026-12-19  /v/bolney-wine-estate  301
 /events/bank-holiday-monday-opening-stanlake-park-2026-12-21  /v/stanlake-park  301
+/events/bank-holiday-monday-opening-stanlake-park-2026-12-28  /v/stanlake-park  301
 /events/boxing-day-tour-tasting-festive-balfour-winery-2026-12-26  /v/balfour-winery  301
+/events/candle-lit-live-lounge-mereworth-wines-2026-12-28  /v/mereworth-wines  301
+/events/cellar-door-open-12-to-westwells-2026-12-29  /v/westwell-wine-estates  301
 /events/cellar-table-dinner-cooked-by-sugrue-south-downs-2026-12-18  /v/sugrue-south-downs  301
 /events/cellar-wine-tasting-lunch-denbies-2026-12-12  /v/denbies  301
 /events/chocolate-making-workshop-with-atelier-balfour-winery-2026-12-13  /v/balfour-winery  301
@@ -458,6 +468,7 @@
 /events/festive-fizz-bailey-hills-2026-12-12  /v/bailey-hills  301
 /events/festive-fizz-bailey-hills-2026-12-19  /v/bailey-hills  301
 /events/festive-fridays-bolney-2026-12-18  /v/bolney-wine-estate  301
+/events/festive-piano-winery-mereworth-wines-2026-12-29  /v/mereworth-wines  301
 /events/game-dinner-balfour-winery-2026-12-17  /v/balfour-winery  301
 /events/gin-in-vines-denbies-2026-12-17  /v/denbies  301
 /events/indepth-tasting-brecks-2026-12-12  /v/brecks-vineyard  301

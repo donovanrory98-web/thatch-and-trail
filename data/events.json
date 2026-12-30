@@ -1161,6 +1161,69 @@
    "text": "An Introduction to Sourdough Workshop: a half day masterclass in the Cooks Kitchen with Luke’s Bakery, for all abilities. You bake your own loaf and take it home with some starter; lunch is provided. 10am to 4pm.",
    "src": "website",
    "url": "https://www.carltontowers.co.uk/events-2"
+  },
+  {
+   "slug": "denbies",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "when": "Sat 23 Jan",
+   "text": "Burns Night 2027: a celebration of Robbie Burns that starts in the Denbies cellar, then dinner and Scottish dancing until midnight in the Conservatory Atrium and Garden Room. Sparkling wine on arrival, a three-course meal, live bagpipes and a ceilidh band with a caller.",
+   "src": "website",
+   "url": "https://www.denbies.co.uk/pages/events-calendar"
+  },
+  {
+   "slug": "denbies",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "when": "Sat 20 Feb",
+   "text": "Fear the Faithful: an immersive strategy dining experience. A three-course dinner with secret roles, challenges, accusations and votes played out between courses.",
+   "src": "website",
+   "url": "https://www.denbies.co.uk/pages/events-calendar"
+  },
+  {
+   "slug": "dunesforde",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "when": "Sat 6 Mar",
+   "text": "Winter Wine Masterclass, The Finishing Touch: a look at dosage, the final decision in traditional-method sparkling winemaking, and how sweetness, acidity and balance interact. 2pm.",
+   "src": "website",
+   "url": "https://www.dunesforde.com/events"
+  },
+  {
+   "slug": "gusbourne-estate",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "when": "Sun 21 Feb",
+   "text": "Gusbourne WSET Level 1 Course and Wine Dinner: a chance to take the WSET Level 1 Award in Wines at the estate, with a second date on Sunday 21 March.",
+   "src": "website",
+   "url": "https://www.gusbourne.com/tours"
+  },
+  {
+   "slug": "highweald-wine-estate",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "when": "Fri 5 Mar",
+   "text": "Highweald reopens for the season: the garden bar, cellar door and tours and tastings return, open Friday to Sunday, 11am to 5pm. Dogs are welcome and you can bring your own picnic.",
+   "src": "website",
+   "url": "https://highwealdwine.com/pages/tours-tastings"
+  },
+  {
+   "slug": "henners-vineyard",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "when": "Thu 14 Jan",
+   "text": "Henners cellar door reopens: a guided tour and tasting on winter Saturdays, then a glass of English sparkling wine at the Cellar Door. Child and dog friendly.",
+   "src": "website",
+   "url": "https://www.henners.com/"
+  },
+  {
+   "slug": "kinsbrook-vineyard",
+   "start": "2027-01-03",
+   "end": "2027-02-28",
+   "when": "Fri to Sun, 3 Jan to 28 Feb",
+   "text": "Kinsbrook public tours: 11am on Fridays, Saturdays and Sundays through January and February, starting Sunday 3 January. The tour takes in the winery and the vines, and under-18s are welcome.",
+   "src": "estate",
+   "url": "https://www.kinsbrookvineyard.com/tours"
   }
  ]
 }
