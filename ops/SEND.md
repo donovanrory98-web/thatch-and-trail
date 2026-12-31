@@ -20,7 +20,7 @@ Check today's date in London.
 | --- | --- | --- |
 | Replies, the same day, always first | whoever has the thread | all of them |
 | New first emails to vineyards and farms | Robin | 10 |
-| One reminder to anyone who hasn't answered | Robin | 10 |
+| One reminder to anyone who hasn't answered | Robin for rory@ threads, Pip for the old inbox | 5 each |
 | New Year notes to places already on the site | Pip | 10 |
 | Councils, tourist boards, National Landscapes, rail partnerships, charities | Bramble | 25 |
 
