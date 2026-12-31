@@ -743,7 +743,7 @@ def home_guides():
          + [(f"guide/{x}", "Vineyards near " + x[len("vineyards-near-"):-len("-station")].replace("-", " ").title() + " station") for x in g if x.startswith("vineyards-near-") and x.endswith("-station")]),
         ("English wine", [("guide/best-english-sparkling-wine", "Best English sparkling wine 2026"), ("guide/best-english-white-wine", "Best English white wine 2026"), ("guide/best-english-rose-wine", "Best English rosé 2026"), ("guide/best-english-red-wine", "Best English red wine 2026")]),
         ("Plan a visit", [("guide/", "All vineyard guides"), ("guide/how-much-is-a-vineyard-tour", "What a vineyard tour costs"), ("guide/vineyards-in-winter", "Vineyards open in winter"), ("guide/self-guided-vineyard-walks", "Vineyard walks"),
-                          ("guide/child-friendly-vineyards", "Child-friendly vineyards"), ("guide/vineyard-restaurants-uk", "Vineyard restaurants in the UK"), ("guide/kent-vineyards-with-restaurants", "Kent vineyards with restaurants"), ("guide/vineyard-stays-uk", "Vineyard stays in England and Wales"),
+                          ("guide/child-friendly-vineyards", "Child-friendly vineyards"), ("guide/vineyard-restaurants-uk", "Vineyard restaurants in the UK"), ("guide/kent-vineyards-with-restaurants", "Kent vineyards with restaurants"), ("guide/the-swan-chapel-down", "The Swan at Chapel Down"), ("guide/chalk-restaurant-wiston", "Chalk at Wiston Estate"), ("guide/the-leaping-hare-wyken", "The Leaping Hare at Wyken"), ("guide/vineyard-stays-uk", "Vineyard stays in England and Wales"),
                           ("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyard-wedding-venues", "Vineyard wedding venues"), ("guide/english-vineyards-in-numbers", "English vineyards in numbers"), ("guide/vineyards-with-restaurants", "Sussex vineyards with restaurants"),
                           ("guide/vineyards-with-accommodation", "Sussex vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"), ("trail/rother-wine-triangle", "Rother Wine Triangle"),
                           ("trail/haywards-heath-ditchling", "Vineyards near Haywards Heath"), ("farms/", "Farm shops and pick-your-own")]),
@@ -858,8 +858,8 @@ def whats_on(vs):
     body.append('<section class="prose"><h2>Before you go</h2><p>Most events need booking, and winter opening is shorter than in summer, '
                 'so check the estate’s page before you travel. Estates: if you have an event coming up, reply to any of our emails and we’ll add it free.</p>'
                 "<h2>Common questions</h2>" + "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(a)}</p>" for q, a in faqs) +
-                '<p>More ideas: <a href="/guide/christmas-at-the-vineyard">Christmas at the vineyard</a>, '
-                '<a href="/guide/vineyards-in-winter">vineyards open in winter</a> and <a href="/guide/dog-friendly-vineyards">dog-friendly vineyards</a>.</p>'
+                '<p>More ideas: <a href="/guide/vineyards-in-winter">vineyards open in winter</a>, '
+                '<a href="/guide/how-much-is-a-vineyard-tour">what a tour costs</a> and <a href="/guide/dog-friendly-vineyards">dog-friendly vineyards</a>.</p>'
                 '<p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>\n</section>\n</div>\n')
     wr("guide/whats-on.html", head + "\n".join(body) + foot)
     return "guide/whats-on", len(items), soon[:3], pages, ([i for i in items if i.get("eslug")] or items)[:5], items

@@ -103,7 +103,9 @@ GUIDES = [("vineyard-stays-uk", "Vineyard stays in England and Wales"), ("vineya
           ("best-english-red-wine", "Best English red wine 2026"), ("best-english-rose-wine", "Best English rosé 2026"), ("best-english-white-wine", "Best English white wine 2026"), ("self-guided-vineyard-walks", "Walks without a tour"),
           ("child-friendly-vineyards", "Child-friendly vineyards"), ("vineyards-in-winter", "Vineyards open in winter"),
           ("dog-friendly-vineyards", "Dog-friendly vineyards"), ("vineyards-by-train", "Vineyards by train"),
-          ("vineyard-wedding-venues", "Vineyard wedding venues"), ("how-much-is-a-vineyard-tour", "What a vineyard tour costs")]
+          ("vineyard-wedding-venues", "Vineyard wedding venues"), ("how-much-is-a-vineyard-tour", "What a vineyard tour costs"),
+          ("the-swan-chapel-down", "Lunch at The Swan, Chapel Down"), ("chalk-restaurant-wiston", "Lunch at Chalk, Wiston Estate"),
+          ("the-leaping-hare-wyken", "Lunch at The Leaping Hare, Wyken")]
 
 
 def featured_in():
@@ -143,6 +145,8 @@ def run():
         h = true_counts(h, V)
         if rel.startswith(("v/", "farms/")):
             h = clean_estate(h)
+        if rel.startswith("guide/"):  # a dated line in a guide goes once its day has passed
+            h = re.sub(r'<p data-until="(\d{4}-\d{2}-\d{2})">.*?</p>\s*', lambda m: "" if m.group(1) < TODAY else m.group(0), h, flags=re.S)
         if rel.startswith("v/") and not rel.endswith("index.html"):
             h = guides_block(h, FG.get(rel[2:-5], []))
         if rel.split("/")[0] in NOINDEX_DIRS and ROBOTS not in h and "</head>" in h:

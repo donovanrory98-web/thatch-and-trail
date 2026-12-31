@@ -11,29 +11,29 @@ how-much-is-a-vineyard-tour, vineyards-in-winter (rebuilt), vineyard-restaurants
 self-guided-vineyard-walks, child-friendly-vineyards, best-english-sparkling-wine, best-english-red-wine, best-english-rose-wine, best-english-white-wine,
 and /guide/ (every guide in one place). New vineyard pages: Wyken, Flint, Llanerch, Three Choirs, Halfpenny Green.
 
+Later the same day (built by _build/build_v66_restaurants.py, one named restaurant each, every price from its own menu): the-swan-chapel-down, chalk-restaurant-wiston,
+the-leaping-hare-wyken. christmas-at-the-vineyard was rebuilt so it lasts (when each 2026 event ran). Re-read the three restaurants' menus each quarter: they change with the season.
+
 ## Next, in this order (two a week)
 | # | Article | Why (what people type) | Read |
 |---|---|---|---|
-| 1 | The Swan at Chapel Down: menu, prices, dress code | "the swan chapel down menu", "dress code" | its own menus |
-| 2 | The best English Bacchus, by medal | "best english bacchus", "english bacchus wine aldi" | WineGB 2026 results + each winery |
-| 3 | Chalk at Wiston: menu, prices, booking | "chalk restaurant wiston menu" | its own menus |
-| 4 | English wine in Waitrose, M&S, Aldi and Tesco | "english red wine waitrose", "english bacchus wine aldi" | each shop's own range page, with the date |
-| 5 | The Leaping Hare at Wyken: menu, opening times, market | "leaping hare opening times" (Vinebound's second biggest page) | wykenvineyards.co.uk |
-| 6 | The best English Pinot Noir, by medal | Vinebound's biggest page is the red wine list, so this is its sister | WineGB 2026 results + each winery |
-| 7 | Tillingham: Sunday menu, rooms, dress code | "tillingham restaurant sunday menu" | its own pages |
-| 8 | Mother's Day at vineyards, 7 March (live by 1 February) | seasonal | events + each vineyard |
-| 9 | Vineyard afternoon tea in Kent, Sussex and Essex | "vineyard afternoon tea kent" | each vineyard |
-| 10 | Roots at Llanerch: Sunday lunch menu and prices | "llanerch vineyard sunday lunch menu" | llanerch.co.uk |
-| 11 | The best English Chardonnay, by medal | the same format | WineGB 2026 results + each winery |
-| 12 | Easter at vineyards, 28 March (live by 20 February) | seasonal | events |
-| 13 | Vineyard restaurants in the Michelin Guide | "michelin vineyard restaurants" | guide.michelin.com + each restaurant |
-| 14 | Vineyard stays with a hot tub | "vineyard stays uk with hot tub" | each vineyard |
-| 15 | Vineyards near London by train | "vineyards near london by train" | timetable + each vineyard |
-| 16 | Vineyards in Cornwall: which to visit | "best vineyards in cornwall" | each vineyard |
-| 17 | The best English blanc de blancs, by medal | the same format | WineGB 2026 results + each winery |
-| 18 | Vineyard hen do: private tours and prices | "vineyard hen party uk" | each vineyard's group page |
-| 19 | English sparkling wine under £30 | "english sparkling wine offers", "best value" | shops' own pages, with the date |
-| 20 | English Wine Week 2027 (June) | seasonal | winegb.co.uk + each vineyard |
+| 1 | The best English Bacchus, by medal | "best english bacchus", "english bacchus wine aldi" | WineGB 2026 results + each winery |
+| 2 | English wine in Waitrose, M&S, Aldi and Tesco | "english red wine waitrose", "english bacchus wine aldi" | each shop's own range page, with the date |
+| 3 | The best English Pinot Noir, by medal | Vinebound's biggest page is the red wine list, so this is its sister | WineGB 2026 results + each winery |
+| 4 | Tillingham: Sunday menu, rooms, dress code | "tillingham restaurant sunday menu" | its own pages |
+| 5 | Mother's Day at vineyards, 7 March (live by 1 February) | seasonal | events + each vineyard |
+| 6 | Vineyard afternoon tea in Kent, Sussex and Essex | "vineyard afternoon tea kent" | each vineyard |
+| 7 | Roots at Llanerch: Sunday lunch menu and prices | "llanerch vineyard sunday lunch menu" | llanerch.co.uk |
+| 8 | The best English Chardonnay, by medal | the same format | WineGB 2026 results + each winery |
+| 9 | Easter at vineyards, 28 March (live by 20 February) | seasonal | events |
+| 10 | Vineyard restaurants in the Michelin Guide | "michelin vineyard restaurants" | guide.michelin.com + each restaurant |
+| 11 | Vineyard stays with a hot tub | "vineyard stays uk with hot tub" | each vineyard |
+| 12 | Vineyards near London by train | "vineyards near london by train" | timetable + each vineyard |
+| 13 | Vineyards in Cornwall: which to visit | "best vineyards in cornwall" | each vineyard |
+| 14 | The best English blanc de blancs, by medal | the same format | WineGB 2026 results + each winery |
+| 15 | Vineyard hen do: private tours and prices | "vineyard hen party uk" | each vineyard's group page |
+| 16 | English sparkling wine under £30 | "english sparkling wine offers", "best value" | shops' own pages, with the date |
+| 17 | English Wine Week 2027 (June) | seasonal | winegb.co.uk + each vineyard |
 Vineyards to add next (people search for them by name, or they win medals): Winbirri, Tuffon Hall, Hencote, Renishaw Hall, Ryedale, Blackbook (London), Fenny Castle, Vale Vineyard, Montgomery, Parva Farm.
 
 ## How to write one
@@ -52,3 +52,7 @@ Nothing after 60 days: fold it into a stronger page and redirect. When one takes
 ## Keeping facts right
 Prices are in data/tour_prices_all.json with one "checked" date. Re-read them in March (new season) and September. January closures sit in data-until boxes and vanish by themselves.
 /guide/vineyards-in-winter needs rebuilding each November, and its January dates come off on 1 February.
+
+## Every 31 December: turn the year over
+Look for "this year", "next year", "next season" and "next summer" in the visible text and name the year instead. On 31 December 2026 there were 70 of them
+(_build/build_v68_new_year.py). Write the year in the first place: "in 2027", never "next year". Dates that end with December go in data-until boxes.
