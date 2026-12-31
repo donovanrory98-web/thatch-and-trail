@@ -44,11 +44,11 @@ for f in sorted(glob.glob(SITE + '/v/*.html')):
     lm = re.search(r'class="lmeta">(.*?)</p>', s, re.S)
     D[slug] = dict(reg=reg, where=T(lm.group(1)) if lm else '', f=fx)
 SRC = f'<p class="wsrc">Everything here comes from each estate’s own website, or from what the estate told us. The date is on its page. Days and hours change with the season, so check before you travel.</p>'
-def rows(lines): return '<ul class="wlist">' + ''.join(f'<li><b>{L(s)}</b> {X(t)}</li>' for s, t in lines) + '</ul>'
+def rows(lines): return '<ul class="wlist">' + ''.join(f'<li><b>{L(s)}</b> {X(t[:1].upper() + t[1:])}</li>' for s, t in lines) + '</ul>'
 def cmp_table(cap, slugs):
     g = lambda s, *ks: next((D[s]['f'][k] for k in ks if D[s]['f'].get(k)), '')
-    r = [(L(s) + f'<br><small>{E(D[s]["where"].split(" · ")[0])}</small>', g(s, 'Tours & tastings', 'Tours', 'Tour', 'Guided tours', 'Summer tours', 'Wine Safari', 'Tastings', 'Visits') or 'Ask the estate',
-          g(s, 'Opening', 'Open', 'Cellar door', 'Shop', 'Drop-ins', 'Open Days', 'Open days', 'Tasting Room') or 'Tours only', g(s, 'Food on site', 'Food', 'Restaurant', 'Kitchen', 'Bar & Grill', 'Sunday roast') or 'Not listed', g(s, 'Dogs', 'Dogs and children', 'Dogs & children', 'Children and dogs') or 'Ask first') for s in slugs]
+    r = [(L(s) + f'<br><small>{E(D[s]["where"].split(" · ")[0])}</small>', g(s, 'Tours & tastings', 'Tours', 'Tour', 'Guided tours', 'Summer tours', 'Wine Safari', 'Tastings', 'Visits', 'Vineyard walk', 'Vineyard walks', 'Tasting flights', 'Blossom walks', '2027') or '–',
+          g(s, 'Opening', 'Open', 'Cellar door', 'Shop', 'Drop-ins', 'Open Days', 'Open days', 'Tasting Room') or 'Tours only', g(s, 'Food on site', 'Food', 'Restaurant', 'Kitchen', 'Bar & Grill', 'Sunday roast') or '–', g(s, 'Dogs', 'Dogs and children', 'Dogs & children', 'Children and dogs') or '–') for s in slugs]
     return table(cap, ('Vineyard', 'Tours and tastings', 'Open', 'Food', 'Dogs'), r)
 
 KENT = [('gusbourne-estate', 'walk in any day. The Nest cellar door opens daily from 10am to 5pm, with a self-guided walk and tours every day but Tuesday.'), ('chapel-down-winery', 'the shop opens every day, there’s a self-guided walk, and The Swan serves lunch from Wednesday to Sunday.'), ('balfour-winery', 'open every day of the year, with a free self-guided tour and the Winemakers’ Kitchen.'),

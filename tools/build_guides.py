@@ -618,6 +618,36 @@ SEASONS = [("valentines-day-at-vineyards", "Valentine's Day at vineyards", r"val
            ("lambing-days-at-farms", "Lambing days at farms", r"lambing")]
 
 
+def event_detail(i):
+    """What's included, under the event's name on the seasonal and county calendars (the part of our line after its title)."""
+    t, s = i["text"].replace(" (from their website)", "").strip(), short_title(i)
+    rest = t if s.endswith("…") else t[len(s):].lstrip(" .:;!?") if t.startswith(s) else t
+    return f'<br><small>{html.escape(rest[:1].upper() + rest[1:], quote=False)}</small>' if len(rest) > 12 else ""
+
+
+def easter(y):
+    a, b, c = y % 19, y // 100, y % 100
+    d, e, f = b // 4, b % 4, (b + 8) // 25
+    h = (19 * a + b - d - (b - f + 1) // 3 + 15) % 30
+    k = (32 + 2 * e + 2 * (c // 4) - h - c % 4) % 7
+    m = (a + 11 * h + 22 * k) // 451
+    return datetime.date(y, (h + k - 7 * m + 114) // 31, (h + k - 7 * m + 114) % 31 + 1)
+
+
+def season_note(slug):
+    """The date to know this year, and where to look next."""
+    day = lambda d: f"{d:%A} {d.day} {d:%B %Y}"
+    y = TODAY.year
+    nxt = lambda f: f(y) if f(y) >= TODAY else f(y + 1)
+    W = datetime.timedelta
+    N = {"valentines-day-at-vineyards": lambda: f"Valentine’s Day is on {day(nxt(lambda y: datetime.date(y, 2, 14)))}. Vineyard dining rooms are small, so book the dinner before the babysitter. If it’s sold out, a <a href=\"/guide/how-much-is-a-vineyard-tour\">tour for two</a> or a <a href=\"/guide/vineyard-stays-uk\">night at a vineyard</a> makes a good present.",
+         "mothers-day-at-vineyards": lambda: f"Mothering Sunday is on {day(nxt(lambda y: easter(y) - W(21)))}. Lunch and afternoon tea go first. If you can’t get a table, look at <a href=\"/guide/vineyards-with-restaurants\">vineyards with restaurants</a> for the Saturday.",
+         "easter-at-vineyards": lambda: f"Easter Sunday is on {day(nxt(easter))}. Plenty of vineyards open for the year around then, so a weekend that was quiet in February gets busy. Bringing children? See <a href=\"/guide/child-friendly-vineyards\">where they’re welcome</a>.",
+         "burns-night-at-vineyards": lambda: f"Burns Night is on {day(nxt(lambda y: datetime.date(y, 1, 25)))}. Vineyards tend to hold the supper on the weekend nearest to it. More on <a href=\"/guide/vineyards-in-winter\">which vineyards are open in January</a>.",
+         "lambing-days-at-farms": lambda: "Wear wellies, and wash your hands with soap after touching the animals. Pregnant women should stay away from lambing ewes, newborn lambs and their bedding, because of infections that can harm an unborn baby. That’s <a href=\"https://www.gov.uk/guidance/pregnancy-advice-on-contact-with-animals-that-are-giving-birth\" rel=\"noopener\">NHS and government advice</a>. More <a href=\"/farms/\">farm shops and pick-your-own</a>."}
+    return f"<p>{N[slug]()}</p>" if slug in N else ""
+
+
 def season_and_county_pages(items, meta):
     """Pages that appear on their own once there's enough to say: a seasonal page when 3+ upcoming events match,
     and a 'what's on at vineyards in <county>' page when a county has 3+ upcoming events."""
@@ -632,12 +662,12 @@ def season_and_county_pages(items, meta):
                "mainEntity": {"@type": "ItemList", "numberOfItems": len(evs), "itemListElement": [
                    {"@type": "ListItem", "position": n + 1, "url": f"{BASE}/events/{i['eslug']}"} for n, i in enumerate(evs)]}}]
         head, foot = shell("guide/christmas-at-the-vineyard.html", title, desc, url, h1, ld)
-        rows = "".join(f'<tr><td>{html.escape(i["when"])}</td><td><a href="/events/{i["eslug"]}">{html.escape(short_title(i))}</a>{feat(i)}</td>'
+        rows = "".join(f'<tr><td>{html.escape(i["when"])}</td><td><a href="/events/{i["eslug"]}">{html.escape(short_title(i))}</a>{feat(i)}{event_detail(i)}</td>'
                        f'<td><a href="/{i["kind"]}/{i["slug"]}">{html.escape(i["name"])}</a></td><td>{html.escape(i["town"])}</td></tr>' for i in evs)
         body = ['<main id="main">\n<div class="wrap">',
                 f'<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <a href="/guide/whats-on">What’s on</a> <i>/</i> <span aria-current="page">{html.escape(h1)}</span></nav>',
                 f'<div class="hubhead">\n<h1>{html.escape(h1, quote=False)}</h1>\n<p class="lede">{html.escape(intro, quote=False)} Updated {TODAY:%-d %B %Y}.</p>\n</div>',
-                '<section class="prose"><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr>'
+                '<section class="prose">' + season_note(slug) + '<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%"><thead><tr>'
                 '<th style="text-align:left">When</th><th style="text-align:left">Event</th><th style="text-align:left">Where</th><th style="text-align:left">Town</th></tr></thead>'
                 f'<tbody>{rows}</tbody></table></div>',
                 '<p>Most events need booking, and popular dates sell out, so book through the estate’s own link on each event page.</p>',
@@ -711,8 +741,11 @@ def home_guides():
          + [(f"guide/{x}", "Dog-friendly vineyards in " + x.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for x in g if x.startswith("dog-friendly-vineyards-")]),
         ("By train", [("guide/vineyards-by-train", "Vineyards by train")]
          + [(f"guide/{x}", "Vineyards near " + x[len("vineyards-near-"):-len("-station")].replace("-", " ").title() + " station") for x in g if x.startswith("vineyards-near-") and x.endswith("-station")]),
-        ("Plan a visit", [("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyard-wedding-venues", "Vineyard wedding venues"), ("guide/english-vineyards-in-numbers", "English vineyards in numbers"), ("guide/vineyards-with-restaurants", "Vineyards with restaurants"),
-                          ("guide/vineyards-with-accommodation", "Vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"), ("trail/rother-wine-triangle", "Rother Wine Triangle"),
+        ("English wine", [("guide/best-english-sparkling-wine", "Best English sparkling wine 2026"), ("guide/best-english-white-wine", "Best English white wine 2026"), ("guide/best-english-rose-wine", "Best English rosé 2026"), ("guide/best-english-red-wine", "Best English red wine 2026")]),
+        ("Plan a visit", [("guide/", "All vineyard guides"), ("guide/how-much-is-a-vineyard-tour", "What a vineyard tour costs"), ("guide/vineyards-in-winter", "Vineyards open in winter"), ("guide/self-guided-vineyard-walks", "Vineyard walks"),
+                          ("guide/child-friendly-vineyards", "Child-friendly vineyards"), ("guide/vineyard-restaurants-uk", "Vineyard restaurants in the UK"), ("guide/kent-vineyards-with-restaurants", "Kent vineyards with restaurants"), ("guide/vineyard-stays-uk", "Vineyard stays in England and Wales"),
+                          ("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyard-wedding-venues", "Vineyard wedding venues"), ("guide/english-vineyards-in-numbers", "English vineyards in numbers"), ("guide/vineyards-with-restaurants", "Sussex vineyards with restaurants"),
+                          ("guide/vineyards-with-accommodation", "Sussex vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"), ("trail/rother-wine-triangle", "Rother Wine Triangle"),
                           ("trail/haywards-heath-ditchling", "Vineyards near Haywards Heath"), ("farms/", "Farm shops and pick-your-own")]),
     ]
     rows = "".join(f'<p style="margin:6px 0"><b>{t}:</b> ' + " · ".join(f'<a href="/{u}">{html.escape(a)}</a>' for u, a in links) + "</p>" for t, links in groups if links)
@@ -829,7 +862,7 @@ def whats_on(vs):
                 '<a href="/guide/vineyards-in-winter">vineyards open in winter</a> and <a href="/guide/dog-friendly-vineyards">dog-friendly vineyards</a>.</p>'
                 '<p class="pfoot"><a href="/regions/">← All vineyards by region</a></p>\n</section>\n</div>\n')
     wr("guide/whats-on.html", head + "\n".join(body) + foot)
-    return "guide/whats-on", len(items), soon[:3], pages, ([i for i in items if i.get("eslug")] or items)[:5]
+    return "guide/whats-on", len(items), soon[:3], pages, ([i for i in items if i.get("eslug")] or items)[:5], items
 
 
 MONTHS = {m: n for n, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
@@ -934,6 +967,24 @@ def event_pages(items, meta):
     return made
 
 
+def sussex_diary(items, meta):
+    """The next eight dated events at Sussex vineyards on /sussex/, and the vineyard count for each region there. Rebuilt every publish,
+    so the page never shows a date that has passed. No data-until here: this list is written from the events, not read back as one."""
+    h0 = h = rd("sussex/index.html")
+    evs = [i for i in items if i.get("eslug") and i["kind"] == "v" and "Sussex" in meta.get(i["slug"], {}).get("region", "")][:8]
+    if evs:
+        li = "".join(f'<li><span class="au-when">{html.escape(i["when"])}</span><div><a href="/events/{i["eslug"]}">{html.escape(short_title(i))}</a> <i>{html.escape(i["name"])}, {html.escape(i["town"])}</i></div></li>' for i in evs)
+        h = re.sub(r'(<div class="au-diary"><h3>Dates for the diary</h3>\s*<ol>).*?(</ol>)', lambda m: m.group(1) + li + m.group(2), h, count=1, flags=re.S)
+    def count(m):
+        f = os.path.join(SITE, m.group(1), "index.html")
+        n = len(re.findall(r'"s":"', re.search(r'id="hub-map-data">(.*?)</script>', rd(m.group(1) + "/index.html"), re.S).group(1))) if os.path.exists(f) and 'id="hub-map-data"' in rd(m.group(1) + "/index.html") else 0
+        return f'<a href="/{m.group(1)}/"><b>{m.group(2)}</b><span>{n} vineyard{"" if n == 1 else "s"}</span></a>' if n else m.group(0)
+    h = re.sub(r'<a href="/([a-z-]+)/"><b>([^<]+)</b><span>\d+ vineyards?</span></a>', count, h)
+    if h != h0:
+        wr("sussex/index.html", h)
+    return len(evs)
+
+
 def home_strip(top):
     """'What's on this week' near the top of the homepage, and a What's on button in the hero, refreshed every build."""
     h = rd("index.html")
@@ -951,7 +1002,7 @@ def home_strip(top):
             i = h.find("</main>")
             h = h[:i] + block + h[i:]
     h = re.sub(r'<a class="btn btn-ghost" href="[^"]*">[^<]*</a>', '<a class="btn btn-ghost" href="/guide/whats-on">What’s on this week</a>', h, count=1)
-    h = re.sub(r"(estate-checked · updated )[A-Z][a-z]+ \d{4}", lambda m: m.group(1) + f"{TODAY:%-d %B %Y}", h, count=1)
+    h = re.sub(r"(estate-checked · updated )(?:\d{1,2} )?[A-Z][a-z]+ \d{4}", lambda m: m.group(1) + f"{TODAY:%-d %B %Y}", h, count=1)
     if ".won{" not in h:
         h = h.replace("</head>", "<style>.won{margin:28px auto;padding:18px 20px;border:1px solid rgba(0,0,0,.12);border-radius:14px}"
                       ".won ul{margin:8px 0;padding-left:18px}.won li{margin:4px 0}</style></head>", 1)
@@ -1157,6 +1208,7 @@ def main():
         done.append(w[0]); print(f"what's on: {w[1]} events")
         print("menu links added:", link_everywhere(w[0], "What's on"))
         print("homepage strip:", home_strip(w[4]))
+        print("Sussex diary:", sussex_diary(w[5], {v["slug"]: v for v in vs}))
         done += w[3]
     dogc = dog_county_pages(vs)
     done += station_pages()

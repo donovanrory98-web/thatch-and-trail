@@ -1,0 +1,1264 @@
+{
+ "about": "The adult price of each vineyard's cheapest public guided tour that comes with a tasting, read on the vineyard's own website (or told to us by the vineyard). Used by _build/build_v61_articles.py for /guide/how-much-is-a-vineyard-tour and the 'What it costs' block on vineyard pages. Re-read the vineyard's own page before changing a price, and change checked at the same time.",
+ "checked": "31 December 2026",
+ "tours": {
+  "artelium-wine-estate": {
+   "price": 30,
+   "from": false,
+   "what": "1½ to 2 hours, three wines"
+  },
+  "ashling-park-estate": {
+   "price": 25,
+   "from": false,
+   "what": "90 minutes, five tastings, Thursday to Sunday",
+   "rows": [
+    [
+     "Vineyard tour, 90 minutes, five tastings",
+     "£25pp"
+    ]
+   ]
+  },
+  "beacon-down-vineyard": {
+   "price": 20,
+   "from": false,
+   "what": "90 minutes with the owners",
+   "rows": [
+    [
+     "Tour and tasting with the owners, about 90 minutes",
+     "£20pp"
+    ],
+    [
+     "Picnic after the tour, booked ahead",
+     "£15"
+    ]
+   ]
+  },
+  "birchden-vineyards": {
+   "price": 35,
+   "from": false,
+   "what": "60 to 90 minutes, three wines",
+   "rows": [
+    [
+     "Vineyard tour, 60 to 90 minutes, three wines",
+     "£35pp"
+    ]
+   ]
+  },
+  "bluebell-vineyard-estate": {
+   "price": 25,
+   "from": true,
+   "what": "a guided tour and tasting"
+  },
+  "bolney-wine-estate": {
+   "price": 30,
+   "from": false,
+   "what": "90 minutes, food with every wine; £40 Friday to Sunday"
+  },
+  "busi-jacobsohn-wine-estate": {
+   "price": 32,
+   "from": false,
+   "what": "a vineyard walk and tasting",
+   "rows": [
+    [
+     "Wine tasting and vineyard walk",
+     "£32pp"
+    ]
+   ]
+  },
+  "coes-farm": {
+   "price": 25,
+   "from": false,
+   "what": "natural wines, selected Fridays and Saturdays, May to September",
+   "rows": [
+    [
+     "Vineyard tour and tasting",
+     "£25pp"
+    ],
+    [
+     "An hour in the indoor pool (over-18s)",
+     "£12pp"
+    ]
+   ]
+  },
+  "court-garden-vineyard": {
+   "price": 27.5,
+   "from": true,
+   "what": "four sparkling wines"
+  },
+  "henners-vineyard": {
+   "price": 29,
+   "from": false,
+   "what": "90 minutes, five wines",
+   "rows": [
+    [
+     "Vineyard tour and tasting, 90 minutes, five wines",
+     "£29pp"
+    ],
+    [
+     "The same for two, with cheese",
+     "£80"
+    ],
+    [
+     "The same for two, with cheese and charcuterie",
+     "£85"
+    ]
+   ]
+  },
+  "highweald-wine-estate": {
+   "price": 25,
+   "from": false,
+   "what": "90 minutes, four wines",
+   "rows": [
+    [
+     "Tour and tasting, 90 minutes, four wines",
+     "£25pp"
+    ],
+    [
+     "Two hours with the winemaker, with cheese",
+     "£35pp"
+    ]
+   ]
+  },
+  "kingscote-estate": {
+   "price": 25,
+   "from": false,
+   "what": "five wines along the route",
+   "rows": [
+    [
+     "Tour and tasting, five wines",
+     "£25pp"
+    ],
+    [
+     "With a cream tea",
+     "£33pp"
+    ],
+    [
+     "With lunch",
+     "£40pp"
+    ]
+   ]
+  },
+  "kinsbrook-vineyard": {
+   "price": 30,
+   "from": false,
+   "what": "90 minutes, three wines",
+   "rows": [
+    [
+     "Public tour, about 90 minutes, three wines",
+     "£30pp"
+    ],
+    [
+     "Private tour, any day",
+     "£40pp"
+    ]
+   ]
+  },
+  "leonardslee-wine-estate": {
+   "price": 36.5,
+   "from": false,
+   "what": "a tour of the vines by buggy, with a tasting"
+  },
+  "albourne-estate": {
+   "price": 32,
+   "from": false,
+   "what": "sold for two, from £64"
+  },
+  "nutbourne-vineyard": {
+   "price": 35,
+   "from": false,
+   "what": "Saturday mornings, Easter to September",
+   "rows": [
+    [
+     "Guided tour and tasting, Saturday mornings",
+     "£35pp"
+    ],
+    [
+     "Self-guided trail with a map",
+     "free"
+    ]
+   ]
+  },
+  "nyetimber": {
+   "price": 50,
+   "from": false,
+   "what": "Open Day Tours on a few dates a year"
+  },
+  "off-the-line-vineyard": {
+   "price": 25,
+   "from": false,
+   "what": "a tour and tasting, May to September",
+   "rows": [
+    [
+     "Tour and tasting",
+     "£25pp"
+    ]
+   ]
+  },
+  "rathfinny-wine-estate": {
+   "price": 40,
+   "from": false,
+   "what": "1¾ hours, four wines",
+   "rows": [
+    [
+     "Tour and tasting, 1¾ hours, four wines",
+     "£40pp"
+    ],
+    [
+     "Sussex Wine Tasting Experience, one hour, six wines",
+     "£24pp"
+    ],
+    [
+     "Self-guided flight of three sparkling wines",
+     "£22pp"
+    ],
+    [
+     "The 5km walk round the estate",
+     "free"
+    ]
+   ]
+  },
+  "ridgeview-wine-estate": {
+   "price": 35,
+   "from": false,
+   "what": "90 minutes, four wines"
+  },
+  "roebuck-estates": {
+   "price": 30,
+   "from": false,
+   "what": "the 2027 price",
+   "rows": [
+    [
+     "Tour and tasting in 2027",
+     "£30pp"
+    ]
+   ]
+  },
+  "rowfant-vineyard": {
+   "price": 16,
+   "from": false,
+   "what": "a tour and tasting voucher",
+   "rows": [
+    [
+     "Tour and tasting voucher",
+     "£16pp"
+    ]
+   ]
+  },
+  "sedlescombe-organic": {
+   "price": 25,
+   "from": false,
+   "what": "a guided tour and tasting"
+  },
+  "sugrue-south-downs": {
+   "price": 55,
+   "from": false,
+   "what": "two hours, eight people at most, cheese and charcuterie",
+   "rows": [
+    [
+     "Tour and tasting, two hours, with cheese and charcuterie",
+     "£55pp"
+    ]
+   ]
+  },
+  "tillingham-estate": {
+   "price": 40,
+   "from": false,
+   "what": "90 minutes, four wines, seven people at most",
+   "rows": [
+    [
+     "Tour and tasting, 90 minutes, four wines",
+     "£40pp"
+    ],
+    [
+     "Private tour for eight or more",
+     "£50pp"
+    ],
+    [
+     "Wine flight at the bar",
+     "£15"
+    ]
+   ]
+  },
+  "tinwood-estate": {
+   "price": 21,
+   "from": false,
+   "what": "90 minutes, three sparkling wines"
+  },
+  "weyborne": {
+   "price": 45,
+   "from": false,
+   "what": "90 minutes and two large glasses",
+   "rows": [
+    [
+     "Vineyard tour, 90 minutes, two 125ml glasses",
+     "£45pp"
+    ],
+    [
+     "The tour with a picnic",
+     "£75pp"
+    ]
+   ]
+  },
+  "wildwood-vineyard": {
+   "price": 20,
+   "from": false,
+   "what": "weekends, May to September",
+   "rows": [
+    [
+     "Tour and guided tasting",
+     "£20pp"
+    ]
+   ]
+  },
+  "winklestone-vineyard": {
+   "price": 20,
+   "from": false,
+   "what": "90 minutes, May to September; children and dogs welcome",
+   "rows": [
+    [
+     "Tour and tasting, 90 minutes",
+     "£20pp"
+    ]
+   ]
+  },
+  "wiston-estate": {
+   "price": 30,
+   "from": false,
+   "what": "90 minutes, four wines, all under cover"
+  },
+  "balfour-winery": {
+   "price": 50,
+   "from": false,
+   "what": "two hours, six wines; £70 Friday to Sunday",
+   "rows": [
+    [
+     "Tour and tasting, two hours, six wines, Monday to Thursday",
+     "£50pp"
+    ],
+    [
+     "The same, Friday to Sunday",
+     "£70pp"
+    ],
+    [
+     "Tutored tasting, one hour, Monday to Wednesday",
+     "£40pp"
+    ],
+    [
+     "Tutored tasting, Thursday to Saturday",
+     "£45pp"
+    ],
+    [
+     "Self-guided tour",
+     "free"
+    ]
+   ]
+  },
+  "barnsole-vineyard": {
+   "price": 20,
+   "from": false,
+   "what": "Saturdays at noon; children and dogs welcome",
+   "rows": [
+    [
+     "Group tour, Saturdays at noon",
+     "£20pp"
+    ],
+    [
+     "Drop-in tasting before you buy",
+     "free"
+    ]
+   ]
+  },
+  "biddenden-vineyards": {
+   "price": 30,
+   "from": false,
+   "what": "14 people at most, May to September",
+   "rows": [
+    [
+     "Open Tour with a tasting, May to September",
+     "£30pp"
+    ],
+    [
+     "Behind the Glass winery tour, October, November and January to March",
+     "£30pp"
+    ],
+    [
+     "Self-guided tour with three wines, May to September",
+     "£15pp"
+    ],
+    [
+     "Private tour for up to eight",
+     "£48pp"
+    ]
+   ]
+  },
+  "brabourne-vineyard": {
+   "price": 30,
+   "from": false,
+   "what": "a private tour for your group; non-drinkers free",
+   "rows": [
+    [
+     "Tour and tasting in 2027",
+     "£30pp"
+    ],
+    [
+     "Anyone in the group who isn’t drinking",
+     "free"
+    ],
+    [
+     "Cheese platter",
+     "£10pp"
+    ]
+   ]
+  },
+  "chapel-down-winery": {
+   "price": 30,
+   "from": true,
+   "what": "about two hours",
+   "rows": [
+    [
+     "Guided Tour and Tasting, about two hours",
+     "from £30pp"
+    ],
+    [
+     "Kit’s Coty Collection Tour",
+     "from £50pp"
+    ],
+    [
+     "Cheese and Wine Experience",
+     "from £70pp"
+    ],
+    [
+     "Wine and Dine Experience, about four hours",
+     "from £120pp"
+    ]
+   ]
+  },
+  "chartham-vineyard": {
+   "price": 25,
+   "from": false,
+   "what": "Saturdays at 11am and 2pm, but not in January",
+   "rows": [
+    [
+     "Tour and tasting, Saturdays at 11am and 2pm (2026 price)",
+     "£25pp"
+    ]
+   ]
+  },
+  "domaine-evremond": {
+   "price": 60,
+   "from": false,
+   "what": "90 minutes to two hours, two glasses",
+   "rows": [
+    [
+     "Classic Cuvée tasting and vineyard tour, 90 minutes to two hours",
+     "£60pp"
+    ],
+    [
+     "Classic Cuvée tasting, 45 minutes, two glasses",
+     "£25pp"
+    ]
+   ]
+  },
+  "gorsley-vineyard": {
+   "price": 20,
+   "from": false,
+   "what": "a tour and tasting",
+   "rows": [
+    [
+     "Vineyard tour and tasting",
+     "£20pp"
+    ]
+   ]
+  },
+  "gusbourne-estate": {
+   "price": 50,
+   "from": false,
+   "what": "90 minutes, with a tutored tasting",
+   "rows": [
+    [
+     "Classic Vineyard Tour and Tasting, 90 minutes",
+     "£50pp"
+    ],
+    [
+     "Sparkling Tasting Flight, four wines at your own pace",
+     "£30pp"
+    ],
+    [
+     "Limited Edition Wines Tasting Flight, with a short tour",
+     "£75pp"
+    ],
+    [
+     "Estate Tour with a three-course lunch",
+     "£120pp"
+    ]
+   ]
+  },
+  "mereworth-wines": {
+   "price": 30,
+   "from": false,
+   "what": "midweek; £35 at weekends",
+   "rows": [
+    [
+     "Midweek tour and tasting",
+     "£30pp"
+    ],
+    [
+     "Weekend tour and tasting",
+     "£35pp"
+    ],
+    [
+     "Friday evening tour, tasting and pizza",
+     "£48pp"
+    ]
+   ]
+  },
+  "simpsons-wine-estate": {
+   "price": 45,
+   "from": false,
+   "what": "Saturdays and some Friday afternoons",
+   "rows": [
+    [
+     "Vineyard and winery tour with a tasting",
+     "£45pp"
+    ],
+    [
+     "Guided tasting, 90 minutes",
+     "£25pp"
+    ],
+    [
+     "Sunset Session with a platter, summer Fridays",
+     "£70pp"
+    ]
+   ]
+  },
+  "terlingham-vineyard": {
+   "price": 40,
+   "from": true,
+   "what": "a vineyard walk and six wines",
+   "rows": [
+    [
+     "Vineyard walk and tasting, six wines",
+     "from £40pp"
+    ]
+   ]
+  },
+  "the-mount-vineyard": {
+   "price": 43,
+   "from": false,
+   "what": "three wines; late May to September",
+   "rows": [
+    [
+     "Tasting, about 90 minutes",
+     "£38pp"
+    ],
+    [
+     "Tasting with a vineyard tour, late May to September",
+     "£43pp"
+    ],
+    [
+     "Wine flight, no booking needed",
+     "from £11.95"
+    ]
+   ]
+  },
+  "warehorne-vineyard": {
+   "price": 15,
+   "from": false,
+   "what": "a guided tour and tasting",
+   "rows": [
+    [
+     "Vineyard tour and tasting",
+     "£15pp"
+    ]
+   ]
+  },
+  "westwell-wine-estates": {
+   "price": 28,
+   "from": false,
+   "what": "about two hours, February to October",
+   "rows": [
+    [
+     "Vineyard tour and tasting, about two hours",
+     "£28pp"
+    ]
+   ]
+  },
+  "woodchurch-wine-estate": {
+   "price": 30,
+   "from": false,
+   "what": "90 minutes, four wines, Saturdays at 11am",
+   "rows": [
+    [
+     "Guided tour and tasting, 90 minutes, four wines",
+     "£30pp"
+    ],
+    [
+     "Tour and tasting with lunch",
+     "£50pp"
+    ],
+    [
+     "Wine flight, no booking needed",
+     "£15"
+    ],
+    [
+     "Self-guided tour",
+     "free"
+    ]
+   ]
+  },
+  "albury-vineyard": {
+   "price": 27.5,
+   "from": false,
+   "what": "an organic vineyard, weekends from March",
+   "rows": [
+    [
+     "Vineyard tour and tasting",
+     "£27.50pp"
+    ],
+    [
+     "English wine and cheese tasting",
+     "from £34.95pp"
+    ]
+   ]
+  },
+  "high-clandon": {
+   "price": 30,
+   "from": false,
+   "what": "about 90 minutes, plus a booking fee",
+   "rows": [
+    [
+     "Tour, talk and tasting, about 90 minutes",
+     "£30pp plus booking fee"
+    ]
+   ]
+  },
+  "black-chalk": {
+   "price": 30,
+   "from": false,
+   "what": "a tour and tasting; £35 with lunch in winter",
+   "rows": [
+    [
+     "Tour and tasting",
+     "£30pp"
+    ],
+    [
+     "Winter tour, tasting and lunch",
+     "£35pp"
+    ]
+   ]
+  },
+  "exton-park": {
+   "price": 50,
+   "from": false,
+   "what": "Fridays, on a private estate",
+   "rows": [
+    [
+     "Tour and tasting, Fridays",
+     "£50pp"
+    ]
+   ]
+  },
+  "hambledon-vineyard": {
+   "price": 35,
+   "from": false,
+   "what": "1½ to 2 hours, over-18s",
+   "rows": [
+    [
+     "Vineyard tour and tasting, 1½ to 2 hours",
+     "£35pp"
+    ],
+    [
+     "Guided tasting flight, four wines",
+     "£30pp"
+    ],
+    [
+     "Winemaker’s Insight tour and tasting, two hours",
+     "£55pp"
+    ]
+   ]
+  },
+  "hattingley-valley": {
+   "price": 30,
+   "from": false,
+   "what": "a winery tour and tasting",
+   "rows": [
+    [
+     "Winery tour and tasting",
+     "£30pp"
+    ]
+   ]
+  },
+  "the-grange": {
+   "price": 25,
+   "from": false,
+   "what": "about two hours; children and dogs welcome",
+   "rows": [
+    [
+     "Tour and tasting, about two hours",
+     "£25pp"
+    ]
+   ]
+  },
+  "all-angels-vineyard": {
+   "price": 27.5,
+   "from": false,
+   "what": "about 90 minutes, sparkling wines",
+   "rows": [
+    [
+     "Tour and tasting, about 90 minutes",
+     "£27.50pp"
+    ],
+    [
+     "The same with a cheese, charcuterie and trout platter",
+     "£42.50pp"
+    ]
+   ]
+  },
+  "bailey-hills": {
+   "price": 25,
+   "from": false,
+   "what": "Fridays and Saturdays, all year",
+   "rows": [
+    [
+     "Vineyard tour and sparkling wine tasting",
+     "£25pp"
+    ]
+   ]
+  },
+  "chiltern-valley": {
+   "price": 25,
+   "from": false,
+   "what": "winery, brewery and liqueurs; over-18s",
+   "rows": [
+    [
+     "Tour and tasting",
+     "£25pp"
+    ]
+   ]
+  },
+  "fairmile-vineyard": {
+   "price": 18,
+   "from": false,
+   "what": "about an hour, two sparkling wines; children free",
+   "rows": [
+    [
+     "Tour and tasting, about an hour, two sparkling wines",
+     "£18pp"
+    ],
+    [
+     "Children",
+     "free"
+    ]
+   ]
+  },
+  "winding-wood-vineyard": {
+   "price": 30,
+   "from": false,
+   "what": "90 minutes, three sparkling wines, May to October",
+   "rows": [
+    [
+     "Tour and tasting, 90 minutes, three sparkling wines",
+     "£30pp"
+    ]
+   ]
+  },
+  "bluestone-vineyard": {
+   "price": 32.5,
+   "from": true,
+   "what": "a guided walk and two wines",
+   "rows": [
+    [
+     "Signature walk and wine tasting, April to October",
+     "from £32.50pp"
+    ],
+    [
+     "Winter tour, once a month, November to March",
+     "from £32.50pp"
+    ],
+    [
+     "Self-guided tour with a map, any open day",
+     "from £8"
+    ],
+    [
+     "Picnic afternoon tea with fizz",
+     "£35pp"
+    ]
+   ]
+  },
+  "bride-valley": {
+   "price": 25,
+   "from": false,
+   "what": "two hours, Saturdays from mid-April, 16 people at most",
+   "rows": [
+    [
+     "Vineyard tour and tasting, about two hours",
+     "£25pp"
+    ]
+   ]
+  },
+  "camel-valley": {
+   "price": 20,
+   "from": false,
+   "what": "30 to 45 minutes, then four wines; £5 for under-18s",
+   "rows": [
+    [
+     "Daily guided tour with four wines, adults",
+     "£20"
+    ],
+    [
+     "The Grand Tour and tasting, Wednesday evenings, May to September",
+     "£30pp"
+    ],
+    [
+     "Wine by the glass on the terrace",
+     "from £5"
+    ]
+   ]
+  },
+  "carvers-hill-estate": {
+   "price": 35,
+   "from": false,
+   "what": "90 minutes, two wines, Wednesdays and Fridays",
+   "rows": [
+    [
+     "Guided tour and tasting, 90 minutes, two wines",
+     "£35pp"
+    ],
+    [
+     "The Grand Tour, 2½ hours, weekends",
+     "£65pp"
+    ],
+    [
+     "Wine and food pairing",
+     "£75pp"
+    ]
+   ]
+  },
+  "limeburn-hill-vineyard": {
+   "price": 20,
+   "from": false,
+   "what": "public tours, April to September",
+   "rows": [
+    [
+     "Tour and tasting",
+     "£20pp"
+    ]
+   ]
+  },
+  "sandridge-barton": {
+   "price": 25,
+   "from": false,
+   "what": "three wines, the winemaking rooms and cheese",
+   "rows": [
+    [
+     "Guided tasting, three wines, the winemaking rooms and cheese",
+     "£25pp"
+    ],
+    [
+     "Self-guided wine tasting",
+     "£15pp"
+    ],
+    [
+     "Vineyard Safari",
+     "£55pp"
+    ]
+   ]
+  },
+  "trevibban-mill": {
+   "price": 25,
+   "from": false,
+   "what": "about two hours, five wines",
+   "rows": [
+    [
+     "Guided wine tour, about two hours, five wines",
+     "£25pp"
+    ],
+    [
+     "Wine or cider tasting without the tour, five pours",
+     "£17.50pp"
+    ]
+   ]
+  },
+  "1276-wines": {
+   "price": 40,
+   "from": false,
+   "what": "two hours, Fridays and Saturdays, March to October",
+   "rows": [
+    [
+     "Guided tour and tasting, two hours",
+     "£40pp"
+    ],
+    [
+     "Time on the Vine, a self-guided tour",
+     "£15pp"
+    ]
+   ]
+  },
+  "astley-vineyard": {
+   "price": 40,
+   "from": false,
+   "what": "a welcome drink, a glass by the vines and three wines",
+   "rows": [
+    [
+     "Vineyard tour and wine tasting",
+     "£40pp"
+    ]
+   ]
+  },
+  "larkhill-vineyard": {
+   "price": 38,
+   "from": false,
+   "what": "four wines and a platter",
+   "rows": [
+    [
+     "Tour and tasting, four wines, with a cheese platter",
+     "£38pp"
+    ]
+   ]
+  },
+  "marlbank-vineyard": {
+   "price": 40,
+   "from": false,
+   "what": "an hour’s tour and an hour’s tasting",
+   "rows": [
+    [
+     "Tour and tasting, about two hours",
+     "£40pp"
+    ],
+    [
+     "Tour only, about an hour",
+     "£25pp"
+    ]
+   ]
+  },
+  "poulton-hill-estate": {
+   "price": 30,
+   "from": false,
+   "what": "90 minutes, June to mid-September",
+   "rows": [
+    [
+     "Summer tour and tasting, about 90 minutes",
+     "£30pp"
+    ],
+    [
+     "Winter and spring wine tasting, October to May",
+     "£20pp"
+    ]
+   ]
+  },
+  "woodchester-valley": {
+   "price": 30,
+   "from": false,
+   "what": "vineyard, winery and four wines",
+   "rows": [
+    [
+     "Classic tour and tasting, four wines",
+     "£30pp"
+    ],
+    [
+     "The same with lunch, Wednesdays and Fridays",
+     "£50pp"
+    ]
+   ]
+  },
+  "pattingham-vineyard": {
+   "price": 30,
+   "from": false,
+   "what": "May to October; £20 without alcohol",
+   "rows": [
+    [
+     "Vineyard tour and wine tasting",
+     "£30pp"
+    ],
+    [
+     "The tour without alcohol",
+     "£20pp"
+    ]
+   ]
+  },
+  "veenow": {
+   "price": 40,
+   "from": false,
+   "what": "four wines and a charcuterie board, Saturdays, May to September",
+   "rows": [
+    [
+     "Vineyard tour and tasting, adults",
+     "£40"
+    ],
+    [
+     "Ages 12 to 17, with soft drinks",
+     "£15"
+    ],
+    [
+     "Children up to 11",
+     "free"
+    ]
+   ]
+  },
+  "hanwell-wine-estate": {
+   "price": 32,
+   "from": false,
+   "what": "six wines, on Saturdays from 13 February",
+   "rows": [
+    [
+     "Hosted tour and tasting, six wines",
+     "£32pp"
+    ],
+    [
+     "Cheese board to go with it",
+     "£15"
+    ]
+   ]
+  },
+  "wolds-wine-estate": {
+   "price": 30,
+   "from": false,
+   "what": "Saturdays, May to October",
+   "rows": [
+    [
+     "Vineyard tour and tasting",
+     "£30pp"
+    ]
+   ]
+  },
+  "burnt-house-vineyard": {
+   "price": 25,
+   "from": true,
+   "what": "about 90 minutes",
+   "rows": [
+    [
+     "Tour and tasting, about 90 minutes",
+     "from £25pp"
+    ]
+   ]
+  },
+  "crouch-ridge-estate": {
+   "price": 40,
+   "from": false,
+   "what": "the Grand Tour, 11am",
+   "rows": [
+    [
+     "Grand Tour and tasting",
+     "£40pp"
+    ],
+    [
+     "Self-guided flight of three wines",
+     "from £17pp"
+    ]
+   ]
+  },
+  "dedham-vale-vineyard": {
+   "price": 30,
+   "from": false,
+   "what": "Saturdays from May; £45 with a picnic",
+   "rows": [
+    [
+     "Tour and tasting",
+     "£30pp"
+    ],
+    [
+     "Tour, tasting and picnic",
+     "£45pp"
+    ]
+   ]
+  },
+  "saffron-grange": {
+   "price": 25,
+   "from": true,
+   "what": "a tour and sparkling wine tasting",
+   "rows": [
+    [
+     "Vineyard tour and tasting",
+     "from £25pp"
+    ],
+    [
+     "Cheese or charcuterie plate",
+     "£14pp"
+    ]
+   ]
+  },
+  "valley-farm-vineyards": {
+   "price": 25,
+   "from": false,
+   "what": "90 minutes, all year",
+   "rows": [
+    [
+     "Tour and tasting, 90 minutes",
+     "£25pp"
+    ],
+    [
+     "With your own picnic, up to three hours",
+     "£30pp"
+    ],
+    [
+     "With their picnic",
+     "£40pp"
+    ],
+    [
+     "With build-your-own wood-fired pizza",
+     "£45pp"
+    ]
+   ]
+  },
+  "dunesforde": {
+   "price": 29,
+   "from": false,
+   "what": "a tour of the vines and the still wines; £39 with sparkling",
+   "rows": [
+    [
+     "Still Wine Experience",
+     "£29pp"
+    ],
+    [
+     "Classic Experience, still and sparkling",
+     "£39pp"
+    ]
+   ]
+  },
+  "loversall-vineyard": {
+   "price": 95,
+   "from": false,
+   "what": "3½ hours, with a tractor ride, a boat and a charcuterie board",
+   "rows": [
+    [
+     "Full tour, 3½ hours, with a boat ride and charcuterie",
+     "£95pp"
+    ]
+   ]
+  },
+  "the-dell-vineyard": {
+   "price": 25,
+   "from": false,
+   "what": "a tour and Welsh wines",
+   "rows": [
+    [
+     "Vineyard tour and tasting",
+     "£25pp"
+    ]
+   ]
+  },
+  "velfrey-vineyard": {
+   "price": 20,
+   "from": false,
+   "what": "a 90-minute tour",
+   "rows": [
+    [
+     "Vineyard tour voucher",
+     "£20pp"
+    ],
+    [
+     "Tour for two and a bottle of sparkling",
+     "£70"
+    ]
+   ]
+  },
+  "reservoir-view-vineyard": {
+   "price": 12.5,
+   "from": false,
+   "what": "90 minutes, with tea and Guernsey Gâche; children free",
+   "rows": [
+    [
+     "Vineyard tour, 90 minutes, with tea and Guernsey Gâche",
+     "£12.50pp"
+    ],
+    [
+     "Children",
+     "free"
+    ]
+   ]
+  },
+  "wyken-vineyards": {
+   "price": 25,
+   "from": false,
+   "what": "two still wines, a sparkling and a gin; April to September",
+   "rows": [
+    [
+     "Tour and tasting, April to September",
+     "£25pp"
+    ]
+   ]
+  },
+  "flint-vineyard": {
+   "price": 25,
+   "from": false,
+   "what": "two hours, four wines, Fridays and Sundays; under-18s free",
+   "rows": [
+    [
+     "Tour and tasting, two hours, four wines",
+     "£25pp"
+    ],
+    [
+     "Under-18s on the tour",
+     "free"
+    ],
+    [
+     "Guided tasting, 30 minutes",
+     "£15pp"
+    ],
+    [
+     "Two-course Sunday roast, January to April",
+     "£29.50"
+    ],
+    [
+     "Supper club, one Friday a month",
+     "£50"
+    ]
+   ]
+  },
+  "llanerch-vineyard": {
+   "price": 25,
+   "from": false,
+   "what": "60 to 90 minutes, three wines, all year",
+   "rows": [
+    [
+     "Wine tasting experience, 60 to 90 minutes, three wines",
+     "£25pp"
+    ],
+    [
+     "Three-course Sunday roast at Roots Restaurant",
+     "£40"
+    ]
+   ],
+   "tour": false
+  },
+  "halfpenny-green-vineyard": {
+   "price": 45,
+   "from": false,
+   "what": "with a two-course lunch, on set dates from February to October",
+   "rows": [
+    [
+     "Public guided tour with a tasting and two-course lunch",
+     "£45pp"
+    ],
+    [
+     "Wine tasting in the Wine Loft, with the self-guided trail",
+     "£25pp"
+    ],
+    [
+     "High tea",
+     "£26.95pp"
+    ],
+    [
+     "Campervan pitch",
+     "£9 a night"
+    ]
+   ]
+  },
+  "three-choirs-vineyard": {
+   "price": 45,
+   "from": true,
+   "tour": false,
+   "what": "five wines with small plates, weekends",
+   "rows": [
+    [
+     "Weekend tasting, five wines with food",
+     "from £45pp"
+    ],
+    [
+     "Private winery tour with a cheeseboard lunch, 10 to 20 people",
+     "£54.95pp"
+    ]
+   ]
+  }
+ }
+}

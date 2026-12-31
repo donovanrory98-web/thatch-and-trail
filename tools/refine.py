@@ -10,7 +10,8 @@
    from each estate's own At-a-glance facts.
 5. "What's on" boxes tagged data-until="YYYY-MM-DD" disappear from estate pages once that date has passed,
    so a page never advertises an event that has already happened. Tag dated boxes when you add them.
-6. The counts quoted at the top of hub and near pages are recounted from the vineyards on the page."""
+6. The counts quoted at the top of hub and near pages are recounted from the vineyards on the page.
+7. Every vineyard page lists the guides it appears in (GUIDES below), read from the guides themselves. Add a new guide to GUIDES."""
 import datetime, glob, html, os, re, sys
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -75,7 +76,7 @@ def hub_table(h):
                    + "".join(f"<td>{E(pick(f, k))}</td>" if pick(f, k) else '<td class="dash">&ndash;</td>' for k, _ in COLS) + "</tr>"
                    for s, n, t, v, f in rows)
     return (f'<section class="wrap cmpsec" id="compare"><h2>Compare these {len(rows)} vineyards</h2>'
-            '<p>Tours, food, rooms, dogs and the nearest station, as each estate told us or publishes it. A dash means we haven\'t confirmed it yet.</p>'
+            '<p>Tours, food, rooms, dogs and the nearest station, as each estate told us or publishes it. A dash means the estate hasn\'t said.</p>'
             f'<div class="cmpwrap" tabindex="0" role="region" aria-label="Vineyards compared"><table class="cmp"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div></section>')
 
 
@@ -96,8 +97,43 @@ def true_counts(h, V):
     return h
 
 
+# evergreen guides, most useful first: a vineyard page shows the first six that mention it
+GUIDES = [("vineyard-stays-uk", "Vineyard stays in England and Wales"), ("vineyard-restaurants-uk", "Vineyard restaurants in the UK"),
+          ("kent-vineyards-with-restaurants", "Kent vineyards with restaurants"), ("best-english-sparkling-wine", "Best English sparkling wine 2026"),
+          ("best-english-red-wine", "Best English red wine 2026"), ("best-english-rose-wine", "Best English rosé 2026"), ("best-english-white-wine", "Best English white wine 2026"), ("self-guided-vineyard-walks", "Walks without a tour"),
+          ("child-friendly-vineyards", "Child-friendly vineyards"), ("vineyards-in-winter", "Vineyards open in winter"),
+          ("dog-friendly-vineyards", "Dog-friendly vineyards"), ("vineyards-by-train", "Vineyards by train"),
+          ("vineyard-wedding-venues", "Vineyard wedding venues"), ("how-much-is-a-vineyard-tour", "What a vineyard tour costs")]
+
+
+def featured_in():
+    """{vineyard: [(guide, label), ...]} from the links inside each guide's own text (not its map or its menus)."""
+    out = {}
+    for g, label in GUIDES:
+        p = os.path.join(SITE, "guide", g + ".html")
+        if not os.path.exists(p):
+            continue
+        h = open(p, encoding="utf-8").read()
+        m = re.search(r"<main.*?</main>", h, re.S)
+        body = re.sub(r"<!--pic-->.*?<!--/pic-->", "", m.group(0), flags=re.S) if m else ""
+        for s in dict.fromkeys(re.findall(r'href="/v/([a-z0-9-]+)"', body)):
+            out.setdefault(s, []).append((g, label))
+    return out
+
+
+def guides_block(h, L):
+    h = re.sub(r"\s*<!--fg:start-->.*?<!--fg:end-->", "", h, flags=re.S)
+    if not L:
+        return h
+    block = ('<!--fg:start--><div class="sec"><h2>In our guides</h2><ul class="near">'
+             + "".join(f'<li><a href="/guide/{g}">{E(l)}</a></li>' for g, l in L[:6]) + "</ul></div><!--fg:end-->")
+    m = re.search(r'<div class="sec">\s*<h2>Also (?:on|in)\b.*?</ul>\s*</div>', h, re.S) or re.search(r'<h2>At a glance</h2>.*?</dl>\s*</div>', h, re.S)
+    return h[:m.end()] + "\n" + block + h[m.end():] if m else h
+
+
 def run():
     changed = 0
+    FG = featured_in()
     V = {a: b == "true" for a, b in re.findall(r'\{"s":"([a-z0-9-]+)","n":[^}]*?"v":(true|false)', open(os.path.join(SITE, "index.html"), encoding="utf-8").read())}
     for p in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
         h0 = h = open(p, encoding="utf-8").read()
@@ -107,6 +143,8 @@ def run():
         h = true_counts(h, V)
         if rel.startswith(("v/", "farms/")):
             h = clean_estate(h)
+        if rel.startswith("v/") and not rel.endswith("index.html"):
+            h = guides_block(h, FG.get(rel[2:-5], []))
         if rel.split("/")[0] in NOINDEX_DIRS and ROBOTS not in h and "</head>" in h:
             h = h.replace("</head>", ROBOTS + "\n</head>", 1)
         if rel.startswith("near/"):

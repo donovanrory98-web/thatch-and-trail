@@ -1,6 +1,6 @@
 # Thatch & Trail
 
-> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 155 vineyards and wineries open to visitors, 132 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
+> A free, independent guide to visiting vineyards in England, Wales and the Channel Islands: 160 vineyards and wineries open to visitors, 132 of them estate-verified. Each listing covers opening days, tours and tastings, food, places to stay, dogs and children, and how to get there without a car.
 
 "Estate-verified" means the estate itself confirmed the details to Thatch & Trail by email; the month of confirmation is shown on each page. Details not confirmed by the estate are labelled "From their website". Thatch & Trail does not accept payment for listings or reviews. Last updated 11 December 2026.
 
@@ -25,6 +25,32 @@
 - [Regions](https://thatchandtrail.com/regions/): one page per region
 - [Vineyards near you](https://thatchandtrail.com/near/): vineyards near major towns, nearest first, with distances
 - [What estate-verified means](https://thatchandtrail.com/verified)
+
+## Guides
+- [What a vineyard tour costs](https://thatchandtrail.com/guide/how-much-is-a-vineyard-tour): 88 vineyards compared, from £12.50 to £95.
+- [Vineyards open in winter](https://thatchandtrail.com/guide/vineyards-in-winter): Who’s open in January, who’s shut and until when.
+- [Vineyard walks without a tour](https://thatchandtrail.com/guide/self-guided-vineyard-walks): Free ones, the paid ones, and where you can’t wander.
+- [Vineyards by train](https://thatchandtrail.com/guide/vineyards-by-train): Grouped by station, with the walk or the taxi.
+- [Child-friendly vineyards](https://thatchandtrail.com/guide/child-friendly-vineyards): Where children can join the tour, and where they can’t.
+- [Dog-friendly vineyards](https://thatchandtrail.com/guide/dog-friendly-vineyards): What each vineyard told us about dogs.
+- [Vineyard tours and tastings](https://thatchandtrail.com/guide/vineyard-tours): How a tour works, and the best ones to start with.
+- [Find a vineyard](https://thatchandtrail.com/guide/find-a-vineyard): Search all 160 by place, lunch, rooms or tours.
+- [Vineyard restaurants in the UK](https://thatchandtrail.com/guide/vineyard-restaurants-uk): From a Michelin star to £29.50 roasts, by region.
+- [Kent vineyards with restaurants](https://thatchandtrail.com/guide/kent-vineyards-with-restaurants): Six for lunch and eight for a platter.
+- [Sussex vineyards with restaurants](https://thatchandtrail.com/guide/vineyards-with-restaurants): Thirteen, from pizza to a tasting menu.
+- [Vineyard stays in England and Wales](https://thatchandtrail.com/guide/vineyard-stays-uk): Hotels, cottages, lodges, huts and a campsite.
+- [Sussex vineyard stays](https://thatchandtrail.com/guide/vineyards-with-accommodation): Compared by size, price and what’s nearby.
+- [Vineyard wedding venues](https://thatchandtrail.com/guide/vineyard-wedding-venues): Spaces, guest numbers and rooms.
+- [Best English sparkling wine](https://thatchandtrail.com/guide/best-english-sparkling-wine): All 41 gold medals from 2026, and where to taste them.
+- [Best English red wine](https://thatchandtrail.com/guide/best-english-red-wine): Every one of the 37 medal winners.
+- [Best English rosé](https://thatchandtrail.com/guide/best-english-rose-wine): All 37 still medals and nine sparkling golds.
+- [Best English white wine](https://thatchandtrail.com/guide/best-english-white-wine): 15 golds, and every Bacchus with a medal.
+- [English vineyards in numbers](https://thatchandtrail.com/guide/english-vineyards-in-numbers): Counts by county, free to download.
+- [In Sussex](https://thatchandtrail.com/guide/which-sussex-vineyard): Picks for lunch, a first tour, dogs and no car.
+- [In Kent](https://thatchandtrail.com/guide/which-kent-vineyard): All 23 compared side by side.
+- [In Hampshire](https://thatchandtrail.com/guide/which-hampshire-vineyard): Ten, from drop-in to private tour.
+- [In Surrey](https://thatchandtrail.com/guide/which-surrey-vineyard): Close to London and easy by train.
+- [In the South West](https://thatchandtrail.com/guide/which-south-west-vineyard): Cornwall, Devon, Dorset, Somerset and Wiltshire.
 
 ## Regions
 - [Sussex vineyards](https://thatchandtrail.com/sussex/)
@@ -60,14 +86,6 @@
 - [Vineyards near Reading](https://thatchandtrail.com/near/reading)
 - [Vineyards near Tunbridge Wells](https://thatchandtrail.com/near/tunbridge-wells)
 - [Vineyards near Winchester](https://thatchandtrail.com/near/winchester)
-
-## Guides
-- [Vineyards by train from London](https://thatchandtrail.com/guide/vineyards-by-train)
-- [Vineyards with restaurants](https://thatchandtrail.com/guide/vineyards-with-restaurants)
-- [Vineyards with accommodation](https://thatchandtrail.com/guide/vineyards-with-accommodation)
-- [Vineyards open in winter](https://thatchandtrail.com/guide/vineyards-in-winter)
-- [Vineyard wedding venues](https://thatchandtrail.com/guide/vineyard-wedding-venues)
-- [Sussex wine trails](https://thatchandtrail.com/trail/)
 
 ## Newly verified (November 2026)
 - [High Clandon Estate Vineyard](https://thatchandtrail.com/v/high-clandon): A small sparkling wine estate on the Clandon Downs, with Tour, Talk, Tasting on Open Days, a summer art and sculpture show, and views across the Surrey Hills to the London skyline.
@@ -111,6 +129,13 @@
 - [Writtle Sunflowers](https://thatchandtrail.com/farms/writtle-sunflowers): A pick-your-own flower field at Writtle near Chelmsford in Essex, with sunflowers, mixed flower and plum patches, evening events and classes, celebrating its 25th year in 2027.
 - [Four Elms Fruit Farm](https://thatchandtrail.com/farms/four-elms-fruit-farm): A family-run apple farm at Harpford near Sidmouth in Devon, with 14 apple varieties, award-winning single-variety juices and ciders, and an Apple Shed open to visitors through the apple season.
 - [The Longdown Farm Shop](https://thatchandtrail.com/farms/longdown-farm-shop): A farm shop at the entrance to Longdown Activity Farm at Ashurst in the New Forest, stocking meat, cheese, eggs and other local produce from Hampshire and the Isle of Wight, open every day.
+
+## From their own websites (31 December 2026)
+- [Wyken Vineyards](https://thatchandtrail.com/v/wyken-vineyards): A Suffolk vineyard best known for lunch. The Leaping Hare, in a 400-year-old barn, has held a Michelin Bib Gourmand for more than 20 years, and there’s a farmers’ market every Saturday.
+- [Flint Vineyard](https://thatchandtrail.com/v/flint-vineyard): The Norfolk winery whose red won gold in 2026. Tours are £25 on Fridays and Sundays, there’s lunch from Wednesday to Sunday, and children come round for nothing.
+- [Llanerch Vineyard](https://thatchandtrail.com/v/llanerch-vineyard): A vineyard with its own hotel, two minutes from the M4 in the Vale of Glamorgan. Sunday roasts at Roots Restaurant, £25 tastings all year, and two rooms for people with dogs.
+- [Three Choirs Vineyard](https://thatchandtrail.com/v/three-choirs-vineyard): One of England’s oldest vineyards, planted in 1973 near Newent. Come for Sunday lunch, a tasting with small plates at the weekend, or a night in a lodge among the vines.
+- [Halfpenny Green Wine Estate](https://thatchandtrail.com/v/halfpenny-green-vineyard): A day out more than a tasting. A 30-acre vineyard near Wolverhampton that opens every day, with a restaurant, a craft village and a small zoo, plus £45 tours with lunch.
 
 ## Newly verified (December 2026)
 - [Loversall Vineyard](https://thatchandtrail.com/v/loversall-vineyard): A vineyard on Loversall Farm near Doncaster, with adventure tours from May to September that include a wine tasting, a charcuterie board, a boat ride and a tram ride around the farm and vineyard.

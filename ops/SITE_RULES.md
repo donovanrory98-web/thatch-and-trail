@@ -21,3 +21,8 @@ tools/pictures.py runs last on every deploy. It puts the map on each page, gives
 - Never use AI-made pictures of a place, and never put a pin on a home address.
 - Keep the credit "Contains OS data © Crown copyright and database right". It is a condition of using the maps.
 - Event and calendar pages use the area map, because their lists change every week.
+
+## Guides (31 Dec 2026)
+The plan and the queue are in ops/ARTICLES.md. National guides are built by _build/build_v61_articles.py from data/tour_prices_all.json, data/winegb_2026.json and the lists in the script.
+Rebuild order after any change: build_v65_five, v62, v61, v59, v63, v64, then the netlify.toml command, tools/maps.py, tools/pictures.py and tools/check_site.py. New guides go in GUIDES in tools/refine.py, which lists them on every vineyard page they mention.
+The Sussex diary, the homepage strip and the seasonal calendars rebuild themselves from data/events.json. Homepage and Sussex pictures are vineyards' own photos with a credit; keep it that way.
