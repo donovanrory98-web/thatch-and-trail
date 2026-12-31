@@ -1,0 +1,179 @@
+{
+ "about": "What one bottle costs in the winery's own online shop, read on 31 December 2026, before delivery. 'now' means the shop has moved on from the vintage that won the medal. 'gone' means it said sold out that day. 'like' is ours, from the maker's own notes. Key: maker|wine, as in winegb_2026.json. Re-read each quarter.",
+ "checked": "2026-12-31",
+ "prices": {
+  "Balfour|Liberty’s Bacchus": {
+   "price": 25,
+   "url": "https://balfourwinery.com/product/libertys-bacchus/",
+   "like": "Crisp apple, rose and citrus spice. 12.5%"
+  },
+  "Vagabond|Vagabond Bacchus": {
+   "price": 25,
+   "url": "https://shop.vagabondwines.co.uk/products/vagabond-winery-english-bacchus",
+   "like": "Nettle, lemon zest and elderflower. 11%"
+  },
+  "Camel Valley|Darnibole Bacchus": {
+   "price": 19.95,
+   "url": "https://www.camelvalley.com/shop/2023-camel-valley-darnibole-bacchus",
+   "like": "Sharp and crisp, from one slope. 13%"
+  },
+  "Hattingley Valley|Entice": {
+   "price": 27,
+   "url": "https://hattingleyvalley.com/products/entice-2025",
+   "like": "Sweet: pineapple, lychee and lemon curd"
+  },
+  "Birchden|The Gregarious Goose": {
+   "price": 19.95,
+   "url": "https://www.birchdenvineyards.co.uk/products/the-gregarious-goose-2025",
+   "like": "Lemon sherbet, pear and a little elderflower"
+  },
+  "Burnt House|Burnt House Bacchus": {
+   "price": 21,
+   "url": "https://www.burnthousevineyard.co.uk/product-page/burnt-house-bacchus-2025",
+   "like": "Elderflower and green apple. 12%"
+  },
+  "Chapel Down|Chapel Down Bacchus": {
+   "price": 16,
+   "url": "https://chapeldown.com/products/bacchus-2026",
+   "like": "Elderflower, grapefruit and tropical fruit. 12%",
+   "now": "2025"
+  },
+  "Chapel Down|Kit’s Coty Bacchus": {
+   "price": 36,
+   "url": "https://chapeldown.com/products/kits-coty-bacchus-2023",
+   "like": "Pineapple, melon and grapefruit, from French oak. 12.5%"
+  },
+  "Three Choirs|Three Choirs Bacchus": {
+   "price": 19,
+   "url": "https://shop.three-choirs-vineyards.co.uk/product/bacchus/",
+   "like": "Peach, lime and herbs. 12.3%"
+  },
+  "Veenow|Origin": {
+   "price": 22,
+   "url": "https://veenow.co.uk/product/origin-2024/",
+   "like": "Lemon, elderflower and peach. 11%"
+  },
+  "Winklestone|Organic Bacchus": {
+   "price": 19.5,
+   "url": "https://www.winklestone.co.uk/shop/p/bacchus-wine-el8n2",
+   "like": "Dry and light. Sold as Organic White"
+  },
+  "Flint Vineyard|Fumé": {
+   "price": 20,
+   "url": "https://www.flintvineyard.com/products/fume",
+   "like": "A rounder style, from Norfolk and Essex grapes",
+   "gone": true
+  },
+  "Lyme Bay|Bacchus Block": {
+   "price": 21.99,
+   "url": "https://lymebaywinery.co.uk/product/bacchus-block-2025/",
+   "like": "Tropical fruit, blackcurrant leaf and lime"
+  },
+  "Rowfant|Rowfant Bacchus": {
+   "price": 17.5,
+   "url": "https://www.therowfantvineyard.co.uk/product-page/still-bacchus-2025",
+   "like": "Elderflower, gooseberry and grapefruit",
+   "now": "2025"
+  },
+  "Tuffon Hall|Amelie Bacchus": {
+   "price": 18.5,
+   "url": "https://tuffonhall.co.uk/product/2024-english-bacchus-single-bottle/",
+   "like": "Very dry, with white pepper"
+  },
+  "Vagabond|Dios Mío": {
+   "price": 27,
+   "url": "https://shop.vagabondwines.co.uk/products/vagabond-urban-winery-dios-mio-bacchus2025",
+   "like": "Pink grapefruit, jasmine and ginger. 11.5%",
+   "now": "2025"
+  },
+  "Woodchester Valley|Orpheus": {
+   "price": 26,
+   "url": "https://www.woodchestervalleyvineyard.co.uk/products/orpheus-bacchus-2023",
+   "like": "Stone fruit and herbs, from their oldest vines"
+  },
+  "Two Beacons|Bacchus": {
+   "price": 16,
+   "url": "https://twobeaconsvineyard.com/products/2024-bacchus-11-5-abv-1",
+   "like": "Elderflower, nettle, grapefruit and lime. 11.5%"
+  },
+  "Flint Vineyard|Précoce": {
+   "price": 20,
+   "url": "https://www.flintvineyard.com/products/precoce",
+   "like": "Made to be fruity, from Norfolk and Essex grapes"
+  },
+  "Simpsons|Rabbit Hole Pinot Noir": {
+   "price": 32,
+   "url": "https://simpsonswine.com/products/rabbit-hole-pinot-noir-2025",
+   "like": "Made from their ripest fruit",
+   "now": "2025"
+  },
+  "Three Choirs|Pinot Noir Précoce": {
+   "price": 19.99,
+   "url": "https://shop.three-choirs-vineyards.co.uk/buy-wine/",
+   "like": "Red berries, allspice, black pepper and vanilla",
+   "gone": true
+  },
+  "Two Beacons|Pinot Noir Précoce": {
+   "price": 24,
+   "url": "https://twobeaconsvineyard.com/products/2024-pinot-noir-precoce-12-abv",
+   "like": "Cherry and blackcurrant, half of it from oak. 12%"
+  },
+  "Lyme Bay Winery|Lyme Bay Pinot Noir": {
+   "price": 27.5,
+   "url": "https://lymebaywinery.co.uk/product/pinot-noir-2024/",
+   "like": "Firm and fruity, aged in oak. Will keep"
+  },
+  "Vagabond|Vagabond Pinot Noir": {
+   "price": 28,
+   "url": "https://shop.vagabondwines.co.uk/products/vagabond-urban-winery-english-pinot-noir2025",
+   "like": "Morello cherry, bramble and black pepper. 13%",
+   "now": "2025"
+  },
+  "Balfour|Luke’s Pinot Noir 2025": {
+   "price": 30,
+   "url": "https://balfourwinery.com/product/lukes-pinot-noir/",
+   "like": "Cherry, raspberry and a little spice. 12.5%"
+  },
+  "Woodchester Valley|Pinot Noir": {
+   "price": 42,
+   "url": "https://www.woodchestervalleyvineyard.co.uk/products/pinot-noir-2022",
+   "like": "Black cherry and bramble. Their first since 2018"
+  },
+  "Ashling Park|Estate Selection Pinot Noir": {
+   "price": 29.5,
+   "url": "https://ashlingpark.co.uk/product/2022-estate-selection-pinot-noir/",
+   "like": "Their best red grapes of 2022. A trophy winner in 2024"
+  },
+  "Burnt House|Pinot Noir Précoce": {
+   "price": 26,
+   "url": "https://www.burnthousevineyard.co.uk/product-page/burnt-house-pinot-noir-2024",
+   "like": "Red cherry, blackberry and plum. Sold as Pinot Noir. 12%"
+  },
+  "Blackbook|Nightjar Reserve": {
+   "price": 37.5,
+   "url": "https://www.blackbookwinery.com/shop",
+   "like": "The oldest one here, from a winery in London"
+  },
+  "Mousehall|Tidebrook The Tipping Point Pinot Noir": {
+   "price": 36,
+   "url": "https://www.mousehall.com/products/tidebrook-the-tipping-point-pinot-noir",
+   "like": "Ten months in French oak. 11%"
+  },
+  "Oxney|Woodhouse Pinot": {
+   "price": 27,
+   "url": "https://oxneyestate.com/shop/woodhouse-pinot/",
+   "like": "Light, fruity and organic. Three kinds of Pinot"
+  },
+  "Warehorne|Oasthouse Pinot Noir": {
+   "price": 22,
+   "url": "https://www.warehornevineyard.co.uk/products/oasthouse-estate-pinot-noir",
+   "like": "Raspberry, cranberry and baked peach. 12%"
+  },
+  "Sandridge Barton|East Field Pinot Noir": {
+   "price": 33,
+   "url": "https://shop.sandridgebarton.com/products/sandridge-barton-east-field-pinot-noir-2024",
+   "like": "Darker fruit and a little spice, 20 months in old French oak",
+   "now": "2024"
+  }
+ }
+}

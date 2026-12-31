@@ -1050,12 +1050,6 @@ main>.prose{max-width:1220px;margin:0 auto;padding-left:clamp(18px,4vw,38px);pad
 main>.prose>*{max-width:74ch}
 footer .legal-links{max-width:1220px;margin:0 auto!important;padding:0 clamp(18px,4vw,38px) 26px}
 
-/* stack:start */
-@media(max-width:700px){table.cmp.stack{min-width:0;display:block}table.stack thead{position:absolute;left:-9999px}table.stack tbody,table.stack tr{display:block}
-table.stack tr{padding:11px 14px;border-bottom:1px solid var(--line);line-height:1.5}table.stack th,table.stack td{border:0;padding:0}table.stack tbody th{display:block}table.stack td{display:inline}
-table.stack td:first-of-type{font-weight:700}table.stack td+td::before{content:" · ";color:#A39C95}}
-/* stack:end */
-
 /* find:start */
 .vf{position:sticky;top:64px;z-index:5;background:var(--paper,#fff);border-block:1px solid var(--line);padding:14px 0;margin:6px 0 22px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
 .vf[hidden]{display:none}.vf label{font-weight:700}.vf select{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;margin-left:6px}
@@ -1065,3 +1059,9 @@ table.stack td:first-of-type{font-weight:700}table.stack td+td::before{content:"
 .vl h3{margin:0 0 2px;font-size:1.12rem}.vl .fw{margin:0 0 6px;font-size:.93rem;opacity:.8}.vl dl{margin:0;font-size:.93rem;line-height:1.5}.vl dl div{margin-top:3px}.vl dt{display:inline;font-weight:700}.vl dt:after{content:": "}.vl dd{display:inline;margin:0}
 @media(max-width:700px){.vf{position:static}}
 /* find:end */
+
+/* stack:start */
+@media(max-width:700px){table.cmp.stack{min-width:0;display:block}table.stack thead{position:absolute;left:-9999px}table.stack tbody,table.stack tr{display:block}
+table.stack tr{padding:11px 14px;border-bottom:1px solid var(--line);line-height:1.5}table.stack th,table.stack td{border:0;padding:0}table.stack tbody th{display:block}table.stack td{display:inline}
+table.stack td:first-of-type{font-weight:700}table.stack td+td::before{content:" · ";color:#A39C95}}
+/* stack:end */

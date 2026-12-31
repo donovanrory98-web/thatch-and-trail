@@ -82,8 +82,9 @@
   "why": "'beacon down vineyard' pos 9.8"
  },
  "v/bluestone-vineyard.html": {
-  "title": "Bluestone Vineyard, Salisbury: Opening Hours & Tours",
-  "why": "'bluestone vineyard' pos 10.1; page has confirmed opening hours"
+  "title": "Bluestone Vineyard, Salisbury: Opening Hours & £32.50 Tours",
+  "description": "Open from Tuesday to Sunday for a glass, or £8 for a walk round with a map. Guided tours start at £32.50, at weekends from April and once a month in winter.",
+  "why": "v70: says what the page has"
  },
  "v/black-chalk.html": {
   "title": "Black Chalk Vineyard: Tours, Prices & Lunch, Test Valley",
@@ -95,9 +96,9 @@
   "why": "'chapel down winery' and 'chapel down wine tasting' pos 28-29"
  },
  "v/court-garden-vineyard.html": {
-  "title": "Court Garden Vineyard, Ditchling: Tours, Tastings & Picnics",
-  "why": "312 impr at pos 8.8, 0 clicks; question queries about tours, cheese tour, picnics",
-  "description": "Wine & cheese and sparkling tours April to October, a winter winery experience to March, and Saturday picnic lunches in summer. Checked with the estate."
+  "title": "Court Garden, Ditchling: Tours from £27.50, Picnics & Walks",
+  "description": "Wine and cheese tours or sparkling tours from April to October, a winery visit in winter, and picnics on summer Saturdays. What each costs and who it suits.",
+  "why": "v70: says what the page has"
  },
  "trail/haywards-heath-ditchling.html": {
   "title": "Vineyards Near Haywards Heath & Ditchling: 7 to Visit",
@@ -126,49 +127,45 @@
   "title": "The Rother Wine Triangle: {n} Vineyards Near Rye",
   "why": "'rother wine triangle' 127 impr in Nov at pos 42, split across /trail/, the weekend page and Charles Palmer; this is the page that should own it"
  },
- "guide/christmas-at-the-vineyard.html": {
-  "title": "Vineyard Christmas Markets & Tastings 2026",
-  "description": "Vineyard Christmas markets, festive tastings and cellar-door hours over Christmas 2026, with every date confirmed by the estate itself.",
-  "why": "9 Dec: queries 'vineyard christmas market', 'kinsbrook vineyard christmas market' at positions 9-16 with 0 clicks; title now leads with the words people search"
- },
  "v/brecks-vineyard.html": {
-  "title": "Brecks Vineyard, Norfolk: Cellar Door Hours & Tastings",
-  "description": "Brecks Vineyard's cellar door opens Monday and Friday, 10am to 2pm, plus Slow Sundays and last-Friday evenings in the barn. Checked with the estate.",
-  "why": "292 impr at pos 8.2, 0 clicks (Sep-Dec 2026); lead with verified hours like Nyetimber"
+  "title": "Brecks Vineyard, Norfolk: Opening Times, Tastings & Events",
+  "description": "The cellar door opens on Mondays and Fridays, 10am to 2pm. There are Slow Sundays, last-Friday evenings in the barn, and a tasting about every six weeks.",
+  "why": "v70: says what the page has"
  },
  "v/knotfield-vines.html": {
-  "title": "Knotfield Vines, Leeds: Vineyard Tours & Tastings",
-  "description": "Guided tours at Rawdon near Leeds (2027 dates out in January), dogs welcome, over-18s only, plus the Cabin bar and bottle shop. Checked with the estate.",
-  "why": "'knotfield vineyard tour' 87 impr at pos 10"
+  "title": "Knotfield Vines, Leeds: Vineyard Tours at Rawdon in 2027",
+  "description": "Guided vineyard tours at Rawdon, near Horsforth, for over-18s. The 2027 dates come out in January. Dogs are welcome, and there’s parking if you ask first.",
+  "why": "v70: says what the page has"
  },
  "v/newick-wine-estate.html": {
-  "title": "Newick Wine Estate, East Sussex: Tours & Tastings",
-  "description": "Tours May to September on Fridays and Saturdays at 11:30am, cheese and charcuterie plates, and dogs on leads welcome. Checked with the estate.",
-  "why": "94 impr at pos 8.4, 0 clicks; description was cut off"
+  "title": "Newick Wine Estate: Friday & Saturday Vineyard Tours",
+  "description": "Tours at 11.30am on Fridays and Saturdays from May to September, with cheese and charcuterie. Dogs on leads are welcome. Take the bus from Haywards Heath.",
+  "why": "v70: says what the page has"
  },
  "v/rowfant-vineyard.html": {
-  "title": "Rowfant Vineyard, West Sussex: Summer Tours & Tastings",
-  "description": "Pre-booked tours with a three-wine tasting on summer weekends, May or June to harvest, and two rescue donkeys to meet. No dogs. Checked with the estate.",
-  "why": "pos 5-14, 0 clicks"
+  "title": "Rowfant Vineyard, West Sussex: £16 Tours, Dates & Booking",
+  "description": "A tour with three wines is £16 and you have to book. They run on summer weekends, from May or June until harvest, and you’ll meet two rescue donkeys. No dogs.",
+  "why": "v70: says what the page has"
  },
  "v/bailey-hills.html": {
-  "title": "Bailey Hills Vineyard, Bishop's Stortford: Tours & Tastings",
-  "description": "Tours and sparkling tastings all year, Fridays and Saturdays at 12:30pm and 3pm, open Fridays until 9pm. A 6-minute taxi from Bishop's Stortford station.",
-  "why": "90 impr at pos 12.7"
+  "title": "Bailey Hills, Bishop’s Stortford: £25 Tours & Opening Times",
+  "description": "Tours with a sparkling tasting are £25, booked online. Open on Saturdays from February and Thursday to Saturday from May. Six minutes by taxi from the station.",
+  "why": "v70: says what the page has"
  },
  "v/pattingham-vineyard.html": {
-  "title": "Pattingham Vineyard, Wolverhampton: Tours & Café",
-  "description": "The SIP coffee shop opens Wednesday to Saturday, 10am to 4pm, and tours with charcuterie and four still wines run May to October. Dogs on leads welcome.",
-  "why": "96 impr at pos 10.8; description was cut off"
+  "title": "Pattingham Vineyard, Wolverhampton: £30 Tours & Coffee Shop",
+  "description": "The coffee shop opens Wednesday to Saturday, 10am to 4pm. Tours with four wines and charcuterie are £30, from May to October. Dogs on leads are welcome.",
+  "why": "v70: says what the page has"
  },
  "v/new-hall-wine-estate.html": {
-  "title": "New Hall Wine Estate, Purleigh, Essex: Tours & Tastings",
-  "description": "Cellar Door Saturdays from Easter to mid-September, plus Friday Tour & Tastings and open days. Shepherd huts next door. Checked with the estate.",
-  "why": "pos 5-14, 0 clicks; description was cut off"
+  "title": "New Hall Wine Estate, Purleigh: Saturday Cellar Door & Tours",
+  "description": "The cellar door opens on Saturdays from Easter to mid-September. There are four Friday tours with a tasting and two open days, with shepherd huts next door.",
+  "why": "v70: says what the page has"
  },
  "v/highdown-vineyard.html": {
-  "title": "Highdown Vineyard, Worthing: Visits & Group Tastings",
-  "why": "'highdown vineyard' 26 impr at pos 12; add town"
+  "title": "Highdown Vineyard, Worthing: Group Visits, Food & Weddings",
+  "description": "Highdown takes groups for tours and tastings by appointment. There’s food on site and it hosts weddings. Goring-by-Sea station is 10 minutes away.",
+  "why": "v70: says what the page has"
  },
  "v/the-mount-vineyard.html": {
   "title": "The Mount Vineyard, Sevenoaks: Tastings & Restaurant",
@@ -202,5 +199,767 @@
  "wales/index.html": {
   "title": "Welsh Vineyards to Visit: Tours & Wine Tasting in Wales",
   "why": "weak generic title with brand suffix"
+ },
+ "v/1276-wines.html": {
+  "title": "1276 Wines, Ledbury: £40 Tours or Self-Guided Visits",
+  "why": "v70: says what the page has"
+ },
+ "v/abingworth-vineyard.html": {
+  "title": "Abingworth Vineyard, West Sussex: Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/albourne-estate.html": {
+  "title": "Albourne Estate, near Hassocks: Tours, Tastings & Free Trail",
+  "description": "Saturday tours with four wines and Sussex cheeses, May to September, from £64 for two. The Tasting Room opens on summer weekends and the trail is free.",
+  "why": "v70: says what the page has"
+ },
+ "v/albury-vineyard.html": {
+  "title": "Albury Organic Vineyard: £27.50 Tours, Opening Times & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/alder-vineyard.html": {
+  "title": "Alder Vineyard, Devon: Breakfast, Lunch & Vineyard Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/aldwick-estate.html": {
+  "title": "Aldwick Estate, near Bristol: Sunday & Monday Vineyard Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/all-angels-vineyard.html": {
+  "title": "All Angels Vineyard, Berkshire: £27.50 Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/ambriel-redfold-vineyards.html": {
+  "title": "Ambriel at Redfold Vineyards, Sussex: Tours Most Days",
+  "why": "v70: says what the page has"
+ },
+ "v/ark-wines-mount-farm.html": {
+  "title": "ARK Wines at Mount Farm Vineyards: Opening Times & Lunch",
+  "why": "v70: says what the page has"
+ },
+ "v/artelium-wine-estate.html": {
+  "title": "Artelium, near Ditchling: £30 Tours, Lunch & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/astley-vineyard.html": {
+  "title": "Astley Vineyard, Worcestershire: £40 Tours, Shop & Huts",
+  "why": "v70: says what the page has"
+ },
+ "v/balfour-winery.html": {
+  "title": "Balfour Winery (Hush Heath), Kent: £50 Tours & Lunch",
+  "why": "v70: says what the page has"
+ },
+ "v/bantham-vineyard.html": {
+  "title": "Bantham Vineyard, Devon: Tours, Beach Bar & Evening Drinks",
+  "why": "v70: says what the page has"
+ },
+ "v/barnsole-vineyard.html": {
+  "title": "Barnsole Vineyard, Kent: £20 Tours, Opening Times & Platters",
+  "why": "v70: says what the page has"
+ },
+ "v/biddenden-vineyards.html": {
+  "title": "Biddenden Vineyards, Kent: £30 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/birchden-vineyards.html": {
+  "title": "Birchden Vineyards: £35 Tours, Opening Times & Café",
+  "why": "v70: says what the page has"
+ },
+ "v/bolney-wine-estate.html": {
+  "title": "Bolney Wine Estate: Tours from £30, Tastings, Café & Lunch",
+  "why": "v70: says what the page has"
+ },
+ "v/bosue-vineyard.html": {
+  "title": "Bosue Vineyard, St Ewe: Group Visits & Where to Buy the Wine",
+  "why": "v70: says what the page has"
+ },
+ "v/breezy-ridge-vineyard.html": {
+  "title": "Breezy Ridge Vineyard, Dorset: Tasting Flights & Sunday Roast",
+  "why": "v70: says what the page has"
+ },
+ "v/bride-valley.html": {
+  "title": "Bride Valley Vineyard, Dorset: £25 Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/burn-valley-vineyard.html": {
+  "title": "Burn Valley Vineyard, Norfolk: Saturday Tastings & Wine Bar",
+  "why": "v70: says what the page has"
+ },
+ "v/burnt-house-vineyard.html": {
+  "title": "Burnt House Vineyard, Suffolk: Opening Days & Tours from £25",
+  "description": "Open on Thursday evenings and from Friday to Sunday all year, with food from the Vineyard Kitchen. Tours with a tasting start at £25. Near Stowmarket.",
+  "why": "v70: says what the page has"
+ },
+ "v/busi-jacobsohn-wine-estate.html": {
+  "title": "Busi Jacobsohn Wine Estate: £32 Tours & Open Days",
+  "why": "v70: says what the page has"
+ },
+ "v/camel-valley.html": {
+  "title": "Camel Valley Vineyard, Bodmin: £20 Tours & Opening Times",
+  "description": "The shop and terrace open Monday to Friday, 10am to 5pm. A tour with four wines is £20 and the Wednesday evening Grand Tour is £30. It’s on the Camel Trail.",
+  "why": "v70: says what the page has"
+ },
+ "v/candover-brook.html": {
+  "title": "Candover Brook, Hampshire: Private Tours & Open Days",
+  "why": "v70: says what the page has"
+ },
+ "v/carlton-towers.html": {
+  "title": "Carlton Towers, Yorkshire: Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/carr-taylor-vineyard.html": {
+  "title": "Carr Taylor Vineyard, near Hastings: Shop, Tours & Tastings",
+  "why": "v70: says what the page has"
+ },
+ "v/carvers-hill-estate.html": {
+  "title": "Carvers Hill Estate, Wiltshire: £35 Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/charles-palmer-vineyards.html": {
+  "title": "Charles Palmer Vineyards, East Sussex: Opening Times & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/chartham-vineyard.html": {
+  "title": "Chartham Vineyard, Kent: £25 Tours, Opening Times & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/chase-end-vineyard.html": {
+  "title": "Chase End Vineyard, Bromesberrow: Visits by Appointment",
+  "why": "v70: says what the page has"
+ },
+ "v/chet-valley-vineyard.html": {
+  "title": "Chet Valley Vineyard, Norwich: Tour Days from April & Events",
+  "why": "v70: says what the page has"
+ },
+ "v/chiltern-valley.html": {
+  "title": "Chiltern Valley Winery: £25 Tours, Shop Hours & B&B",
+  "description": "A winery, brewery and liqueur maker at Old Luxters near Henley. The shop opens every day, 9am to 5pm, and the £25 tour with a tasting is for over-18s. No dogs.",
+  "why": "v70: says what the page has"
+ },
+ "v/crouch-ridge-estate.html": {
+  "title": "Crouch Ridge Estate, Essex: £40 Tours, Stays & Opening Times",
+  "description": "Open Friday to Sunday, 11am to 6pm, March to October. The Grand Tour with a tasting is £40, or try three wines. Seven minutes on foot from Althorne station.",
+  "why": "v70: says what the page has"
+ },
+ "v/davenport-vineyards.html": {
+  "title": "Davenport Vineyards, Kent: Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/dedham-vale-vineyard.html": {
+  "title": "Dedham Vale Vineyard, Essex: £30 Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/denbies.html": {
+  "title": "Denbies Wine Estate, Dorking: Train Tour, Tastings & Lunch",
+  "description": "The vineyard train runs from January to October and indoor tastings all year. There are three places to eat and a hotel, 15 minutes’ walk from Dorking station.",
+  "why": "v70: says what the page has"
+ },
+ "v/domaine-evremond.html": {
+  "title": "Domaine Evremond, Kent: £60 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/dunesforde.html": {
+  "title": "Dunesforde: £29 Tours, Opening Times & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/everflyht.html": {
+  "title": "Everflyht, Ditchling: Workshops, Events & How to Visit",
+  "description": "Everflyht in Ditchling runs workshops and events, so check its dates before you set off. Where it is, the nearest station and four more vineyards close by.",
+  "why": "v70: says what the page has"
+ },
+ "v/exton-park.html": {
+  "title": "Exton Park, Hampshire: £50 Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/fairmile-vineyard.html": {
+  "title": "Fairmile Vineyard, Henley: £18 Tours & Cellar Door Hours",
+  "description": "Tours with two sparkling wines are £18, by appointment on any day of the year, and children come free. Dogs welcome. Half an hour’s walk from Henley station.",
+  "why": "v70: says what the page has"
+ },
+ "v/four-daughters-vineyard.html": {
+  "title": "Four Daughters Vineyard, Kent: Blossom Walks, Cherry Picking",
+  "why": "v70: says what the page has"
+ },
+ "v/glyndwr-vineyard.html": {
+  "title": "Glyndwr Vineyard, Cowbridge: Saturday Tours, Lunch & Llamas",
+  "why": "v70: says what the page has"
+ },
+ "v/godstone-vineyards.html": {
+  "title": "Godstone Vineyards, Surrey: Opening Times & Lunch",
+  "why": "v70: says what the page has"
+ },
+ "v/gorsley-vineyard.html": {
+  "title": "Gorsley Vineyard, Kent: £20 Tours, Open Days & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/greyfriars-vineyard.html": {
+  "title": "Greyfriars Vineyard, Guildford: Opening Days, Tours & Walks",
+  "why": "v70: says what the page has"
+ },
+ "v/gusbourne-estate.html": {
+  "title": "Gusbourne Estate, Kent: £50 Tours, Opening Times & Platters",
+  "why": "v70: says what the page has"
+ },
+ "v/gutter-and-stars.html": {
+  "title": "Gutter & Stars, Cambridge: Thursday Tastings & Open Days",
+  "why": "v70: says what the page has"
+ },
+ "v/ham-street-wines.html": {
+  "title": "Ham Street Wines, Kent: Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/hambledon-vineyard.html": {
+  "title": "Hambledon Vineyard, Hampshire: £35 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/hanwell-wine-estate.html": {
+  "title": "Hanwell Wine Estate: £32 Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/harrow-and-hope.html": {
+  "title": "Harrow & Hope, Marlow: Fizzy Fridays, Tours & Wine Sales",
+  "description": "Fizzy Fridays run on summer evenings from June to August. Tour dates go to the mailing list, and you can buy wine Monday to Friday, 9am to 4.30pm. Dogs welcome.",
+  "why": "v70: says what the page has"
+ },
+ "v/hattingley-valley.html": {
+  "title": "Hattingley Valley, Hampshire: £30 Winery Tours & Shop Hours",
+  "description": "Winery tours with a tasting are £30, on Saturdays and Sundays, and on Fridays from spring to harvest. The cellar door opens Monday to Friday, 9am to 5pm.",
+  "why": "v70: says what the page has"
+ },
+ "v/helme-edge-vineyard.html": {
+  "title": "Helme Edge Vineyard, Huddersfield: Daily Tastings & Platters",
+  "why": "v70: says what the page has"
+ },
+ "v/heron-farm.html": {
+  "title": "Heron Farm, Honiton: Opening Times & Saturday Vineyard Tours",
+  "description": "Open Friday and Saturday, 9am to 9pm, and Sunday and Monday, 9am to 4pm. Closed midweek. Vineyard tours are at 10.30am on Saturdays, April to October.",
+  "why": "v70: says what the page has"
+ },
+ "v/hidden-spring.html": {
+  "title": "Hidden Spring Vineyard, Horam: Opening Times & Weekend Tours",
+  "description": "Open Wednesday to Sunday in summer, noon to 5.30pm, and Thursday to Sunday in winter. Tours run at weekends from April to November, with music and food trucks.",
+  "why": "v70: says what the page has"
+ },
+ "v/high-clandon.html": {
+  "title": "High Clandon Estate Vineyard, Surrey: £30 Tours & Open Days",
+  "why": "v70: says what the page has"
+ },
+ "v/humbleyard-vineyard.html": {
+  "title": "Humbleyard Vineyard, Norwich: Farm Shop Hours & a Short Walk",
+  "why": "v70: says what the page has"
+ },
+ "v/kenton-park-estate.html": {
+  "title": "Kenton Park Estate, Devon: Wine Safari, Grill & Safari Huts",
+  "why": "v70: says what the page has"
+ },
+ "v/kinsbrook-vineyard.html": {
+  "title": "Kinsbrook Vineyard, West Sussex: £30 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/langham-wine-estate.html": {
+  "title": "Langham Wine Estate, Dorset: Opening Times, Tours & Lunch",
+  "why": "v70: says what the page has"
+ },
+ "v/larkhill-vineyard.html": {
+  "title": "Larkhill Vineyard, Tetbury: £38 Tours & Saturday Cellar Door",
+  "description": "Saturday tours with four wines and a cheese platter are £38, from April to October. The cellar door opens on Saturdays, noon to 5pm. Dogs on a lead are welcome.",
+  "why": "v70: says what the page has"
+ },
+ "v/leonardslee-wine-estate.html": {
+  "title": "Leonardslee Wine Estate: £36.50 Buggy Tour & Brunch Club",
+  "why": "v70: says what the page has"
+ },
+ "v/leventhorpe-vineyard.html": {
+  "title": "Leventhorpe Vineyard, Leeds: Opening Hours & Buying the Wine",
+  "why": "v70: says what the page has"
+ },
+ "v/limeburn-hill-vineyard.html": {
+  "title": "Limeburn Hill Vineyard, Somerset: £20 Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/little-waddon-vineyard.html": {
+  "title": "Little Waddon Vineyard, Dorset: Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/llaethliw.html": {
+  "title": "Llaethliw, Ceredigion: Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/loversall-vineyard.html": {
+  "title": "Loversall Vineyard, Doncaster: £95 Tour by Boat & Tractor",
+  "description": "A 3½-hour tour near Doncaster on set days from May to September: a tractor ride, a boat, a tasting and a charcuterie board, for £95. Dogs on leads welcome.",
+  "why": "v70: says what the page has"
+ },
+ "v/lyme-bay-winery.html": {
+  "title": "Lyme Bay Winery, Axminster: Opening Times & £35 Tastings",
+  "description": "The cellar door opens Tuesday to Friday, 10am to 4.30pm, with a break at 12.30. Guided tastings with seven wines are £35, on Fridays or Saturdays at 1.30pm.",
+  "why": "v70: says what the page has"
+ },
+ "v/marlbank-vineyard.html": {
+  "title": "Marlbank Vineyard, Malvern: £40 Tours, May to September",
+  "why": "v70: says what the page has"
+ },
+ "v/marlow-valley-vineyard.html": {
+  "title": "Marlow Valley Vineyard: Summer Pop-Ups, Tours & 2027 Dates",
+  "description": "A family vineyard 10 to 20 minutes’ walk from Marlow. Tours, tastings and summer pop-ups run on set dates, and the 2027 ones come out in spring. Dogs on a lead.",
+  "why": "v70: says what the page has"
+ },
+ "v/mereworth-wines.html": {
+  "title": "Mereworth Wines, Kent: Opening Days, Bar & Tours from £30",
+  "description": "The bar, kitchen and terrace open Thursday to Sunday, in an old oast. Tours with a tasting are £30 midweek, £35 at weekends or £48 with Friday night pizza.",
+  "why": "v70: says what the page has"
+ },
+ "v/mousehall-distillery-and-vineyard.html": {
+  "title": "Mousehall Distillery & Vineyard: Tours, Platters & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/nine-oaks-vineyard.html": {
+  "title": "Nine Oaks Vineyard, Kent: Saturday Tours, April to September",
+  "why": "v70: says what the page has"
+ },
+ "v/northbrook-vineyard.html": {
+  "title": "Northbrook Vineyard, Hampshire: Is It Open Yet? 2027 Plans",
+  "description": "Not yet. You can order online and collect from the vineyard near Bishop’s Waltham, and tours, tastings and events are planned for 2027. No dogs, please.",
+  "why": "v70: says what the page has"
+ },
+ "v/nutbourne-vineyard.html": {
+  "title": "Nutbourne Vineyard, West Sussex: £35 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/nyetimber.html": {
+  "title": "Nyetimber Vineyard Tours: Can You Visit? Price & 2027 Dates",
+  "description": "Only on an Open Day Tour. They were £50 in 2026 and sold out. Dates for 2027 are due between January and March, and the newsletter hears first. No drop-ins.",
+  "why": "v70: says what the page has"
+ },
+ "v/oast-wood.html": {
+  "title": "Oast Wood, Kent: Opening Times, Lunch & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/oastbrook-estate.html": {
+  "title": "Oastbrook Estate, East Sussex: Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/off-the-line-vineyard.html": {
+  "title": "Off The Line Vineyard, East Sussex: £25 Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/otium-wine-estate.html": {
+  "title": "Otium Wine Estate, Alton: Restaurant Opens February 2027",
+  "why": "v70: says what the page has"
+ },
+ "v/oxney-organic-estate.html": {
+  "title": "Oxney Organic Estate, East Sussex: Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/polgoon-vineyard.html": {
+  "title": "Polgoon Vineyard, Cornwall: Tours, Opening Times & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/poulton-hill-estate.html": {
+  "title": "Poulton Hill Vineyard, Cirencester: Opening Times, £30 Tours",
+  "description": "The cellar door opens Tuesday to Friday, 9am to 4pm, and Saturday, 11am to 3pm, all year. Summer tours are £30, winter tastings £20, and the bar opens in May.",
+  "why": "v70: says what the page has"
+ },
+ "v/quoins-organic-vineyard.html": {
+  "title": "Quoins Organic Vineyard, Wiltshire: Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/raimes.html": {
+  "title": "Raimes, Hampshire: Tours, Opening Times, Stays & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/rathfinny-wine-estate.html": {
+  "title": "Rathfinny Wine Estate: Opening Times, Tastings & Free Walk",
+  "description": "The Cellar Door pours tastings every day from 10am and you can just turn up. There’s a free 5km walk, restaurants, rooms at Flint Barns, and summer tours.",
+  "why": "v70: says what the page has"
+ },
+ "v/reservoir-view-vineyard.html": {
+  "title": "Reservoir View Vineyard, Guernsey: £12.50 Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/ridgeview-wine-estate.html": {
+  "title": "Ridgeview, Ditchling: £35 Tours, £20 Tastings & Restaurant",
+  "why": "v70: says what the page has"
+ },
+ "v/roebuck-estates.html": {
+  "title": "Roebuck Estates, West Sussex: £30 Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/rowton-vineyard.html": {
+  "title": "Rowton Vineyard, Shrewsbury: Cellar Door by Appointment",
+  "why": "v70: says what the page has"
+ },
+ "v/saddle-goose.html": {
+  "title": "Saddle Goose, Frome: Saturday Cellar Door & Wine Tastings",
+  "description": "An urban winery 30 seconds from Frome station. From late February the cellar door opens on Saturdays, noon to 9pm, with a tasting at 2pm. Dogs are welcome.",
+  "why": "v70: says what the page has"
+ },
+ "v/saffron-grange.html": {
+  "title": "Saffron Grange, Essex: Tours from £25 & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/sandridge-barton.html": {
+  "title": "Sandridge Barton Wines, Devon: £25 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/sedlescombe-organic.html": {
+  "title": "Sedlescombe Organic, East Sussex: £25 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/silverhand-estate.html": {
+  "title": "Silverhand Estate, Kent: Opening Times & Land Rover Tours",
+  "description": "The cellar door opens every day from 11am, until 6pm in the week and 10pm on Fridays and Saturdays. Tours go by vintage Land Rover, Friday to Sunday.",
+  "why": "v70: says what the page has"
+ },
+ "v/simpsons-wine-estate.html": {
+  "title": "Simpsons’ Wine Estate, Kent: £45 Tours & Platters",
+  "why": "v70: says what the page has"
+ },
+ "v/squerryes.html": {
+  "title": "Squerryes, Westerham: Vineyard Tours, Tastings & Restaurant",
+  "why": "v70: says what the page has"
+ },
+ "v/st-hilary-vineyard.html": {
+  "title": "St Hilary Vineyard, Vale of Glamorgan: Tours & a Cottage",
+  "why": "v70: says what the page has"
+ },
+ "v/stanlake-park.html": {
+  "title": "Stanlake Park, Berkshire: Tours, Opening Times, Stays & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/stopham-vineyard.html": {
+  "title": "Stopham Vineyard, Pulborough: Saturday Tours & Tastings",
+  "why": "v70: says what the page has"
+ },
+ "v/sugrue-south-downs.html": {
+  "title": "Sugrue South Downs: £55 Tours, Dinners & Sunday Lunch",
+  "description": "Two-hour tours with a tasting, cheese and charcuterie are £55, Thursday to Saturday at 11am or 2.30pm. Closed for the harvest in September and October.",
+  "why": "v70: says what the page has"
+ },
+ "v/terlingham-vineyard.html": {
+  "title": "Terlingham Vineyard, Kent: Tours from £40, Platters & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/the-b58-winery.html": {
+  "title": "The B58 Winery, New Forest: Events & Where to Buy the Wine",
+  "why": "v70: says what the page has"
+ },
+ "v/the-dell-vineyard.html": {
+  "title": "The Dell Vineyard, Monmouthshire: £25 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/the-grange.html": {
+  "title": "The Grange, Hampshire: £25 Tours, Opening Times & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/the-secret-vineyard.html": {
+  "title": "The Secret Vineyard: Tours & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/tickerage-vineyard.html": {
+  "title": "Tickerage Vineyard, East Sussex: Open Days & Private Tastings",
+  "why": "v70: says what the page has"
+ },
+ "v/tillingham-estate.html": {
+  "title": "Tillingham Estate, East Sussex: £40 Tours, Lunch & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/tilsmore.html": {
+  "title": "Tilsmore, East Sussex: Tours, Opening Times & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/tinwood-estate.html": {
+  "title": "Tinwood Estate, West Sussex: £21 Tours, Lunch, Stays & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/trevibban-mill.html": {
+  "title": "Trevibban Mill, Cornwall: £25 Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/valley-farm-vineyards.html": {
+  "title": "Valley Farm Vineyards, Suffolk: £25 Tours, Pizza & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/veenow.html": {
+  "title": "Veenow: £40 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/velfrey-vineyard.html": {
+  "title": "Velfrey Vineyard, Pembrokeshire: £20 Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/walsingham-estate-vineyard.html": {
+  "title": "Walsingham Estate Vineyard, Norfolk: Crypt Tastings & Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/warden-abbey-vineyard.html": {
+  "title": "Warden Abbey Vineyard, Bedfordshire: Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/warehorne-vineyard.html": {
+  "title": "Warehorne Vineyard, Kent: £15 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/wellhayes-vineyard.html": {
+  "title": "Wellhayes Vineyard, Devon: Tours, Opening Times & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/westwell-wine-estates.html": {
+  "title": "Westwell Wine Estates, Kent: £28 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/weyborne.html": {
+  "title": "Weyborne, Haslemere: £45 Saturday Tours & Tastings",
+  "why": "v70: says what the page has"
+ },
+ "v/white-castle-vineyard.html": {
+  "title": "White Castle Vineyard: Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/white-heron-estate.html": {
+  "title": "White Heron Estate, Herefordshire: E-Bike Tours & Cottages",
+  "why": "v70: says what the page has"
+ },
+ "v/wildwood-vineyard.html": {
+  "title": "Wildwood Vineyard: £20 Tours & Platters",
+  "why": "v70: says what the page has"
+ },
+ "v/winding-wood-vineyard.html": {
+  "title": "Winding Wood Vineyard, Newbury: £30 Saturday Tours",
+  "why": "v70: says what the page has"
+ },
+ "v/winklestone-vineyard.html": {
+  "title": "Winklestone Vineyard, East Sussex: £20 Tours & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "v/wiston-estate.html": {
+  "title": "Wiston Estate: £30 Tours, £10 Tastings & Chalk Restaurant",
+  "why": "v70: says what the page has"
+ },
+ "v/wolds-wine-estate.html": {
+  "title": "Wolds Wine Estate: £30 Tours, Opening Times & Stays",
+  "why": "v70: says what the page has"
+ },
+ "v/woodchester-valley.html": {
+  "title": "Woodchester Valley Vineyard: £30 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "v/woodchurch-wine-estate.html": {
+  "title": "Woodchurch Wine Estate, Kent: £30 Tours & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "farms/bocketts-farm-park.html": {
+  "title": "Bocketts Farm Park, Leatherhead: Lambing Dates & Pig Racing",
+  "description": "A farm park with a pig race every day and lambing at February half term and Easter. Book ahead. Dogs can sit outside at the tearooms but not come in.",
+  "why": "v70: says what the page has"
+ },
+ "farms/brogdale-collections.html": {
+  "title": "Brogdale, Faversham: Orchard Walks, Fruit Picking & Festivals",
+  "description": "Walk the orchards any day of the year, 10am to 4pm, and pick your own fruit from 12 June to the end of October. The Wine & Cider Festival is 28 to 29 August.",
+  "why": "v70: says what the page has"
+ },
+ "farms/bucklebury-farm.html": {
+  "title": "Bucklebury Farm Park: Deer Safari, Lamb Feeding & Soft Play",
+  "description": "See the deer by tractor ride in spring and summer, bottle-feed lambs in April, and meet newborn calves. There’s indoor soft play, and dogs can come to the café.",
+  "why": "v70: says what the page has"
+ },
+ "farms/burcot-farm.html": {
+  "title": "Burcot Farm, Hampshire: Christmas Trees, Wreaths & Hog Roast",
+  "why": "v70: says what the page has"
+ },
+ "farms/cammas-hall-farm.html": {
+  "title": "Cammas Hall Farm, Essex: Pick Your Own, Tea Barn & Maze",
+  "why": "v70: says what the page has"
+ },
+ "farms/castle-farm.html": {
+  "title": "Castle Farm, Shoreham: Lavender Dates, Shop & Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "farms/charlies-farm-shop.html": {
+  "title": "Charlie’s Farm Shop, Bury: Opening Times, Butcher & Fish",
+  "why": "v70: says what the page has"
+ },
+ "farms/clives-fruit-farm.html": {
+  "title": "Clive’s Fruit Farm, Upton: Pick Your Own & Café Times",
+  "description": "Pick strawberries and raspberries from about June, and apples and pears from late August. The café opens Tuesday to Sunday. Dogs on leads can come picking.",
+  "why": "v70: says what the page has"
+ },
+ "farms/crockford-bridge-farm.html": {
+  "title": "Crockford Bridge Farm, Addlestone: Fruit Picking & Pumpkins",
+  "why": "v70: says what the page has"
+ },
+ "farms/drewtons.html": {
+  "title": "Drewton’s, South Cave: Farm Shop, Restaurant & Walk Times",
+  "why": "v70: says what the page has"
+ },
+ "farms/eves-hill-farm.html": {
+  "title": "Eves Hill Farm, Norfolk: Farm Shop Hours & Adults-Only Camping",
+  "why": "v70: says what the page has"
+ },
+ "farms/farmer-palmers.html": {
+  "title": "Farmer Palmer’s, Dorset: 2027 Opening & Lambing for Under-8s",
+  "why": "v70: says what the page has"
+ },
+ "farms/felderland-farm.html": {
+  "title": "Felderland Farm, Sandwich: Pick Your Own, Tulips & Pumpkins",
+  "description": "Free to get in, with a punnet each to pick. Summer fruit from 1 June, Tuesday to Sunday, 9am to 4pm, tulips in April and pumpkins in late October. No dogs.",
+  "why": "v70: says what the page has"
+ },
+ "farms/four-elms-fruit-farm.html": {
+  "title": "Four Elms Fruit Farm, Sidmouth: Apple Shed Opening Times",
+  "why": "v70: says what the page has"
+ },
+ "farms/goodwood-farm-shop.html": {
+  "title": "Goodwood Farm Shop: Opening Times, Estate Cheese & Dogs",
+  "why": "v70: says what the page has"
+ },
+ "farms/grooms-farm-shop.html": {
+  "title": "Groom’s Farm Shop, Ivinghoe: Opening Times & Butcher",
+  "why": "v70: says what the page has"
+ },
+ "farms/high-house-fruit-farm.html": {
+  "title": "High House Fruit Farm, Suffolk: Pick Your Own & Shop Hours",
+  "why": "v70: says what the page has"
+ },
+ "farms/kenyon-hall-farm.html": {
+  "title": "Kenyon Hall Farm: Fruit Picking Tickets, Shop & Events",
+  "why": "v70: says what the page has"
+ },
+ "farms/loddington-farm.html": {
+  "title": "Loddington Farm: Tap Opening Times, Shop, Trail & Pumpkins",
+  "description": "The farm shop opens every day and the Loddington Tap from Wednesday to Sunday, with food trucks and a farm trail at weekends. Pumpkins from 16 October 2027.",
+  "why": "v70: says what the page has"
+ },
+ "farms/longdown-farm-shop.html": {
+  "title": "Longdown Farm Shop, New Forest: Opening Times & Hampers",
+  "description": "Open every day, 10am to 4.30pm, at the entrance to Longdown Activity Farm near Ashurst. Local meat, cheese and eggs, hampers made to order, and gluten-free too.",
+  "why": "v70: says what the page has"
+ },
+ "farms/manor-farm-fruits.html": {
+  "title": "Manor Farm Fruits, Tamworth: Pick Your Own & Tulips 2027",
+  "why": "v70: says what the page has"
+ },
+ "farms/new-house-farm-shop.html": {
+  "title": "New House Farm Shop, Faygate: Opening Times, Tea Room & PYO",
+  "why": "v70: says what the page has"
+ },
+ "farms/oakchurch-farm-shop.html": {
+  "title": "Oakchurch Farm Shop, Hereford: Opening Times & Restaurant",
+  "description": "Open Monday to Saturday, 9am to 5.30pm, and Sunday, 10.30am to 4.30pm, with hot food until 3pm. On the Brecon Road at Staunton on Wye in Herefordshire.",
+  "why": "v70: says what the page has"
+ },
+ "farms/quex-barn.html": {
+  "title": "Quex Barn, Birchington: Butcher, Fishmonger & Opening Times",
+  "description": "Open every day from 9am. The butcher sells the farm’s own beef and lamb, the fishmonger is there Wednesday to Saturday, and the restaurant serves until 3pm.",
+  "why": "v70: says what the page has"
+ },
+ "farms/roves-farm.html": {
+  "title": "Roves Farm, near Swindon: Shop, Butcher & Lambing Dates 2027",
+  "why": "v70: says what the page has"
+ },
+ "farms/silcocks-farm.html": {
+  "title": "Silcocks Farm, Tenterden: Café Times, Breakfast & Butcher",
+  "why": "v70: says what the page has"
+ },
+ "farms/the-balloon-tree.html": {
+  "title": "The Balloon Tree, York: Café Times, Pick Your Own & Play",
+  "why": "v70: says what the page has"
+ },
+ "farms/the-macs-farm.html": {
+  "title": "The Mac’s Farm, Ditchling: Eggs, Camping & 2027 Events",
+  "why": "v70: says what the page has"
+ },
+ "farms/trehane-blueberry-pyo.html": {
+  "title": "Trehane Blueberry Picking, Wimborne: Dates, Times & Café",
+  "why": "v70: says what the page has"
+ },
+ "farms/trenchmore-farm.html": {
+  "title": "Trenchmore Farm, Cowfold: Taproom Opening Times & Farm Walk",
+  "why": "v70: says what the page has"
+ },
+ "farms/writtle-sunflowers.html": {
+  "title": "Writtle Sunflowers: 2027 Dates, Tickets & Late Openings",
+  "why": "v70: says what the page has"
+ },
+ "farms/wroxham-barns.html": {
+  "title": "Wroxham Barns: Shops, Café, Adventure Farm & Lambing 2027",
+  "description": "The shops and café are free to visit. The Adventure Farm needs a ticket and reopens on 16 January 2027. Lambing Live is 12 to 20 February and at Easter.",
+  "why": "v70: says what the page has"
+ },
+ "near/ashford.html": {
+  "title": "Vineyards near Ashford: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/bath.html": {
+  "title": "Vineyards near Bath: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/brighton.html": {
+  "title": "Vineyards near Brighton: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/canterbury.html": {
+  "title": "Vineyards near Canterbury: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/cheltenham.html": {
+  "title": "Vineyards near Cheltenham: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/chichester.html": {
+  "title": "Vineyards near Chichester: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/dorchester.html": {
+  "title": "Vineyards near Dorchester: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/exeter.html": {
+  "title": "Vineyards near Exeter: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/guildford.html": {
+  "title": "Vineyards near Guildford: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/hastings.html": {
+  "title": "Vineyards near Hastings: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/hereford.html": {
+  "title": "Vineyards near Hereford: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/leeds.html": {
+  "title": "Vineyards near Leeds: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/london.html": {
+  "title": "Vineyards near London: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/maidstone.html": {
+  "title": "Vineyards near Maidstone: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/petersfield.html": {
+  "title": "Vineyards near Petersfield: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/reading.html": {
+  "title": "Vineyards near Reading: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/tenterden.html": {
+  "title": "Vineyards near Tenterden: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
+ },
+ "near/tunbridge-wells.html": {
+  "title": "Vineyards near Tunbridge Wells: {n} to Visit & Taste",
+  "why": "v70: says what the page has"
+ },
+ "near/winchester.html": {
+  "title": "Vineyards near Winchester: {n} for Tours & Wine Tasting",
+  "why": "v70: says what the page has"
  }
 }

@@ -1,4 +1,4 @@
-"""v66, 31 Dec 2026: guides to one named vineyard restaurant each. The Swan at Chapel Down, Chalk at Wiston and The Leaping Hare at Wyken.
+"""v66, 31 Dec 2026: guides to one named vineyard restaurant each. The Swan at Chapel Down, Chalk at Wiston, The Leaping Hare at Wyken and Roots at Llanerch.
 Why: a rival's second biggest page is about a single vineyard restaurant, and people search these two by name with "menu".
 Facts: each restaurant's own website and menus, read on 31 December 2026. Re-read the menus each quarter. Safe to run again.
 Uses guide(), table(), faq() and the rest from build_v61_articles.py, so the pages look the same."""
@@ -82,10 +82,34 @@ guide('the-leaping-hare-wyken', 'The Leaping Hare at Wyken: Opening Times, Menu 
  + more(('/v/wyken-vineyards', 'Wyken: tours and the market'), ('/guide/the-swan-chapel-down', 'The Swan at Chapel Down, Kent'), LUNCH),
  ['wyken-vineyards', 'burnt-house-vineyard', 'flint-vineyard'], 'The Leaping Hare at Wyken', ('/east/', 'East of England vineyards'))
 
+guide('llanerch-sunday-lunch', 'Llanerch Vineyard Sunday Lunch: Roots Menu, Prices & Times', 'Sunday lunch at Roots, Llanerch Vineyard’s restaurant: £40 for three courses or £25 for a roast, what’s on the menu, when it’s served, dogs and service.',
+ 'Sunday lunch at Llanerch Vineyard: menu, prices and times',
+ 'Three courses are £40 at Roots, the restaurant at [llanerch-vineyard|Llanerch Vineyard] in the Vale of Glamorgan. A roast on its own is £25. It’s served every Sunday from noon and again in the evening, two minutes from Junction 34 of the M4.',
+ h2('What it costs') + tab('Sunday lunch prices at Roots, Llanerch', ('', 'Price', 'Good to know'), [
+   ('Three courses', '£40', 'Any starter, main and dessert'), ('A roast or another main', '£25', 'Every main is the same price'), ('A starter or a dessert', '£10', 'Cheese is £10 too'), ('Sides', '£6 to £7', 'Cauliflower cheese is £7. Sides aren’t part of the £40'), ('Llanerch sparkling, white or rosé', '£9 a glass, £45 a bottle', 'A 175ml glass of the still white is £9.50')])
+ + p('Two courses come to £35, so having a third only costs you £5 more. They add 12.5% for service, which is optional. It’s card only.')
+ + h3('What two of you will pay') + ul('<b>Three courses each and a glass of Llanerch sparkling:</b> £98, or £110.25 with service.', '<b>A roast each and a 175ml glass of white:</b> £69, or £77.63 with service.')
+ + p('That’s our sum from the menu.')
+ + h2('What’s on the menu?')
+ + p('Three roasts: braised featherblade of beef, slow-cooked shoulder of lamb with red onion jam, and stuffed free-range turkey. They all come with Yorkshire pudding, roast potatoes and vegetables. There’s also fish of the day with creamy mash.',
+     'To start, it’s things like oxtail ragu on brioche, a smoked haddock croquette or firecracker prawns. Afterwards there’s sticky toffee pudding, crumble, cheesecake or Welsh cheese.')
+ + p('If you don’t eat meat, there are two mains: gnocchi with smoked beetroot, and a chickpea and polenta cake with mushroom gravy. The menu marks a vegan starter but no vegan main, so ask when you book.')
+ + h2('When is it served?') + p('The website gives two sets of times. One says noon to 4pm and 6pm to 8pm, and the menu says noon to 4.30pm and 6.30pm to 9pm. Book for between noon and 4pm, or 6.30pm and 8pm, and you’ll be right either way.', 'Roasts are only served inside. You can have a drink on the terrace before or after, looking over the vines.')
+ + h2('Can you bring the dog?') + p('There’s a dog-friendly part of the restaurant for lunch from Monday to Saturday, and dogs can come into the bar and onto the terrace. The Sunday page doesn’t mention them, so check before you turn up with one.')
+ + h2('Lunch on other days') + p('Lunch runs from noon to 4pm, Monday to Saturday. The winter 2027 menu has braised beef with smoked cheddar mash, hake in a chowder with chorizo, Welsh sirloin, and a miso aubergine curry that’s vegan. The kitchen has two AA Rosettes.',
+     'It doesn’t show prices for the mains. The hotel’s dinner offers allow £50 each for three courses, so use that as a guide.')
+ + h2('Make a day of it') + ul('<b>A tasting:</b> £25 for an hour to an hour and a half with three of its Cariad wines, all year. Book your table for at least 90 minutes after it starts.', '<b>A walk:</b> there’s a short one through the woods and round two lakes on the estate.', '<b>Stay over:</b> on some Sundays there’s a room, breakfast and £40 each towards the three courses as one package. It isn’t on over bank holidays, and you book dinner separately.')
+ + p('[glyndwr-vineyard|Glyndwr] near Cowbridge has a Saturday tour with lunch and llamas, and [st-hilary-vineyard|St Hilary] has a cottage by the vines.')
+ + faq([('Do you need to book Sunday lunch at Llanerch?', 'Book if you can. The website takes bookings online for Sundays, and it’s where they ask about any allergies.'), ('Is Llanerch open for Sunday dinner?', 'Yes. The roast menu is served again in the evening.'), ('Where is Llanerch Vineyard?', 'At Hensol in the Vale of Glamorgan, CF72 8GG, two minutes’ drive from Junction 34 of the M4.')])
+ + src(f'From Llanerch Vineyard’s own website and menus, read on {DAY}. The Sunday menu is a sample, so dishes change.')
+ + more(('/v/llanerch-vineyard', 'Llanerch: tastings and rooms'), ('/guide/chalk-restaurant-wiston', 'Chalk at Wiston, Sussex'), LUNCH),
+ ['llanerch-vineyard', 'glyndwr-vineyard', 'st-hilary-vineyard'], 'Sunday lunch at Llanerch', ('/wales/', 'Welsh vineyards'))
+
 # links from the guides that already list them
 for q, old, new in (('guide/vineyard-restaurants-uk.html', '<td>The Swan</td>', '<td><a href="/guide/the-swan-chapel-down">The Swan</a></td>'), ('guide/kent-vineyards-with-restaurants.html', 'The Swan', '<a href="/guide/the-swan-chapel-down">The Swan</a>'),
                     ('guide/vineyard-restaurants-uk.html', '<td>Chalk</td>', '<td><a href="/guide/chalk-restaurant-wiston">Chalk</a></td>'), ('guide/vineyards-with-restaurants.html', 'Chalk', '<a href="/guide/chalk-restaurant-wiston">Chalk</a>'),
-                    ('guide/vineyard-restaurants-uk.html', '<td>The Leaping Hare</td>', '<td><a href="/guide/the-leaping-hare-wyken">The Leaping Hare</a></td>')):
+                    ('guide/vineyard-restaurants-uk.html', '<td>The Leaping Hare</td>', '<td><a href="/guide/the-leaping-hare-wyken">The Leaping Hare</a></td>'),
+                    ('guide/vineyard-restaurants-uk.html', '<td>Roots Restaurant</td>', '<td><a href="/guide/llanerch-sunday-lunch">Roots Restaurant</a></td>'), ('v/llanerch-vineyard.html', 'Roots Restaurant', '<a href="/guide/llanerch-sunday-lunch">Roots Restaurant</a>')):
     s = rd(q); i = s.find('<main')
     if new in s: continue
     j = s.find(old, s.find('</h1>', i)); k = j

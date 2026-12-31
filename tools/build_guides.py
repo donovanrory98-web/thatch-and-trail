@@ -741,9 +741,9 @@ def home_guides():
          + [(f"guide/{x}", "Dog-friendly vineyards in " + x.split("dog-friendly-vineyards-")[1].replace("-", " ").title()) for x in g if x.startswith("dog-friendly-vineyards-")]),
         ("By train", [("guide/vineyards-by-train", "Vineyards by train")]
          + [(f"guide/{x}", "Vineyards near " + x[len("vineyards-near-"):-len("-station")].replace("-", " ").title() + " station") for x in g if x.startswith("vineyards-near-") and x.endswith("-station")]),
-        ("English wine", [("guide/best-english-sparkling-wine", "Best English sparkling wine 2026"), ("guide/best-english-white-wine", "Best English white wine 2026"), ("guide/best-english-rose-wine", "Best English rosé 2026"), ("guide/best-english-red-wine", "Best English red wine 2026")]),
+        ("English wine", [("guide/best-english-sparkling-wine", "Best English sparkling wine 2026"), ("guide/best-english-white-wine", "Best English white wine 2026"), ("guide/best-english-rose-wine", "Best English rosé 2026"), ("guide/best-english-red-wine", "Best English red wine 2026"), ("guide/best-english-bacchus", "Best English Bacchus"), ("guide/best-english-pinot-noir", "Best English Pinot Noir")]),
         ("Plan a visit", [("guide/", "All vineyard guides"), ("guide/how-much-is-a-vineyard-tour", "What a vineyard tour costs"), ("guide/vineyards-in-winter", "Vineyards open in winter"), ("guide/self-guided-vineyard-walks", "Vineyard walks"),
-                          ("guide/child-friendly-vineyards", "Child-friendly vineyards"), ("guide/vineyard-restaurants-uk", "Vineyard restaurants in the UK"), ("guide/kent-vineyards-with-restaurants", "Kent vineyards with restaurants"), ("guide/the-swan-chapel-down", "The Swan at Chapel Down"), ("guide/chalk-restaurant-wiston", "Chalk at Wiston Estate"), ("guide/the-leaping-hare-wyken", "The Leaping Hare at Wyken"), ("guide/vineyard-stays-uk", "Vineyard stays in England and Wales"),
+                          ("guide/child-friendly-vineyards", "Child-friendly vineyards"), ("guide/vineyard-restaurants-uk", "Vineyard restaurants in the UK"), ("guide/kent-vineyards-with-restaurants", "Kent vineyards with restaurants"), ("guide/the-swan-chapel-down", "The Swan at Chapel Down"), ("guide/chalk-restaurant-wiston", "Chalk at Wiston Estate"), ("guide/the-leaping-hare-wyken", "The Leaping Hare at Wyken"), ("guide/llanerch-sunday-lunch", "Sunday lunch at Llanerch, Wales"), ("guide/vineyard-stays-uk", "Vineyard stays in England and Wales"),
                           ("guide/vineyard-tours", "Vineyard tours"), ("guide/vineyard-wedding-venues", "Vineyard wedding venues"), ("guide/english-vineyards-in-numbers", "English vineyards in numbers"), ("guide/vineyards-with-restaurants", "Sussex vineyards with restaurants"),
                           ("guide/vineyards-with-accommodation", "Sussex vineyard stays"), ("trail/horsham-arun-valley", "Horsham vineyards"), ("trail/rother-wine-triangle", "Rother Wine Triangle"),
                           ("trail/haywards-heath-ditchling", "Vineyards near Haywards Heath"), ("farms/", "Farm shops and pick-your-own")]),
@@ -928,7 +928,8 @@ def event_pages(items, meta):
             if len(title) > 60:
                 title = f"{name}, {i['name'][:60 - len(name) - 16].rsplit(' ', 1)[0]} ({st:%-d %b})"
         GONE[f"events/{es}"] = f"/{i['kind']}/{i['slug']}"
-        desc = f"{name} at {i['name']}{', ' + i['town'] if i['town'] else ''} on {when_txt}. Details, booking and how to get there."[:158]
+        base = f"{name} at {i['name']}{', ' + i['town'] if i['town'] else ''} on {when_txt}."
+        desc = next((base + x for x in (" Details, booking and how to get there.", " Details and how to book.", " How to book.") if len(base + x) <= 158), base)  # never stop in the middle of a sentence
         ld = [{"@context": "https://schema.org", "@type": "Event", "name": full,
                "startDate": st.isoformat(), "endDate": end.isoformat(),
                "eventStatus": "https://schema.org/EventScheduled",

@@ -100,12 +100,12 @@ def true_counts(h, V):
 # evergreen guides, most useful first: a vineyard page shows the first six that mention it
 GUIDES = [("vineyard-stays-uk", "Vineyard stays in England and Wales"), ("vineyard-restaurants-uk", "Vineyard restaurants in the UK"),
           ("kent-vineyards-with-restaurants", "Kent vineyards with restaurants"), ("best-english-sparkling-wine", "Best English sparkling wine 2026"),
-          ("best-english-red-wine", "Best English red wine 2026"), ("best-english-rose-wine", "Best English rosé 2026"), ("best-english-white-wine", "Best English white wine 2026"), ("self-guided-vineyard-walks", "Walks without a tour"),
+          ("best-english-red-wine", "Best English red wine 2026"), ("best-english-rose-wine", "Best English rosé 2026"), ("best-english-white-wine", "Best English white wine 2026"), ("best-english-bacchus", "Best English Bacchus, with prices"), ("best-english-pinot-noir", "Best English Pinot Noir, with prices"), ("self-guided-vineyard-walks", "Walks without a tour"),
           ("child-friendly-vineyards", "Child-friendly vineyards"), ("vineyards-in-winter", "Vineyards open in winter"),
           ("dog-friendly-vineyards", "Dog-friendly vineyards"), ("vineyards-by-train", "Vineyards by train"),
           ("vineyard-wedding-venues", "Vineyard wedding venues"), ("how-much-is-a-vineyard-tour", "What a vineyard tour costs"),
           ("the-swan-chapel-down", "Lunch at The Swan, Chapel Down"), ("chalk-restaurant-wiston", "Lunch at Chalk, Wiston Estate"),
-          ("the-leaping-hare-wyken", "Lunch at The Leaping Hare, Wyken")]
+          ("the-leaping-hare-wyken", "Lunch at The Leaping Hare, Wyken"), ("llanerch-sunday-lunch", "Sunday lunch at Llanerch: menu and prices")]
 
 
 def featured_in():

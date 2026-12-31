@@ -12,29 +12,49 @@ self-guided-vineyard-walks, child-friendly-vineyards, best-english-sparkling-win
 and /guide/ (every guide in one place). New vineyard pages: Wyken, Flint, Llanerch, Three Choirs, Halfpenny Green.
 
 Later the same day (built by _build/build_v66_restaurants.py, one named restaurant each, every price from its own menu): the-swan-chapel-down, chalk-restaurant-wiston,
-the-leaping-hare-wyken. christmas-at-the-vineyard was rebuilt so it lasts (when each 2026 event ran). Re-read the three restaurants' menus each quarter: they change with the season.
+the-leaping-hare-wyken. christmas-at-the-vineyard was rebuilt so it lasts (when each 2026 event ran). Re-read the restaurants' menus each quarter: they change with the season.
+
+And in the evening: best-english-bacchus and best-english-pinot-noir (built by _build/build_v69_grapes.py), llanerch-sunday-lunch (in build_v66_restaurants.py), and a new title on
+192 pages (_build/build_v70_titles.py). Bottle prices are in data/bottle_prices.json with the shop they came from. Re-read them in March, June, September and December: vintages change.
+
+## Why the titles changed
+Search Console, 30 November to 30 December 2026: the site was shown 23,748 times and clicked 99 times. The pages about one named vineyard or farm sit at places 7 to 12, and 163 of them had the
+same title ("Tours, Tastings & Visitor Guide" or "visiting guide"). Now the title says what's there: "Camel Valley Vineyard, Bodmin: £20 Tours & Opening Times". 15 descriptions that stopped in the
+middle of a sentence were rewritten. Compare the clicks on those pages on 1 February 2027. After changing a price in data/tour_prices_all.json, run build_v70_titles.py again so the title matches.
 
 ## Next, in this order (two a week)
 | # | Article | Why (what people type) | Read |
 |---|---|---|---|
-| 1 | The best English Bacchus, by medal | "best english bacchus", "english bacchus wine aldi" | WineGB 2026 results + each winery |
-| 2 | English wine in Waitrose, M&S, Aldi and Tesco | "english red wine waitrose", "english bacchus wine aldi" | each shop's own range page, with the date |
-| 3 | The best English Pinot Noir, by medal | Vinebound's biggest page is the red wine list, so this is its sister | WineGB 2026 results + each winery |
-| 4 | Tillingham: Sunday menu, rooms, dress code | "tillingham restaurant sunday menu" | its own pages |
-| 5 | Mother's Day at vineyards, 7 March (live by 1 February) | seasonal | events + each vineyard |
-| 6 | Vineyard afternoon tea in Kent, Sussex and Essex | "vineyard afternoon tea kent" | each vineyard |
-| 7 | Roots at Llanerch: Sunday lunch menu and prices | "llanerch vineyard sunday lunch menu" | llanerch.co.uk |
-| 8 | The best English Chardonnay, by medal | the same format | WineGB 2026 results + each winery |
-| 9 | Easter at vineyards, 28 March (live by 20 February) | seasonal | events |
-| 10 | Vineyard restaurants in the Michelin Guide | "michelin vineyard restaurants" | guide.michelin.com + each restaurant |
-| 11 | Vineyard stays with a hot tub | "vineyard stays uk with hot tub" | each vineyard |
-| 12 | Vineyards near London by train | "vineyards near london by train" | timetable + each vineyard |
-| 13 | Vineyards in Cornwall: which to visit | "best vineyards in cornwall" | each vineyard |
-| 14 | The best English blanc de blancs, by medal | the same format | WineGB 2026 results + each winery |
-| 15 | Vineyard hen do: private tours and prices | "vineyard hen party uk" | each vineyard's group page |
-| 16 | English sparkling wine under £30 | "english sparkling wine offers", "best value" | shops' own pages, with the date |
-| 17 | English Wine Week 2027 (June) | seasonal | winegb.co.uk + each vineyard |
+| 1 | English wine you can buy in a shop near you | "english red wine waitrose", "english bacchus wine aldi" | Morrisons, Laithwaites and The Wine Society load. Waitrose, Aldi, M&S, Tesco, Sainsbury's, Asda and Majestic turn our reader away, so ask Rory for photos of the shelf or leave them out |
+| 2 | Mother's Day at vineyards, 7 March (live by 1 February) | seasonal | events + each vineyard |
+| 3 | Vineyard afternoon tea in Kent, Sussex and Essex | "vineyard afternoon tea kent" | each vineyard |
+| 4 | The best English Chardonnay, by medal | the same format as Bacchus and Pinot Noir. Wait and see if those two get clicks first | WineGB 2026 results + each winery |
+| 5 | Easter at vineyards, 28 March (live by 20 February) | seasonal | events |
+| 6 | Vineyard restaurants in the Michelin Guide | "michelin vineyard restaurants" | guide.michelin.com + each restaurant |
+| 7 | Vineyard stays with a hot tub | "vineyard stays uk with hot tub" | each vineyard |
+| 8 | Vineyards near London by train | "vineyards near london by train" | timetable + each vineyard |
+| 9 | Vineyards in Cornwall: which to visit | "best vineyards in cornwall" | each vineyard |
+| 10 | The best English blanc de blancs, by medal | the same format | WineGB 2026 results + each winery |
+| 11 | Vineyard hen do: private tours and prices | "vineyard hen party uk" | each vineyard's group page |
+| 12 | English sparkling wine under £30 | "english sparkling wine offers", "best value" | shops' own pages, with the date |
+| 13 | English Wine Week 2027 (June) | seasonal | winegb.co.uk + each vineyard |
+Not possible for now: Tillingham ("tillingham restaurant sunday menu"). Its website asks visitors to prove they're human, so our reader can't open the menu. Rory could ask them for it.
 Vineyards to add next (people search for them by name, or they win medals): Winbirri, Tuffon Hall, Hencote, Renishaw Hall, Ryedale, Blackbook (London), Fenny Castle, Vale Vineyard, Montgomery, Parva Farm.
+
+## What a page has to have (set on 31 December 2026)
+We read the pages that come up first for five searches: English Bacchus, dog day care prices, Christmas wedding venues in Sussex, smoke control areas and heat pump tariffs.
+They run from 285 words to 2,742, so length isn't what puts them there. The shortest one is a government page that gives its answer in the first 58 words.
+What beats them is what they leave out: prices that are missing, years old or behind a paywall, sets of city pages that all say the same thing, and tariff pages with three different dates on them.
+1. The answer, with a number in it, in the first two sentences.
+2. A table of facts we read ourselves that day. Each row links to where it came from, and the page says the date.
+3. One thing nobody else has: a price compared across the whole register, a sum worked out for two people, a mistake on the official page, a closure date.
+4. Help choosing. "Under £20", "with a dog", "for a big family". Say which one we'd pick and why.
+5. Real names and real numbers, and what we couldn't find out.
+6. A title that says exactly what's on the page, with the number or the place in it. Up to 62 characters, and no two pages the same.
+7. A description in whole sentences, 110 to 160 characters. It should answer the question too.
+8. Links to it from three pages that already get seen, and a line in this file.
+9. A date to read the sources again.
+Leave it out if we can't meet number 2 or number 3. A page that only says what the others say won't be clicked.
 
 ## How to write one
 1. Read at least ten first-hand sources that day (the vineyards' own sites). Put every price, day and date in a file in data/ with the date you read it.
