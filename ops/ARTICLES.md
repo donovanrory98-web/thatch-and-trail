@@ -3,6 +3,8 @@
 Rory, 31 Dec 2026: "how do we go down the article route for all the sites? Like, think massively now." A rival, Vinebound, went from 126 visits a
 month (Dec 2025) to 3,404 (Nov 2026), and about 70% of them land on two articles: a list of English red wines, and one named vineyard restaurant.
 So: publish many different, properly researched answers, see which ones Google picks, and build on those.
+Its sitemap, read on 31 December: 119 pages by county and type ("dog friendly in Kent") and 28 written articles. Both winners are among the 28, so one written
+article in 14 took off and none of the county pages did. Write proper articles. Never make sets of near-identical county pages.
 
 ## Published on 31 December 2026 (built by _build/build_v61_articles.py, facts read that day)
 how-much-is-a-vineyard-tour, vineyards-in-winter (rebuilt), vineyard-restaurants-uk, kent-vineyards-with-restaurants, vineyard-stays-uk,
@@ -13,19 +15,25 @@ and /guide/ (every guide in one place). New vineyard pages: Wyken, Flint, Llaner
 | # | Article | Why (what people type) | Read |
 |---|---|---|---|
 | 1 | The Swan at Chapel Down: menu, prices, dress code | "the swan chapel down menu", "dress code" | its own menus |
-| 2 | Chalk at Wiston: menu, prices, booking | "chalk restaurant wiston menu" | its own menus |
-| 3 | English wine in Waitrose, M&S, Aldi and Tesco | "english red wine waitrose", "english bacchus wine aldi" | each shop's own range page, with the date |
-| 4 | The Leaping Hare at Wyken: menu, opening times, market | "leaping hare opening times" (Vinebound's second biggest page) | wykenvineyards.co.uk |
-| 5 | Tillingham: Sunday menu, rooms, dress code | "tillingham restaurant sunday menu" | its own pages |
-| 6 | Vineyard afternoon tea in Kent, Sussex and Essex | "vineyard afternoon tea kent" | each vineyard |
-| 7 | Mother's Day at vineyards, 7 March (live by 1 February) | seasonal | events + each vineyard |
-| 8 | Vineyard stays with a hot tub | "vineyard stays uk with hot tub" | each vineyard |
-| 9 | Roots at Llanerch: Sunday lunch menu and prices | "llanerch vineyard sunday lunch menu" | llanerch.co.uk |
-| 10 | Vineyards near London by train | "vineyards near london by train" | timetable + each vineyard |
-| 11 | Vineyards in Cornwall: which to visit | "best vineyards in cornwall" | each vineyard |
+| 2 | The best English Bacchus, by medal | "best english bacchus", "english bacchus wine aldi" | WineGB 2026 results + each winery |
+| 3 | Chalk at Wiston: menu, prices, booking | "chalk restaurant wiston menu" | its own menus |
+| 4 | English wine in Waitrose, M&S, Aldi and Tesco | "english red wine waitrose", "english bacchus wine aldi" | each shop's own range page, with the date |
+| 5 | The Leaping Hare at Wyken: menu, opening times, market | "leaping hare opening times" (Vinebound's second biggest page) | wykenvineyards.co.uk |
+| 6 | The best English Pinot Noir, by medal | Vinebound's biggest page is the red wine list, so this is its sister | WineGB 2026 results + each winery |
+| 7 | Tillingham: Sunday menu, rooms, dress code | "tillingham restaurant sunday menu" | its own pages |
+| 8 | Mother's Day at vineyards, 7 March (live by 1 February) | seasonal | events + each vineyard |
+| 9 | Vineyard afternoon tea in Kent, Sussex and Essex | "vineyard afternoon tea kent" | each vineyard |
+| 10 | Roots at Llanerch: Sunday lunch menu and prices | "llanerch vineyard sunday lunch menu" | llanerch.co.uk |
+| 11 | The best English Chardonnay, by medal | the same format | WineGB 2026 results + each winery |
 | 12 | Easter at vineyards, 28 March (live by 20 February) | seasonal | events |
-| 13 | Vineyard hen do: private tours and prices | "vineyard hen party uk" | each vineyard's group page |
-| 14 | English Wine Week 2027 (June) | seasonal | winegb.co.uk + each vineyard |
+| 13 | Vineyard restaurants in the Michelin Guide | "michelin vineyard restaurants" | guide.michelin.com + each restaurant |
+| 14 | Vineyard stays with a hot tub | "vineyard stays uk with hot tub" | each vineyard |
+| 15 | Vineyards near London by train | "vineyards near london by train" | timetable + each vineyard |
+| 16 | Vineyards in Cornwall: which to visit | "best vineyards in cornwall" | each vineyard |
+| 17 | The best English blanc de blancs, by medal | the same format | WineGB 2026 results + each winery |
+| 18 | Vineyard hen do: private tours and prices | "vineyard hen party uk" | each vineyard's group page |
+| 19 | English sparkling wine under £30 | "english sparkling wine offers", "best value" | shops' own pages, with the date |
+| 20 | English Wine Week 2027 (June) | seasonal | winegb.co.uk + each vineyard |
 Vineyards to add next (people search for them by name, or they win medals): Winbirri, Tuffon Hall, Hencote, Renishaw Hall, Ryedale, Blackbook (London), Fenny Castle, Vale Vineyard, Montgomery, Parva Farm.
 
 ## How to write one
