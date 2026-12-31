@@ -41,7 +41,7 @@ Send one at a time, never more than 10 in a burst. If a send fails, Gmail shows 
 1. Thank them the same day, the way the doc says. Every fact goes under FACTS RECEIVED for Wren, who puts it on the page that afternoon.
 2. The next day, open their page. Once it says what they told us, send the second email: the page is right, have a look, and could they add a link. Whoever has the thread sends it (Robin for rory@ threads, Pip for the old inbox). Once per place. If they already link to us, thank them and leave that part out.
 3. Keep their words. Add a row at the bottom of the tracker's "Answers" tab: Site | Who (the business, never the person) | Kind | What we asked | What they said, word for word | Date | Their page | leave Used in blank. The articles are written from it. Only what was meant for customers.
-4. When Rory puts an article up that quotes them, tell them: "You're in it: [link]. Share it if you like it."
+4. If a row's Used in column shows the address of a live page, one of our articles has quoted them. Whoever has their thread tells them, once: "You're in it: [link]. Share it if you like it." Then write "told YYYY-MM-DD" after the address.
 
 ## 7. In your report
 SENT (reminders, first emails, notes, councils), REPLIES, LINK ASKED FOR, LINKS WON, ANSWERS KEPT, and "Answer rate, last two weeks: n of m".
