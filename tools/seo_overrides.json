@@ -179,9 +179,10 @@
   "description": "Eight vineyards near Horsham and Pulborough compared: Kinsbrook's £30 daily tours, Nutbourne's vine trail, Nyetimber, Bolney and more, with stations."
  },
  "near/horsham.html": {
-  "title": "Every Vineyard Within 20 Miles of Horsham: {n} to Visit",
   "h1": "Every vineyard within 20 miles of Horsham",
-  "why": "stop competing with the Horsham trail page for 'horsham vineyard'"
+  "title": "Vineyards near Horsham: {n} to Visit, Tours from £20",
+  "description": "{n} vineyards within 20 miles of Horsham, with what a tour costs (from £20 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "west/index.html": {
   "title": "Cotswolds Vineyards & Wine Tasting: Vineyards to Visit",
@@ -887,79 +888,98 @@
   "why": "v70: says what the page has"
  },
  "near/ashford.html": {
-  "title": "Vineyards near Ashford: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Ashford: {n} to Visit, Tours from £15",
+  "description": "{n} vineyards within 20 miles of Ashford, with what a tour costs (from £15 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/bath.html": {
-  "title": "Vineyards near Bath: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Bath: {n} to Visit, Tours from £20",
+  "description": "{n} vineyards within 25 miles of Bath, with what a tour costs (from £20 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/brighton.html": {
-  "title": "Vineyards near Brighton: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Brighton: {n} to Visit, Tours from £20",
+  "description": "{n} vineyards within 20 miles of Brighton, with what a tour costs (from £20 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/canterbury.html": {
-  "title": "Vineyards near Canterbury: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Canterbury: {n} to Visit, Tours from £15",
+  "description": "{n} vineyards within 20 miles of Canterbury, with what a tour costs (from £15 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/cheltenham.html": {
-  "title": "Vineyards near Cheltenham: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Cheltenham: {n} to Visit, Tours from £30",
+  "description": "{n} vineyards within 25 miles of Cheltenham, with what a tour costs (from £30 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/chichester.html": {
-  "title": "Vineyards near Chichester: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Chichester: {n} to Visit, Tours from £21",
+  "description": "{n} vineyards within 20 miles of Chichester, with what a tour costs (from £21 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/dorchester.html": {
-  "title": "Vineyards near Dorchester: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Dorchester: {n} to Visit, Tours from £25",
+  "description": "{n} vineyards within 25 miles of Dorchester, with what a tour costs (from £25 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/exeter.html": {
-  "title": "Vineyards near Exeter: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Exeter: {n} to Visit, Tours from £25",
+  "description": "{n} vineyards within 25 miles of Exeter, with what a tour costs (from £25 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/guildford.html": {
-  "title": "Vineyards near Guildford: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Guildford: {n} to Visit, Tours from £27.50",
+  "description": "{n} vineyards within 20 miles of Guildford, with what a tour costs (from £27.50 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/hastings.html": {
-  "title": "Vineyards near Hastings: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Hastings: {n} to Visit, Tours from £15",
+  "description": "{n} vineyards within 20 miles of Hastings, with what a tour costs (from £15 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/hereford.html": {
-  "title": "Vineyards near Hereford: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Hereford: {n} to Visit, Tours from £25",
+  "description": "{n} vineyards within 25 miles of Hereford, with what a tour costs (from £25 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/leeds.html": {
-  "title": "Vineyards near Leeds: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Leeds: {n} to Visit, Tours from £25",
+  "description": "{n} vineyards within 30 miles of Leeds, with what a tour costs (from £25 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/london.html": {
-  "title": "Vineyards near London: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near London: {n} to Visit, Tours from £18",
+  "description": "{n} vineyards within 40 miles of London, with what a tour costs (from £18 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/maidstone.html": {
-  "title": "Vineyards near Maidstone: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Maidstone: {n} to Visit, Tours from £20",
+  "description": "{n} vineyards within 20 miles of Maidstone, with what a tour costs (from £20 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/petersfield.html": {
-  "title": "Vineyards near Petersfield: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Petersfield: {n} to Visit, Tours from £21",
+  "description": "{n} vineyards within 15 miles of Petersfield, with what a tour costs (from £21 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/reading.html": {
-  "title": "Vineyards near Reading: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Reading: {n} to Visit, Tours from £18",
+  "description": "{n} vineyards within 25 miles of Reading, with what a tour costs (from £18 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/tenterden.html": {
-  "title": "Vineyards near Tenterden: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Tenterden: {n} to Visit, Tours from £15",
+  "description": "{n} vineyards within 12 miles of Tenterden, with what a tour costs (from £15 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/tunbridge-wells.html": {
-  "title": "Vineyards near Tunbridge Wells: {n} to Visit & Taste",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Tunbridge Wells: {n} to Visit, Tours from £20",
+  "description": "{n} vineyards within 20 miles of Tunbridge Wells, with what a tour costs (from £20 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  },
  "near/winchester.html": {
-  "title": "Vineyards near Winchester: {n} for Tours & Wine Tasting",
-  "why": "v70: says what the page has"
+  "title": "Vineyards near Winchester: {n} to Visit, Tours from £25",
+  "description": "{n} vineyards within 20 miles of Winchester, with what a tour costs (from £25 a person), the days they open and how far each one is.",
+  "why": "v71: says the price"
  }
 }

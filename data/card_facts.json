@@ -1,0 +1,525 @@
+{
+ "about": "The price and days line on each card of the town pages (/near/) and /guide/dog-friendly-vineyards, added by _build/build_v71_card_prices.py. A price is here only if it was read again on the vineyard's own website on the checked date; days come from the vineyard's page on this site. 'low' is the lowest price one person can book a public tour for (none for group or private tours) and sets the 'from' price in the page titles. Left out on 1 January 2027 because the price couldn't be confirmed: off-the-line-vineyard (£20 in its shop, £25 before), bluebell-vineyard-estate, velfrey-vineyard, rowfant-vineyard, nyetimber. Re-read the vineyard's own page before changing anything here. Kinsbrook's £30 is what the estate told us; its website only prints the £40 private tour.",
+ "checked": "1 January 2027",
+ "cards": {
+  "oast-wood": {
+   "days": "Drop in on Saturdays, Easter to harvest"
+  },
+  "nine-oaks-vineyard": {
+   "days": "Tours on Saturdays, April to September"
+  },
+  "brabourne-vineyard": {
+   "price": "Private tours £30 a person",
+   "days": "Drop-in weekends in summer"
+  },
+  "westwell-wine-estates": {
+   "price": "Tours £28 a person",
+   "low": 28.0,
+   "days": "Open Friday to Sunday"
+  },
+  "ham-street-wines": {
+   "price": "Private tours £25 a person, for four or more",
+   "days": "Open at weekends in summer"
+  },
+  "woodchurch-wine-estate": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Open Thursday to Sunday"
+  },
+  "warehorne-vineyard": {
+   "price": "Tours £15 a person",
+   "low": 15.0,
+   "days": "Open Saturday and Sunday"
+  },
+  "domaine-evremond": {
+   "price": "Tours £60 a person",
+   "low": 60.0,
+   "days": "Open Wednesday to Sunday"
+  },
+  "gusbourne-estate": {
+   "price": "Tours £50 a person",
+   "low": 50.0,
+   "days": "Open every day"
+  },
+  "chapel-down-winery": {
+   "price": "Tours from £30 a person",
+   "low": 30.0,
+   "days": "Shop open every day"
+  },
+  "chartham-vineyard": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open on Saturdays, not in January"
+  },
+  "biddenden-vineyards": {
+   "price": "Tours £30 a person, two people or more",
+   "low": 30.0,
+   "days": "Tours from May to September"
+  },
+  "terlingham-vineyard": {
+   "price": "Tours from £40 a person",
+   "low": 40.0,
+   "days": "Tours on Fridays and Saturdays"
+  },
+  "simpsons-wine-estate": {
+   "price": "Tours £45 a person",
+   "low": 45.0,
+   "days": "Tours on Saturdays and some Fridays"
+  },
+  "balfour-winery": {
+   "price": "Tours £50 a person, £70 Friday to Sunday",
+   "low": 50.0,
+   "days": "Open every day"
+  },
+  "tillingham-estate": {
+   "price": "Tours £40 a person",
+   "low": 40.0,
+   "days": "Tours every day"
+  },
+  "oxney-organic-estate": {
+   "days": "Tours on Saturdays, May to October"
+  },
+  "charles-palmer-vineyards": {
+   "days": "Open Wednesday to Sunday"
+  },
+  "davenport-vineyards": {
+   "days": "Shop open on Fridays"
+  },
+  "barnsole-vineyard": {
+   "price": "Tours £20 a person",
+   "low": 20.0,
+   "days": "Open Thursday to Sunday"
+  },
+  "quoins-organic-vineyard": {
+   "days": "Tours in July and August, for groups of 10 or more"
+  },
+  "saddle-goose": {
+   "days": "Open on Saturdays from late February"
+  },
+  "limeburn-hill-vineyard": {
+   "price": "Tours £20 a person",
+   "low": 20.0,
+   "days": "Set Fridays and Sundays, April to September"
+  },
+  "aldwick-estate": {
+   "days": "Tours on Sundays and Mondays, April to October"
+  },
+  "larkhill-vineyard": {
+   "price": "Tours £38 a person",
+   "low": 38.0,
+   "days": "Open on Saturdays"
+  },
+  "ridgeview-wine-estate": {
+   "price": "Tours £35 a person",
+   "low": 35.0,
+   "days": "Open Thursday to Monday"
+  },
+  "court-garden-vineyard": {
+   "price": "Tours from £27.50 a person",
+   "low": 27.5,
+   "days": "Tours from April to October"
+  },
+  "artelium-wine-estate": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Open Friday to Sunday in winter"
+  },
+  "albourne-estate": {
+   "price": "Tours from £32 a person",
+   "low": 32.0,
+   "days": "Most Saturdays, May to September"
+  },
+  "sugrue-south-downs": {
+   "price": "Tours £55 a person",
+   "low": 55.0,
+   "days": "Tours Thursday to Saturday"
+  },
+  "highdown-vineyard": {
+   "days": "Groups by appointment"
+  },
+  "highweald-wine-estate": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Bar open Friday to Sunday from 5 March"
+  },
+  "newick-wine-estate": {
+   "price": "Tours £20 a person in 2026",
+   "days": "Fridays and Saturdays, May to September"
+  },
+  "bolney-wine-estate": {
+   "price": "Tours £30 a person, £40 Friday to Sunday",
+   "low": 30.0,
+   "days": "Book ahead"
+  },
+  "rathfinny-wine-estate": {
+   "price": "Tours £40 a person",
+   "low": 40.0,
+   "days": "Cellar door open every day"
+  },
+  "wiston-estate": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Open Wednesday to Sunday"
+  },
+  "bluebell-vineyard-estate": {
+   "days": "Open Thursday to Sunday"
+  },
+  "leonardslee-wine-estate": {
+   "price": "Buggy tour £36.50 a person",
+   "low": 36.5,
+   "days": "Wednesday to Sunday"
+  },
+  "tickerage-vineyard": {
+   "days": "Open days at Easter, in summer and at Christmas"
+  },
+  "nyetimber": {
+   "days": "Open Day Tours only"
+  },
+  "ambriel-redfold-vineyards": {
+   "days": "Tours almost every day, booked online"
+  },
+  "winklestone-vineyard": {
+   "price": "Tours £20 a person",
+   "low": 20.0,
+   "days": "Tours from May to September"
+  },
+  "off-the-line-vineyard": {
+   "days": "Tours from May to September"
+  },
+  "hidden-spring": {
+   "days": "Tours at weekends, April to November"
+  },
+  "nutbourne-vineyard": {
+   "price": "Tours £35 a person",
+   "low": 35.0,
+   "days": "Open Monday to Saturday"
+  },
+  "stopham-vineyard": {
+   "days": "Tours most Saturdays"
+  },
+  "beacon-down-vineyard": {
+   "price": "Tours £20 a person",
+   "low": 20.0,
+   "days": "Tours most Saturdays in season"
+  },
+  "woodchester-valley": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Book ahead"
+  },
+  "marlbank-vineyard": {
+   "price": "Tours £40 a person with a tasting",
+   "low": 40.0,
+   "days": "By appointment, best May to September"
+  },
+  "chase-end-vineyard": {
+   "days": "By appointment"
+  },
+  "poulton-hill-estate": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Open Tuesday to Saturday"
+  },
+  "1276-wines": {
+   "price": "Tours £40 a person",
+   "low": 40.0,
+   "days": "Fridays and Saturdays, March to October"
+  },
+  "tinwood-estate": {
+   "price": "Tours £21 a person",
+   "low": 21.0,
+   "days": "Book ahead"
+  },
+  "ashling-park-estate": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Tours Thursday to Sunday"
+  },
+  "roebuck-estates": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Set Fridays and Saturdays, May to September"
+  },
+  "upperton-vineyards": {
+   "price": "Private tours £15 a person, for 10 or more",
+   "days": "Shop open Friday and Saturday"
+  },
+  "hambledon-vineyard": {
+   "price": "Tours £35 a person, £28 in winter",
+   "low": 28.0,
+   "days": "Shop open every day"
+  },
+  "weyborne": {
+   "price": "Tours £45 a person",
+   "low": 45.0,
+   "days": "One Saturday a month from April"
+  },
+  "blackdown-ridge-estate": {
+   "days": "Tours by arrangement"
+  },
+  "exton-park": {
+   "price": "Tours £50 a person",
+   "low": 50.0,
+   "days": "Fridays, March to October"
+  },
+  "little-waddon-vineyard": {
+   "days": "No tours in 2027"
+  },
+  "langham-wine-estate": {
+   "price": "Tours from £30 a person",
+   "low": 30.0,
+   "days": "Open Tuesday to Sunday"
+  },
+  "bride-valley": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Saturdays, mid-April to September"
+  },
+  "lyme-bay-winery": {
+   "days": "Open Tuesday to Friday"
+  },
+  "heron-farm": {
+   "days": "Open Friday to Monday"
+  },
+  "wellhayes-vineyard": {
+   "days": "Tours on Sundays and Wednesdays, May to September"
+  },
+  "kenton-park-estate": {
+   "price": "Wine tours from £75 a person",
+   "days": "Book ahead"
+  },
+  "sandridge-barton": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open every day from May, fewer days in winter"
+  },
+  "albury-vineyard": {
+   "price": "Tours £27.50 a person",
+   "low": 27.5,
+   "days": "Open at weekends from March"
+  },
+  "high-clandon": {
+   "price": "Tours £30 a person plus a booking fee",
+   "low": 30.0,
+   "days": "Open days from late April to October, not July"
+  },
+  "greyfriars-vineyard": {
+   "days": "Open Wednesday to Saturday"
+  },
+  "denbies": {
+   "days": "Tastings all year, train tour January to October"
+  },
+  "sedlescombe-organic": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open Wednesday to Sunday"
+  },
+  "mountfield-winery": {
+   "days": "Self-guided walks on open days"
+  },
+  "oastbrook-estate": {
+   "days": "Open Wednesday to Sunday in summer"
+  },
+  "the-secret-vineyard": {
+   "days": "Monthly tours from 2027"
+  },
+  "henners-vineyard": {
+   "price": "Tours £29 a person",
+   "low": 29.0,
+   "days": "Open Thursday to Sunday in winter"
+  },
+  "tilsmore": {
+   "days": "Tours on set Saturdays, June to September"
+  },
+  "mousehall-distillery-and-vineyard": {
+   "days": "By appointment on Wednesday, Friday and Saturday"
+  },
+  "white-heron-estate": {
+   "price": "E-bike tours £50 a person"
+  },
+  "white-castle-vineyard": {
+   "days": "Open Friday to Sunday in summer"
+  },
+  "the-dell-vineyard": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open at weekends in spring and summer"
+  },
+  "astley-vineyard": {
+   "price": "Tours £40 a person",
+   "low": 40.0,
+   "days": "Open Friday and Saturday, not January or February"
+  },
+  "rowfant-vineyard": {
+   "days": "Tours on set summer weekends"
+  },
+  "kingscote-estate": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open every day"
+  },
+  "godstone-vineyards": {
+   "days": "Most Saturdays, April to October"
+  },
+  "knotfield-vines": {
+   "days": "2027 tour dates due in January"
+  },
+  "helme-edge-vineyard": {
+   "price": "Tour and tasting from £25 a person",
+   "low": 25.0
+  },
+  "dunesforde": {
+   "price": "Tours from £29 a person",
+   "low": 29.0,
+   "days": "Tours on Fridays and Saturdays"
+  },
+  "carlton-towers": {
+   "price": "House, vineyard and cream tea tour £29.50 a person",
+   "days": "Set dates"
+  },
+  "the-mount-vineyard": {
+   "price": "Tours £43 a person",
+   "low": 43.0,
+   "days": "Tours from late May to September"
+  },
+  "squerryes": {
+   "days": "Tours Thursday to Sunday, April to October"
+  },
+  "silverhand-estate": {
+   "days": "Open every day"
+  },
+  "mereworth-wines": {
+   "price": "Tours £30 a person, £35 at weekends",
+   "low": 30.0,
+   "days": "Open Thursday to Sunday"
+  },
+  "bailey-hills": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open on Saturdays from February, Thursday to Saturday from May"
+  },
+  "harrow-and-hope": {
+   "days": "Tour dates by mailing list"
+  },
+  "stanlake-park": {
+   "days": "Wine bar open Tuesday to Sunday"
+  },
+  "wildwood-vineyard": {
+   "price": "Tours £20 a person",
+   "low": 20.0,
+   "days": "Most weekends, May to September"
+  },
+  "busi-jacobsohn-wine-estate": {
+   "price": "Tours £32 a person",
+   "low": 32.0,
+   "days": "By enquiry"
+  },
+  "chiltern-valley": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Shop open every day"
+  },
+  "fairmile-vineyard": {
+   "price": "Tours £18 a person",
+   "low": 18.0,
+   "days": "By appointment, every day"
+  },
+  "coes-farm": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Set Fridays and Saturdays, May to September"
+  },
+  "new-hall-wine-estate": {
+   "days": "Open on Saturdays, Easter to mid-September"
+  },
+  "saffron-grange": {
+   "price": "Tours from £25 a person",
+   "low": 25.0,
+   "days": "Open Thursday to Saturday"
+  },
+  "crouch-ridge-estate": {
+   "price": "Grand Tour £40 a person",
+   "low": 40.0,
+   "days": "Open Friday to Sunday, March to October"
+  },
+  "raimes": {
+   "days": "Open Friday to Sunday from March"
+  },
+  "hattingley-valley": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Tours on Saturdays and Sundays"
+  },
+  "northbrook-vineyard": {
+   "days": "Not open to visitors yet"
+  },
+  "the-grange": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open Monday to Saturday"
+  },
+  "candover-brook": {
+   "days": "Private tours, arranged by email"
+  },
+  "winding-wood-vineyard": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Set Saturdays, May to October"
+  },
+  "all-angels-vineyard": {
+   "price": "Tours £27.50 a person",
+   "low": 27.5,
+   "days": "Every other Friday and Saturday, April to mid-October"
+  },
+  "black-chalk": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Open every day"
+  },
+  "gorsley-vineyard": {
+   "price": "Tours £20 a person",
+   "low": 20.0,
+   "days": "Open days from mid-May"
+  },
+  "alder-vineyard": {
+   "days": "Tours from April to October"
+  },
+  "chet-valley-vineyard": {
+   "days": "Tours on Wednesdays and Saturdays from April"
+  },
+  "flint-vineyard": {
+   "price": "Tours £25 a person",
+   "low": 25.0,
+   "days": "Open Tuesday to Sunday"
+  },
+  "loversall-vineyard": {
+   "price": "Tours £95 a person",
+   "low": 95.0,
+   "days": "Set days, May to September"
+  },
+  "warden-abbey-vineyard": {
+   "days": "Tours from May to September"
+  },
+  "polgoon-vineyard": {
+   "days": "Tours on Wednesdays and Saturdays, not in January"
+  },
+  "reservoir-view-vineyard": {
+   "price": "Tours £12.50 a person",
+   "low": 12.5,
+   "days": "Tours from spring"
+  },
+  "pattingham-vineyard": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Tours from May to October"
+  },
+  "velfrey-vineyard": {
+   "days": "Open Tuesday to Saturday"
+  },
+  "kinsbrook-vineyard": {
+   "price": "Tours £30 a person",
+   "low": 30.0,
+   "days": "Tours at 11am, booked ahead"
+  }
+ }
+}
