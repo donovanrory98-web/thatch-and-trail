@@ -17,6 +17,11 @@ the-leaping-hare-wyken. christmas-at-the-vineyard was rebuilt so it lasts (when 
 And in the evening: best-english-bacchus and best-english-pinot-noir (built by _build/build_v69_grapes.py), llanerch-sunday-lunch (in build_v66_restaurants.py), and a new title on
 192 pages (_build/build_v70_titles.py). Bottle prices are in data/bottle_prices.json with the shop they came from. Re-read them in March, June, September and December: vintages change.
 
+## Published on 1 January 2027 (Rory read both first)
+english-sparkling-wine-30-or-less (new: 14 bottles, £16 to £30) and the top of best-english-red-wine (ten reds to buy now, above the full list of 37). Built by _build/build_v72_jolly.py from data/jolly/.
+This is the style he wants from now on: bright, in the site's own colours, chatty, with an exclamation mark here and there, a joke or two, and everything in price order. Every joke has to be true. Re-read the prices in March.
+Only articles likely to win, about two a week across all five sites. He reads each one before it goes up. No lists of our favourite vineyards: it upsets the ones left out. By medal, by price or by region is fine.
+
 ## Why the titles changed
 Search Console, 30 November to 30 December 2026: the site was shown 23,748 times and clicked 99 times. The pages about one named vineyard or farm sit at places 7 to 12, and 163 of them had the
 same title ("Tours, Tastings & Visitor Guide" or "visiting guide"). Now the title says what's there: "Camel Valley Vineyard, Bodmin: £20 Tours & Opening Times". 15 descriptions that stopped in the
@@ -36,7 +41,6 @@ middle of a sentence were rewritten. Compare the clicks on those pages on 1 Febr
 | 9 | Vineyards in Cornwall: which to visit | "best vineyards in cornwall" | each vineyard |
 | 10 | The best English blanc de blancs, by medal | the same format | WineGB 2026 results + each winery |
 | 11 | Vineyard hen do: private tours and prices | "vineyard hen party uk" | each vineyard's group page |
-| 12 | English sparkling wine under £30 | "english sparkling wine offers", "best value" | shops' own pages, with the date |
 | 13 | English Wine Week 2027 (June) | seasonal | winegb.co.uk + each vineyard |
 Not possible for now: Tillingham ("tillingham restaurant sunday menu"). Its website asks visitors to prove they're human, so our reader can't open the menu. Rory could ask them for it.
 Vineyards to add next (people search for them by name, or they win medals): Winbirri, Tuffon Hall, Hencote, Renishaw Hall, Ryedale, Blackbook (London), Fenny Castle, Vale Vineyard, Montgomery, Parva Farm.

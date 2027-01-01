@@ -1,0 +1,24 @@
+
+.jhero{position:relative;overflow:hidden;color:#FFF6EA;padding:clamp(30px,6vw,64px) 0 0}
+.jhero.fz{background:radial-gradient(circle at 88% 16%,#F2A65A 0 46px,transparent 47px),radial-gradient(circle at 96% 42%,#F3B7BC 0 24px,transparent 25px),radial-gradient(circle at 78% 6%,#F6DE9B 0 14px,transparent 15px),radial-gradient(circle at 82% 40%,#E9C46A 0 9px,transparent 10px),#6B2234}
+.jhero.rd{background:radial-gradient(circle at 90% 22%,#F6DE9B 0 70px,transparent 71px),#F2A65A}.jhero.rd h1,.jhero.rd .jlede,.jhero.rd .jdate,.jhero.rd .shelf a{color:#3A121C!important}
+.jhero h1{color:#FFF6EA;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(2rem,5.6vw,3.5rem);line-height:1.08;max-width:17ch;margin:6px 0 16px;text-wrap:balance}
+.jdate{margin:0;font-weight:700;font-size:.95rem;color:#F6DE9B}.jlede{max-width:54ch;font-size:clamp(1.05rem,2vw,1.22rem);line-height:1.6;margin:0;color:#FFF6EA}
+.shelf{overflow-x:auto;margin-top:26px;border-bottom:14px solid #C98A4B;scrollbar-width:thin}
+.shelf ol{display:flex;gap:10px;list-style:none;margin:0 auto;padding:6px 20px 0;width:max-content}
+.shelf a{display:flex;flex-direction:column;align-items:center;width:74px;text-decoration:none;color:#FFF6EA}.shelf svg{order:3;width:52px;height:165px;display:block;transition:transform .18s}.shelf a:hover svg,.shelf a:focus-visible svg{transform:translateY(-8px) rotate(-3deg)}
+.shelf b{font-size:1.02rem}.shelf span{font-size:.78rem;line-height:1.2;height:2.4em;text-align:center;margin-bottom:8px}.jhero.rd .shelf{border-color:#5B3320}.jhero.rd .shelf ol{padding-top:20px}
+.jbody{padding-top:34px!important}.jbody>h2{margin-top:44px}
+.aside{background:#F8E3BE;border-radius:14px;padding:16px 20px;color:#3A2A20!important;transform:rotate(-.5deg)}
+.quick{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:none!important}
+.quick li{border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:5px;color:#2E1A1E}.quick li:nth-child(1){background:#F4C95D}.quick li:nth-child(2){background:#F5B9B5}.quick li:nth-child(3){background:#C9D8A9}.quick li:nth-child(4){background:#F2B27A}
+.quick span{font-weight:600}.quick b{font-family:Fraunces,Georgia,serif;font-size:1.25rem;line-height:1.2;color:#2E1A1E}.quick i{font-style:normal;line-height:1.45}
+.prose.wide>.bots{max-width:none}.bots .bot:only-child{max-width:560px}.bots{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));margin-top:16px}
+.bot{display:flex;gap:16px;background:#fff;border:1px solid #E7DCD2;border-radius:14px;overflow:hidden;scroll-margin-top:90px}.bpic{flex:0 0 84px;background:#F6E4D3;display:flex;align-items:flex-end;justify-content:center;padding-top:20px}.bot:nth-child(3n+2) .bpic{background:#F3CFCB}.bot:nth-child(3n) .bpic{background:#DCE5C4}.bpic svg{width:56px;height:178px;display:block}
+.btx{padding:16px 16px 14px 0;min-width:0}.btx h3{margin:0;font-family:Fraunces,Georgia,serif;font-size:1.28rem;line-height:1.2}.btx p{margin:0 0 8px}.bby{font-size:.95rem}.bpr{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bpr b{font-size:1.5rem;color:#6B2234;font-family:Fraunces,Georgia,serif}
+.bot.win{background:#FFF3CF;border-color:#E9C46A}.bot.win .bpic{background:#F4C95D!important}.bbuy a{font-weight:700;color:#6B2234}
+.md{display:inline-block;border-radius:99px;padding:2px 12px;font-weight:700;font-size:.88rem;color:#2E1A1E}.md.gold{background:#F4C95D}.md.silver{background:#D5D9DE}.md.bronze{background:#E0A673}.md.no{background:none;padding:0;font-weight:400;color:#6b6154}
+.jolly{border-radius:14px;border:0!important}.jolly table.cmp thead th{background:#6B2234;color:#FFF6EA}.jolly tbody tr:nth-child(even){background:#FBEFE2}.jolly tbody tr:nth-child(odd){background:#fff}.jolly td:first-of-type{font-weight:700}
+@media(max-width:700px){.jhero.rd{background:radial-gradient(circle at 96% 4%,#F6DE9B 0 40px,transparent 41px),#F2A65A}.bots{grid-template-columns:1fr}.shelf ol{margin:0}.jhero.fz{background:radial-gradient(circle at 94% 5%,#F2A65A 0 34px,transparent 35px),radial-gradient(circle at 80% 3%,#F3B7BC 0 13px,transparent 14px),radial-gradient(circle at 97% 15%,#F6DE9B 0 9px,transparent 10px),#6B2234}}
+@media(prefers-reduced-motion:reduce){.shelf svg{transition:none}}
+.jkeep{margin-top:56px;padding-top:8px}.jkeep h2{margin:0}
