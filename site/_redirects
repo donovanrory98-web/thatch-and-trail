@@ -461,6 +461,7 @@
 /guide/the-leaping-hare-wyken.html  /guide/the-leaping-hare-wyken  301!
 /guide/the-swan-chapel-down.html  /guide/the-swan-chapel-down  301!
 /guide/llanerch-sunday-lunch.html  /guide/llanerch-sunday-lunch  301!
+/events/barista-brewing-masterclass-kenton-park-2027-01-21.html  /events/barista-brewing-masterclass-kenton-park-2027-01-21  301!
 # gone:start (written by build_guides.py)
 /events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
 /events/12-wines-of-christmas-tasting-bolney-2026-12-19  /v/bolney-wine-estate  301
@@ -499,6 +500,13 @@
 /events/live-comedy-trenchmore-farm-2026-12-18  /farms/trenchmore-farm  301
 /events/live-music-with-rachel-rivers-mereworth-wines-2026-12-27  /v/mereworth-wines  301
 /events/make-your-own-fizz-mereworth-wines-2026-12-21  /v/mereworth-wines  301
+/events/new-years-eve-celebration-bolney-2026-12-31  /v/bolney-wine-estate  301
+/events/new-years-eve-from-7pm-leonardslee-2026-12-31  /v/leonardslee-wine-estate  301
+/events/new-years-eve-kinsbrook-2026-12-31  /v/kinsbrook-vineyard  301
+/events/new-years-eve-mereworth-wines-2026-12-31  /v/mereworth-wines  301
+/events/new-years-eve-party-carlton-towers-2026-12-31  /v/carlton-towers  301
+/events/new-years-eve-party-night-wroxham-barns-2026-12-31  /farms/wroxham-barns  301
+/events/new-years-party-wine-estate-hambledon-2026-12-31  /v/hambledon-vineyard  301
 /events/pairing-menu-in-wine-library-denbies-2026-12-13  /v/denbies  301
 /events/santa-express-denbies-2026-12-12  /v/denbies  301
 /events/saturday-cellar-door-larkhill-2026-12-19  /v/larkhill-vineyard  301
@@ -511,6 +519,7 @@
 /events/tasting-menu-weekend-artelium-2026-12-11  /v/artelium-wine-estate  301
 /events/winter-magic-christmas-markets-birchden-2026-12-12  /v/birchden-vineyards  301
 /events/winter-market-trenchmore-farm-2026-12-19  /farms/trenchmore-farm  301
+/guide/new-year-at-vineyards  /guide/whats-on  301
 /guide/vineyards-near-ashford-international-station  /guide/vineyards-by-train  301
 /guide/vineyards-near-eridge-station  /guide/vineyards-by-train  301
 /guide/vineyards-near-hassocks-station  /guide/vineyards-by-train  301
@@ -519,5 +528,7 @@
 /guide/vineyards-near-rye-station  /guide/vineyards-by-train  301
 /guide/vineyards-near-uckfield-station  /guide/vineyards-by-train  301
 /guide/whats-on-at-vineyards-cambridgeshire  /guide/whats-on  301
+/guide/whats-on-at-vineyards-hampshire  /guide/whats-on  301
 /guide/whats-on-at-vineyards-surrey  /guide/whats-on  301
+/guide/whats-on-at-vineyards-west-sussex  /guide/whats-on  301
 # gone:end
