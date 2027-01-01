@@ -516,6 +516,7 @@ def about_page(vs):
     ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": title, "url": url, "description": desc,
            "dateModified": TODAY.isoformat(), "about": {"@id": f"{BASE}/#org"}}]
     head, foot = shell("verified.html", title, desc, url, "About", ld)
+    foot = re.sub(r"<script>\(function\(\)\{\s*var D=.*?</script>", "", foot, flags=re.S)  # the badge maker belongs to verified.html only
     body = f"""<main id="main">
 <div class="wrap">
 <nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <span aria-current="page">About</span></nav>

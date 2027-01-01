@@ -65,7 +65,7 @@ Leave it out if we can't meet number 2 or number 3. A page that only says what t
 2. Answer the question in the first two sentences. Then picks by the kind of day someone wants, then the full list or table, then two or three real questions.
 3. Say something only we can say: a price compared across 80 vineyards, a closure date, a medal matched to a cellar door.
 4. Build it with guide() in _build/build_v61_articles.py (same look, map, links, structured data). Titles up to 62 characters, descriptions 110 to 160.
-5. Add it to GUIDES in tools/refine.py (that puts it on every vineyard page it mentions), to _build/build_v63_hub.py and to home_guides() in tools/build_guides.py.
+5. Add it to GUIDES in tools/refine.py (that puts it on every vineyard page it mentions), to _build/build_v63_hub.py and to home_guides() in tools/build_guides.py. Then choose its photograph in data/look.json ("Photographs, paper" in SITE_RULES.md).
 6. No long dashes, no filler, no "nestled". Never invent or guess. Leave out what you can't find.
 7. One push a day at most. Netlify charges for each one.
 

@@ -1,0 +1,289 @@
+{
+ "_note": "What the photographs, articles page and newsletter show. Read tools/look.py for how each part is used. The estates' own photographs come first, credited as each asked, and only on a guide that talks about that estate. The few from Unsplash (free licence, never Unsplash+) are glasses and tables, never a place.",
+ "site": {
+  "name": "Thatch & Trail",
+  "base": "https://thatchandtrail.com",
+  "css": "/style.css",
+  "out": "/img/photos",
+  "ua": "ThatchAndTrailBuild/1.0 (https://thatchandtrail.com; rory@thatchandtrail.com)",
+  "nav": [
+   "Guides",
+   "Articles"
+  ],
+  "about": "/about",
+  "who": "Photographs of vineyards come from the estates themselves and are credited where they appear. These ones are free to use under the Unsplash licence, and weren't taken at a vineyard we list."
+ },
+ "photos": {
+  "fairmile": {
+   "file": "/img/fairmile-vineyard-1.jpg",
+   "alt": "Friends with their arms up among the vines at Fairmile Vineyard",
+   "chip": "Fairmile Vineyard. Photograph courtesy of Jan Mirkowski",
+   "credit": "Fairmile Vineyard. Photograph courtesy of Jan Mirkowski",
+   "pos": "top"
+  },
+  "rathwinter": {
+   "file": "/img/rathfinny-1.jpg",
+   "alt": "Bare vines at Rathfinny early on a winter morning",
+   "chip": "Rathfinny Wine Estate. Photograph supplied by the estate",
+   "credit": "Rathfinny Wine Estate. Photograph supplied by the estate",
+   "pos": "bottom"
+  },
+  "rathbarns": {
+   "file": "/img/rathfinny-6.jpg",
+   "alt": "The flint barns among the vines at Rathfinny",
+   "chip": "Rathfinny Wine Estate. Photograph supplied by the estate",
+   "credit": "Rathfinny Wine Estate. Photograph supplied by the estate"
+  },
+  "rathrows": {
+   "file": "/img/rathfinny-3.jpg",
+   "alt": "Rows of vines and a cornfield at Rathfinny, from above",
+   "chip": "Rathfinny Wine Estate. Photograph supplied by the estate",
+   "credit": "Rathfinny Wine Estate. Photograph supplied by the estate"
+  },
+  "chaseend": {
+   "file": "/img/chase-end-vineyard-1.jpg",
+   "alt": "A grass path between the vines at Chase End",
+   "chip": "Chase End Vineyard. Photograph courtesy of the vineyard",
+   "credit": "Chase End Vineyard. Photograph courtesy of the vineyard"
+  },
+  "courtgarden": {
+   "file": "/img/court-garden-1.jpg",
+   "alt": "The view over the vines at Court Garden",
+   "chip": "Court Garden Vineyard. Photograph supplied by the vineyard",
+   "credit": "Court Garden Vineyard. Photograph supplied by the vineyard"
+  },
+  "reservoir": {
+   "file": "/img/reservoir-view-vineyard-1.jpg",
+   "alt": "Young vines under a blue sky at Reservoir View, Guernsey",
+   "chip": "Reservoir View Vineyard. Photograph courtesy of the vineyard",
+   "credit": "Reservoir View Vineyard. Photograph courtesy of the vineyard"
+  },
+  "artelium": {
+   "file": "/img/artelium-wine-estate-1.jpg",
+   "alt": "Sitting out with a view of the vines and the Downs at Artelium",
+   "chip": "Artelium Wine Estate. Photograph: Will Hearle for Forest Studio",
+   "credit": "Artelium Wine Estate. Photograph: Will Hearle for Forest Studio"
+  },
+  "beacon": {
+   "file": "/img/beacon-down-1.jpg",
+   "alt": "Rows of vines at Beacon Down",
+   "chip": "Beacon Down Vineyard. Photograph: Chris Wigner Studios",
+   "credit": "Beacon Down Vineyard. Photograph: Chris Wigner Studios"
+  },
+  "abingworth": {
+   "file": "/img/abingworth-vineyard-1.jpg",
+   "alt": "Between the rows at Abingworth in summer",
+   "chip": "Abingworth Vineyard. Photograph courtesy of the vineyard",
+   "credit": "Abingworth Vineyard. Photograph courtesy of the vineyard"
+  },
+  "ridgedine": {
+   "file": "/img/ridgeview-1.jpg",
+   "alt": "People eating under the pavilion beside the vines at Ridgeview",
+   "chip": "Ridgeview. Photograph supplied by the estate",
+   "credit": "Ridgeview. Photograph supplied by the estate",
+   "pos": "bottom"
+  },
+  "ridgeterrace": {
+   "file": "/img/ridgeview-2.jpg",
+   "alt": "Tables laid on the terrace at Ridgeview",
+   "chip": "Ridgeview. Photograph supplied by the estate",
+   "credit": "Ridgeview. Photograph supplied by the estate"
+  },
+  "chiltern": {
+   "file": "/img/chiltern-valley-1.jpg",
+   "alt": "The courtyard at Chiltern Valley",
+   "chip": "Chiltern Valley Winery. Photograph courtesy of the winery",
+   "credit": "Chiltern Valley Winery. Photograph courtesy of the winery"
+  },
+  "tinwood": {
+   "file": "/img/tinwood-1.jpg",
+   "alt": "Rows of vines at Tinwood",
+   "chip": "Tinwood Estate. Photograph supplied by the estate",
+   "credit": "Tinwood Estate. Photograph supplied by the estate"
+  },
+  "hattingley": {
+   "file": "/img/hattingley-valley-1.jpg",
+   "alt": "A glass of sparkling wine at a tasting at Hattingley Valley",
+   "chip": "Hattingley Valley. Photograph courtesy of the winery",
+   "credit": "Hattingley Valley. Photograph courtesy of the winery"
+  },
+  "veenow": {
+   "file": "/img/veenow-1.jpg",
+   "alt": "Lunch in the marquee beside the vines at Veenow",
+   "chip": "Veenow. Photograph courtesy of the vineyard",
+   "credit": "Veenow. Photograph courtesy of the vineyard"
+  },
+  "rowfant": {
+   "file": "/img/rowfant-vineyard-1.jpg",
+   "alt": "Vines under a big sky at Rowfant",
+   "chip": "Rowfant Vineyard. Photograph courtesy of the vineyard",
+   "credit": "Rowfant Vineyard. Photograph courtesy of the vineyard",
+   "pos": "bottom"
+  },
+  "bantham": {
+   "file": "/img/bantham-vineyard-1.jpg",
+   "alt": "Bantham Vineyard and the estuary from above",
+   "chip": "Bantham Vineyard, Devon. Photograph courtesy of the vineyard",
+   "credit": "Bantham Vineyard, Devon. Photograph courtesy of the vineyard",
+   "pos": "top"
+  },
+  "secret": {
+   "file": "/img/the-secret-vineyard-1.jpg",
+   "alt": "A picnic by the lake at The Secret Vineyard",
+   "chip": "The Secret Vineyard. Photograph courtesy of the vineyard",
+   "credit": "The Secret Vineyard. Photograph courtesy of the vineyard",
+   "pos": "bottom"
+  },
+  "grange": {
+   "file": "/img/the-grange-1.jpg",
+   "alt": "The sun going down over the vines at The Grange",
+   "chip": "The Grange. Photograph courtesy of The Grange",
+   "credit": "The Grange. Photograph courtesy of The Grange"
+  },
+  "clandon": {
+   "file": "/img/high-clandon-1.jpg",
+   "alt": "Sculpture and visitors in the garden at High Clandon",
+   "chip": "High Clandon. Photograph courtesy of Sibylla Tindale",
+   "credit": "High Clandon. Photograph courtesy of Sibylla Tindale"
+  },
+  "limeburn": {
+   "file": "/img/limeburn-hill-vineyard-1.jpg",
+   "alt": "Evening over the vines at Limeburn Hill",
+   "chip": "Limeburn Hill Vineyard. Photograph courtesy of the vineyard",
+   "credit": "Limeburn Hill Vineyard. Photograph courtesy of the vineyard"
+  },
+  "gutter": {
+   "file": "/img/gutter-and-stars-1.jpg",
+   "alt": "The windmill that Gutter & Stars makes its wine in",
+   "chip": "Gutter & Stars. Photograph courtesy of the winery",
+   "credit": "Gutter & Stars. Photograph courtesy of the winery",
+   "pos": "top"
+  },
+  "saddle": {
+   "file": "/img/saddle-goose-1.jpg",
+   "alt": "The little bar at Saddle Goose",
+   "chip": "Saddle Goose. Photograph courtesy of the vineyard",
+   "credit": "Saddle Goose. Photograph courtesy of the vineyard"
+  },
+  "wiston": {
+   "file": "/img/wiston-1.jpg",
+   "alt": "At the stand for Wiston's twentieth year",
+   "chip": "Wiston Estate. Photograph supplied by the estate",
+   "credit": "Wiston Estate. Photograph supplied by the estate"
+  },
+  "clink": {
+   "id": "photo-1510812431401-41d2bd2722f3",
+   "page": "people-tossing-their-clear-wine-glasses-udj2tD3WKsY",
+   "by": "Kelsey Knight",
+   "alt": "Wine glasses meeting over a table"
+  },
+  "fizz": {
+   "id": "photo-1558346489-19413928158b",
+   "page": "two-women-holding-glass-of-champagnes-WrueFKpTlQs",
+   "by": "Zan Lazarevic",
+   "alt": "Two women with glasses of sparkling wine"
+  },
+  "three": {
+   "id": "photo-1498429152472-9a433d9ddf3b",
+   "page": "three-people-having-a-toast-using-three-clear-crystal-wine-glasses-6ciLddToTgM",
+   "by": "Matthieu Joannon",
+   "alt": "Three people raising their wine glasses"
+  }
+ },
+ "articles": {
+  "page": "/guide/",
+  "lead_title": "Start here",
+  "titles": {
+   "/guide/which-sussex-vineyard": "Which Sussex vineyard should you visit?",
+   "/guide/which-kent-vineyard": "Which Kent vineyard should you visit?",
+   "/guide/which-hampshire-vineyard": "Which Hampshire vineyard should you visit?",
+   "/guide/which-surrey-vineyard": "Which Surrey vineyard should you visit?",
+   "/guide/which-south-west-vineyard": "Which South West vineyard should you visit?",
+   "/guide/vineyard-events-this-weekend": "Vineyard events this weekend"
+  },
+  "notop": [
+   "/guide/the-swan-chapel-down",
+   "/guide/chalk-restaurant-wiston",
+   "/guide/the-leaping-hare-wyken",
+   "/guide/llanerch-sunday-lunch",
+   "/guide/which-kent-vineyard",
+   "/guide/which-surrey-vineyard",
+   "/guide/whats-on",
+   "/guide/vineyard-events-this-weekend",
+   "/guide/find-a-vineyard"
+  ],
+  "photos": {
+   "/guide/how-much-is-a-vineyard-tour": "fairmile",
+   "/guide/vineyards-in-winter": "rathwinter",
+   "/guide/self-guided-vineyard-walks": "chaseend",
+   "/guide/vineyards-by-train": "courtgarden",
+   "/guide/child-friendly-vineyards": "reservoir",
+   "/guide/dog-friendly-vineyards": "artelium",
+   "/guide/vineyard-tours": "beacon",
+   "/guide/find-a-vineyard": "rathrows",
+   "/guide/vineyard-restaurants-uk": "ridgedine",
+   "/guide/kent-vineyards-with-restaurants": "clink",
+   "/guide/vineyards-with-restaurants": "ridgeterrace",
+   "/guide/vineyard-stays-uk": "chiltern",
+   "/guide/vineyards-with-accommodation": "tinwood",
+   "/guide/the-swan-chapel-down": "three",
+   "/guide/chalk-restaurant-wiston": "wiston",
+   "/guide/the-leaping-hare-wyken": "fizz",
+   "/guide/llanerch-sunday-lunch": "clink",
+   "/guide/vineyard-wedding-venues": "rathbarns",
+   "/guide/english-sparkling-wine-30-or-less": "fizz",
+   "/guide/best-english-sparkling-wine": "hattingley",
+   "/guide/best-english-red-wine": "clink",
+   "/guide/best-english-rose-wine": "veenow",
+   "/guide/best-english-white-wine": "abingworth",
+   "/guide/best-english-bacchus": "rowfant",
+   "/guide/best-english-pinot-noir": "three",
+   "/guide/english-vineyards-in-numbers": "bantham",
+   "/guide/which-sussex-vineyard": "secret",
+   "/guide/which-kent-vineyard": "three",
+   "/guide/which-hampshire-vineyard": "grange",
+   "/guide/which-surrey-vineyard": "clandon",
+   "/guide/which-south-west-vineyard": "limeburn",
+   "/guide/whats-on": "saddle",
+   "/guide/vineyard-events-this-weekend": "fairmile",
+   "/guide/christmas-at-the-vineyard": "gutter"
+  },
+  "spare": [
+   "clink",
+   "three",
+   "fizz"
+  ],
+  "lead": [
+   "/guide/how-much-is-a-vineyard-tour",
+   "/guide/vineyards-in-winter",
+   "/guide/vineyard-restaurants-uk"
+  ]
+ },
+ "home": {
+  "title": "Articles",
+  "all": "See them all",
+  "show": [
+   "/guide/how-much-is-a-vineyard-tour",
+   "/guide/vineyards-in-winter",
+   "/guide/vineyard-restaurants-uk",
+   "/guide/vineyards-by-train",
+   "/guide/best-english-sparkling-wine",
+   "/guide/which-sussex-vineyard"
+  ],
+  "n": 6,
+  "before": "<section class=\"wrap\" aria-label=\"Popular guides\""
+ },
+ "news": {
+  "only": [
+   "/"
+  ],
+  "form": "subscribe",
+  "trap": "bot-field",
+  "to": "/thanks",
+  "photo": "secret",
+  "title": "The best vineyard days out, straight to your inbox",
+  "line": "One weekly email: who's opening, what's on, and a day out worth saving.",
+  "button": "Join the trail",
+  "small": "We only use your address for this. Leave whenever you like. <a href=\"/privacy\">Privacy notice</a>"
+ }
+}

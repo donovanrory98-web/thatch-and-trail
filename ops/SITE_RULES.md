@@ -29,3 +29,13 @@ The Sussex diary, the homepage strip and the seasonal calendars rebuild themselv
 
 ## Tour prices on cards (1 January 2027)
 The town pages and /guide/dog-friendly-vineyards show a price and opening days on each card, from data/card_facts.json. Netlify runs _build/build_v71_card_prices.py on every push. Change that file only after reading the vineyard's own page, and change `checked` with it.
+
+## Photographs, paper, the articles page and the newsletter (1 Jan 2027, Rory: "actual pictures, rather than AI drawings... a bit more human... textures... an articles area... newsletter")
+tools/look.py runs on every deploy, after pictures.py, and reads data/look.json. It puts the photographs, the paper and the newsletter on the pages. The repo keeps the plain pages, so don't commit its output. Nothing it does needs running by hand.
+- A new article: add it to site/guide/index.html as before. It then shows on the Articles page with a photograph by itself. To choose the photograph, add the article's address under articles, photos in data/look.json.
+- The estates' own photographs come first, credited as each asked, and only on a guide that talks about that estate. The homepage uses nothing else. A few guides use glasses and tables from Unsplash, free licence only, never Unsplash+, never AI-made and never a place.
+- Copy the photographer's name and the photograph's page address exactly from Unsplash. If you can't open the page to copy them, don't use it. Describe only what's in the picture.
+- Words never go straight on a photograph. They go on the paper note, so any photograph works.
+- Drawings stay only where they teach something (a chart, a labelled diagram, a map). Never as the main picture on a page.
+- Sign-ups go to the Netlify form called subscribe, as before, and the homepage now has it too. Nothing sends by itself, and nobody emails the list unless Rory asks.
+- tools/look.py and the first half of tools/look.css are the same on all five sites. This site's own colours and material (bordeaux linen) are at the end of look.css. If you change the shared part here, change it on the other four.

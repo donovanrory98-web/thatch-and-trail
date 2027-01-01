@@ -35,7 +35,7 @@ ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Vin
       {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Vineyards", "item": BASE + "/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": url}]}]
 head = head.replace('</head>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n</head>', 1)
 body = ''.join(f'<h2>{E(g)}</h2><ul class="wlist">' + ''.join(f'<li><b><a href="/guide/{s}">{E(l)}</a></b> {E(x)}</li>' for s, l, x in L) + '</ul>' for g, L in G)
-main = ('<main id="main">\n<div class="wrap">\n<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <span aria-current="page">Guides</span></nav>\n<div class="hubhead">\n<h1>Vineyard guides</h1>\n'
+main = ('<main id="main">\n<div class="wrap">\n<nav aria-label="Breadcrumb" class="crumb"><a href="/">Vineyards</a> <i>/</i> <span aria-current="page">Guides</span></nav>\n<div class="hubhead">\n<h1>Vineyard articles and guides</h1>\n'
         '<p class="lede">Start with a question. Each guide answers it at the top, then lists the vineyards, with prices, days and hours from their own websites or from what they told us.</p>\n</div>\n<section class="prose wide">\n' + body
         + '\n<p>Want to see the map instead? Here are <a href="/">all ' + str(NV) + ' vineyards</a>, <a href="/regions/">by region</a> and <a href="/near/">by town</a>. There are <a href="/farms/">farm shops and pick-your-own</a> too.</p>\n</section>\n</div>\n')
 foot = re.sub(r'<!--ev:start-->.*?<!--ev:end-->', '', foot, flags=re.S)
