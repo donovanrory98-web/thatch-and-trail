@@ -26,3 +26,6 @@ tools/pictures.py runs last on every deploy. It puts the map on each page, gives
 The plan and the queue are in ops/ARTICLES.md. National guides are built by _build/build_v61_articles.py from data/tour_prices_all.json, data/winegb_2026.json and the lists in the script.
 Rebuild order after any change: build_v65_five, v62, v61, v59, v63, v64, then the netlify.toml command, tools/maps.py, tools/pictures.py and tools/check_site.py. New guides go in GUIDES in tools/refine.py, which lists them on every vineyard page they mention.
 The Sussex diary, the homepage strip and the seasonal calendars rebuild themselves from data/events.json. Homepage and Sussex pictures are vineyards' own photos with a credit; keep it that way.
+
+## Tour prices on cards (1 January 2027)
+The town pages and /guide/dog-friendly-vineyards show a price and opening days on each card, from data/card_facts.json. Netlify runs _build/build_v71_card_prices.py on every push. Change that file only after reading the vineyard's own page, and change `checked` with it.
