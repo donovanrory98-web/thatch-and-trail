@@ -25,7 +25,7 @@ def site_of(acct, sender, subject):
     return ACCTS.get(acct) or "Thatch & Trail"
 def name_of(subj, to):
     s = re.sub(r"^(re|fw|fwd)\s*:\s*", "", subj or "", flags=re.I).strip()
-    for p in [r"^Visiting (.+?)(?:\s+[–-]\s+Thatch.*)?$", r"^Quick question about (.+)$", r"^Listing (.+?) on Pawsfold$",
+    for p in [r"^What.s going on at (.+?)\?$", r"^(.+?), how.s the season going\?$", r"^Visiting (.+?)(?:\s+[–-]\s+Thatch.*)?$", r"^Quick question about (.+)$", r"^Listing (.+?) on Pawsfold$",
               r"^A free listing for (.+?) on .+$", r"^A free, checked listing for (.+?) on .+$", r"^(.+?) is now estate-verified", r"^Your open day on Aisle"]:
         m = re.match(p, s, re.I)
         if m and m.groups(): return m.group(1).strip()

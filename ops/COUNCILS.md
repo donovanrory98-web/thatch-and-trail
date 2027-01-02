@@ -14,7 +14,7 @@ Public bodies and charities only (PECR allows these; no Ltd test needed):
 Not: newspapers (Rory sends press himself), paid directories, businesses (they're on the normal desk steps).
 
 ## How (each run)
-1. Send to 15 organisations a run (Rory, 15 Dec: "really go for this ... show that we are keen"); keep going down the list until you reach 15, a new county or area each run so we spread across England (and Wales where the site covers it). Prefer areas where the site has the most listings.
+1. ops/SEND.md says how many a day (Rory, 15 Dec: "really go for this ... show that we are keen"). Keep going down the list until you reach it, a new county or area each run so we spread across England (and Wales where the site covers it). Prefer areas where the site has the most listings.
 2. Read their page with leadcheck (ops/WEB.md). Only ask where there's a real page that our page would fit: a visitor, things-to-do, useful-links, advice or resources page. Note its URL and one true, specific detail from it.
 3. Find the address printed on their own website (tourism, communications, visitor information, webmaster or the team that owns that page). Never guess an address. A contact form only = list under COUNCIL FORMS FOR RORY and move on.
 4. Check our sent mail for that organisation first. One ask and one reminder (after 10 working days) per organisation, ever. Respect any "no".
@@ -27,7 +27,7 @@ FINDING ADDRESSES (if you are short of 15): town and parish councils almost alwa
 The bank is the rows marked "link:" in this site's Leads tab of the Outreach tracker (ops/SEND.md, part 4). The older ops/council_leads.jsonl files aren't used any more.
 
 ## The email
-The words are in Rory's doc (ops/SEND.md, part 2), under "Councils and tourist boards". Name the exact page of theirs you were on, one true thing that's only on it, and one useful detail about a place near them. That's how the Chilterns and Kent rail links were won.
+The words are in Rory's doc (ops/SEND.md, part 2), under "Councils and tourist boards". Ask what's going on near them, and put our page in the P.S. under Rory's name. Name the exact page of theirs you were on, one true thing that's only on it, and one useful detail about a place near them. That's how the Chilterns and Kent rail links were won.
 If they'd like a short paragraph for their page: write 2 to 3 plain, true sentences from our own page's figures, ending with our link, and send it the same day. If they'd like a page for their area: list it under NEEDS RORY ("area page wanted: [area], [organisation]").
 Never offer money, link swaps, guest posts or anything in return. Never mention prices, paid listings or partnerships. No phone number in the email: if they ask for a call, list it under NEEDS RORY with their name, number as they gave it, and a good time, and reply "Thank you, Rory will call you then."
 
