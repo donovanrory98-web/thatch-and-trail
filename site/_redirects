@@ -462,6 +462,14 @@
 /guide/the-swan-chapel-down.html  /guide/the-swan-chapel-down  301!
 /guide/llanerch-sunday-lunch.html  /guide/llanerch-sunday-lunch  301!
 /events/barista-brewing-masterclass-kenton-park-2027-01-21.html  /events/barista-brewing-masterclass-kenton-park-2027-01-21  301!
+/guide/english-sparkling-wine-30-or-less.html  /guide/english-sparkling-wine-30-or-less  301!
+/events/comedy-night-in-courtyard-restaurant-the-mount-2027-03-10.html  /events/comedy-night-in-courtyard-restaurant-the-mount-2027-03-10  301!
+/events/in-depth-tour-technical-tasting-westwells-2027-02-06.html  /events/in-depth-tour-technical-tasting-westwells-2027-02-06  301!
+/events/in-depth-tour-technical-tasting-westwells-2027-03-06.html  /events/in-depth-tour-technical-tasting-westwells-2027-03-06  301!
+/events/jo-malone-london-pairing-experience-the-mount-2027-03-04.html  /events/jo-malone-london-pairing-experience-the-mount-2027-03-04  301!
+/events/monthly-supper-club-woodchurch-2027-01-30.html  /events/monthly-supper-club-woodchurch-2027-01-30  301!
+/events/winter-tasting-poulton-hill-2027-01-30.html  /events/winter-tasting-poulton-hill-2027-01-30  301!
+/guide/whats-on-at-vineyards-gloucestershire.html  /guide/whats-on-at-vineyards-gloucestershire  301!
 # gone:start (written by build_guides.py)
 /events/12-wines-of-christmas-tasting-bolney-2026-12-12  /v/bolney-wine-estate  301
 /events/12-wines-of-christmas-tasting-bolney-2026-12-19  /v/bolney-wine-estate  301
@@ -492,6 +500,7 @@
 /events/festive-fizz-bailey-hills-2026-12-19  /v/bailey-hills  301
 /events/festive-fridays-bolney-2026-12-18  /v/bolney-wine-estate  301
 /events/festive-piano-winery-mereworth-wines-2026-12-29  /v/mereworth-wines  301
+/events/festive-walking-tour-tasting-black-chalk-2026-12-31  /v/black-chalk  301
 /events/festive-winery-tours-mereworth-wines-2026-12-27  /v/mereworth-wines  301
 /events/game-dinner-balfour-winery-2026-12-17  /v/balfour-winery  301
 /events/gin-in-vines-denbies-2026-12-17  /v/denbies  301
@@ -500,6 +509,8 @@
 /events/live-comedy-trenchmore-farm-2026-12-18  /farms/trenchmore-farm  301
 /events/live-music-with-rachel-rivers-mereworth-wines-2026-12-27  /v/mereworth-wines  301
 /events/make-your-own-fizz-mereworth-wines-2026-12-21  /v/mereworth-wines  301
+/events/new-years-day-brunch-carlton-towers-2027-01-01  /v/carlton-towers  301
+/events/new-years-day-vineyards-ark-wines-mount-farm-2027-01-01  /v/ark-wines-mount-farm  301
 /events/new-years-eve-celebration-bolney-2026-12-31  /v/bolney-wine-estate  301
 /events/new-years-eve-from-7pm-leonardslee-2026-12-31  /v/leonardslee-wine-estate  301
 /events/new-years-eve-kinsbrook-2026-12-31  /v/kinsbrook-vineyard  301
@@ -529,7 +540,7 @@
 /guide/vineyards-near-uckfield-station  /guide/vineyards-by-train  301
 /guide/whats-on-at-vineyards-cambridgeshire  /guide/whats-on  301
 /guide/whats-on-at-vineyards-hampshire  /guide/whats-on  301
+/guide/whats-on-at-vineyards-suffolk  /guide/whats-on  301
 /guide/whats-on-at-vineyards-surrey  /guide/whats-on  301
 /guide/whats-on-at-vineyards-west-sussex  /guide/whats-on  301
 # gone:end
-/guide/english-sparkling-wine-30-or-less.html  /guide/english-sparkling-wine-30-or-less  301!

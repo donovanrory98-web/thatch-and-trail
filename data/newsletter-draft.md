@@ -4,9 +4,6 @@ Hello! Here's what's on at vineyards and farms this weekend, and a few things wo
 
 ## This weekend
 - **27 Dec to 4 Jan**: [Festive Farm Fun](https://thatchandtrail.com/events/festive-fun-bocketts-farm-park-2026-12-27), Bocketts Farm Park
-- **Thu 31 Dec to Fri 1 Jan**: [Festive Walking Tour and Tasting](https://thatchandtrail.com/events/festive-walking-tour-tasting-black-chalk-2026-12-31), Black Chalk (near Andover)
-- **Fri 1 Jan**: [New Year’s Day at Mount Farm Vineyards](https://thatchandtrail.com/events/new-years-day-vineyards-ark-wines-mount-farm-2027-01-01), ARK Wines at Mount Farm Vineyards (near Sudbury)
-- **Fri 1 Jan**: [New Year’s Day Brunch](https://thatchandtrail.com/events/new-years-day-brunch-carlton-towers-2027-01-01), Carlton Towers (Carlton, near Selby)
 - **Fri to Sun, 3 Jan to 28 Feb**: [Kinsbrook public tours](https://thatchandtrail.com/events/public-tours-kinsbrook-2027-01-03), Kinsbrook Vineyard (Pulborough)
 - **Sun 3 Jan**: [Luddesdown Court history tour](https://thatchandtrail.com/events/luddesdown-court-history-tour-silverhand-2027-01-03), Silverhand Estate (near Gravesend)
 

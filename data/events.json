@@ -1233,6 +1233,60 @@
    "text": "Barista brewing masterclass: a hands-on coffee session at Kenton Park Estate with a Modbar espresso machine, covering flat whites, lattes and latte art, 9.30am to 11.30am, with breakfast included. It runs on several dates from 21 January to 4 March; book ahead.",
    "src": "website",
    "url": "https://www.kentonparkestate.com/event-details/jons-hands-on-barista-brewing-masterclass-2027-01-21-09-30"
+  },
+  {
+   "slug": "poulton-hill-estate",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "when": "Sat 30 Jan",
+   "text": "Winter Tasting: a tasting at the Cellar Door of one sparkling and three still wines, with a look at their medal-winning spirits. Tasting only, with no vineyard tour.",
+   "src": "website",
+   "url": "https://www.poultonhillestate.co.uk/events/winter-tasting-270130/"
+  },
+  {
+   "slug": "woodchurch-wine-estate",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "when": "Sat 30 Jan",
+   "text": "Monthly Supper Club: Woodchurch starts a monthly supper club from 30 January. Booking is essential.",
+   "src": "website",
+   "url": "https://woodchurchwine.co.uk/pages/visit-us"
+  },
+  {
+   "slug": "westwell-wine-estates",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "when": "Sat 6 Feb",
+   "text": "In Depth Tour and Technical Tasting: a more technical tour of the vineyard and winery, then a guided tasting of six or seven wines with a cheese, charcuterie or plant-based plate, 12.30pm. Limited to 10 guests.",
+   "src": "website",
+   "url": "https://www.westwellwines.com/pages/events"
+  },
+  {
+   "slug": "westwell-wine-estates",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "when": "Sat 6 Mar",
+   "text": "In Depth Tour and Technical Tasting: a more technical tour of the vineyard and winery, then a guided tasting of six or seven wines with a cheese, charcuterie or plant-based plate, 12.30pm. Limited to 10 guests.",
+   "src": "website",
+   "url": "https://www.westwellwines.com/pages/events"
+  },
+  {
+   "slug": "the-mount-vineyard",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "when": "Thu 4 Mar",
+   "text": "Jo Malone London Pairing Experience: an afternoon session (2pm to 4.30pm) and an evening session (7pm to 9.30pm) of scent and wine discovery in the Wine Loft, with Jo Malone London Bluewater.",
+   "src": "website",
+   "url": "https://www.themountvineyard.co.uk/upcoming-events/"
+  },
+  {
+   "slug": "the-mount-vineyard",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "when": "Wed 10 Mar",
+   "text": "Comedy Night in the Courtyard Restaurant: three comedians and a host from 8.30pm, with tables bookable from 5.30pm for dinner first.",
+   "src": "website",
+   "url": "https://www.themountvineyard.co.uk/upcoming-events/"
   }
  ]
 }
