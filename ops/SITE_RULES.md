@@ -39,3 +39,6 @@ tools/look.py runs on every deploy, after pictures.py, and reads data/look.json.
 - Drawings stay only where they teach something (a chart, a labelled diagram, a map). Never as the main picture on a page.
 - Sign-ups go to the Netlify form called subscribe, as before, and the homepage now has it too. Nothing sends by itself, and nobody emails the list unless Rory asks.
 - tools/look.py and the first half of tools/look.css are the same on all five sites. This site's own colours and material (bordeaux linen) are at the end of look.css. If you change the shared part here, change it on the other four.
+
+## Titles on Google (2 January 2027)
+Better titles and descriptions go in tools/seo_overrides.json, and tools/apply_seo.py puts them on the pages (python3 tools/check_site.py runs it). Curlew adds them on Mondays from what people typed into Google, with the search in "why". If you change what a page is about, look for it in that file and put its title right too. They go live with the weekly publish.
